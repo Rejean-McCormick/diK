@@ -1,5 +1,12 @@
 # Multilingual alignment — 26 November 2026
 
+<!-- kOA-multilingual-resume-20261128:begin -->
+## Reprise production multilingue — lire en premier (28 novembre 2026)
+
+Lire le [guide de reprise daté](REPRISE_PRODUCTION_MULTILINGUE_2026-11-28.md) **avant toute intervention sur les langues ou les articles** : parcours natifs, registres et orchestrateur Spek, preuves privées Agriculture FR/EN, écarts restants. Les états précédents sont historiques; les contrats propriétaires prévalent. Réutiliser avant de développer; vérifier la lacune réelle. Aucune admission, activation ou publication automatique.
+<!-- kOA-multilingual-resume-20261128:end -->
+
+
 **DOCUMENTED / OBSERVED_SNAPSHOT — owner review required.** This addendum updates navigation context, not a normative contract, installed version, test result or release claim. Existing owner instructions prevail.
 
 - **Observed version/checkpoint:** README alpha.12 header / reported 1.0.0a16 on Nov 24.
