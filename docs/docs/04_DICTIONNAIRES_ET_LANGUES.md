@@ -1,5 +1,8 @@
 # 04 — Gestion des dictionnaires et des langues
 
+> **Cible V6 actualisée le 29 novembre 2026.** Toutes les identités Q/P, 80 langues à sélectionner + `mul`, une base par langue, extraction locale résiliente. Lire [architecture](../ARCHITECTURE_CIBLE_V6.md), [reprise IA](../ai/REPRISE_DIK_V6_2026-11-29.md) et [état opérationnel](../ETAT_OPERATIONNEL_2026-11-29.md) avant de développer. Les 6/14 langues restent les profils applicatifs ; les contrats propriétaires en vigueur restent applicables. Les états antérieurs sont historiques.
+
+
 ## Les dictionnaires ne sont pas le graphe
 
 Un dictionnaire lexical associe `(namespace, KQ/KP, locale, domaine facultatif)` à un **libellé principal**, des variantes et éventuellement une définition. Un dictionnaire de correspondance (crosswalk) associe un **identifiant Kristal** à un **identifiant externe** avec une relation typée. Ces deux ensembles sont séparés : l'existence d'un label Wikidata ne prouve pas une correspondance exacte et inversement.

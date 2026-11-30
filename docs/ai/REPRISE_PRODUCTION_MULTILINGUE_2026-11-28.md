@@ -1,5 +1,8 @@
 # diK — Reprise production multilingue (28 novembre 2026)
 
+> **Cible V6 actualisée le 29 novembre 2026.** Toutes les identités Q/P, 80 langues à sélectionner + `mul`, une base par langue, extraction locale résiliente. Lire [architecture](../ARCHITECTURE_CIBLE_V6.md), [reprise IA](../ai/REPRISE_DIK_V6_2026-11-29.md) et [état opérationnel](../ETAT_OPERATIONNEL_2026-11-29.md) avant de développer. Les 6/14 langues restent les profils applicatifs ; les contrats propriétaires en vigueur restent applicables. Les états antérieurs sont historiques.
+
+
 ## Reprise obligatoire / Required starting point
 
 Avant de proposer du code, lire la fiche C0 de reprise de la production multilingue, puis les points d'entrée propriétaires ci-dessous. Rechercher les recettes, registres, profils, adaptateurs et preuves existants; exécuter le parcours natif pertinent sur une copie privée; ne modifier que la lacune démontrée. Ne pas recréer un moteur, une bibliothèque de templates, un lexique ou un orchestrateur. Distinguer existence, exécution technique, fidélité sémantique, qualification linguistique et autorisation de publication. Les résultats datés ne prouvent pas l'état du checkout courant. Les contrats propriétaires restent applicables; ne pas ajouter de verrouillage de versions/empreintes ou de validation exhaustive au développement quotidien.

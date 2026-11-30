@@ -1,4 +1,11 @@
+<!-- koa-multilingual-v6-20261129:begin -->
+> **Référence de développement multilingue :** [Architecture multilingue du dépôt](docs/MULTILINGUE_ARCHITECTURE.md). Elle décrit le fonctionnement cible achevé et prévaut sur les anciennes orientations linguistiques. Les [adaptations et vérifications du code](docs/CODE_A_METTRE_A_JOUR_MULTILINGUE.md) sont suivies séparément. Les états de version, preuves historiques, verrous et contrats d’exécution propriétaires restent inchangés.
+<!-- koa-multilingual-v6-20261129:end -->
+
 # diK — Dictionaries and Semantic Identities for Kristal
+
+> **Cible V6 actualisée le 29 novembre 2026.** Toutes les identités Q/P, 80 langues à sélectionner + `mul`, une base par langue, extraction locale résiliente. Lire [architecture](docs/ARCHITECTURE_CIBLE_V6.md), [reprise IA](docs/ai/REPRISE_DIK_V6_2026-11-29.md) et [état opérationnel](docs/ETAT_OPERATIONNEL_2026-11-29.md) avant de développer. Les 6/14 langues restent les profils applicatifs ; les contrats propriétaires en vigueur restent applicables. Les états antérieurs sont historiques.
+
 <!-- DIK-DOCS-LOCAL-1 -->
 > **Documentation de référence actualisée (22 novembre 2026)** : [localiser puis référencer les ressources linguistiques](docs/DIK_GUIDE_MAITRE_RESOLUTION_LOCALE.md). diK résout une forme à partir d’un KQ/KP et d’une locale ; aucune langue n'est traduite vers une autre. Les chemins GF/Wikidata repérés ne constituent pas une intégration automatiquement active. Le rapport V3 est `PARTIEL`.
 

@@ -3,6 +3,9 @@
 > **État logiciel au 23 novembre 2026 :** le code V5.6 (`1.0.0-alpha.14`) ajoute un Source Manager en ligne ciblé Wikidata. Les mentions ci-dessous de « code V5.2 » sont des notes **historiques** datées de la livraison documentaire V5.3. Voir [chapitre 64](docs/64_SOURCE_MANAGER_EN_LIGNE_CIBLE_WIKIDATA_V5_6.md).
 
 # diK — Dictionnaires et identités Kristal
+
+> **Cible V6 actualisée le 29 novembre 2026.** Toutes les identités Q/P, 80 langues à sélectionner + `mul`, une base par langue, extraction locale résiliente. Lire [architecture](ARCHITECTURE_CIBLE_V6.md), [reprise IA](ai/REPRISE_DIK_V6_2026-11-29.md) et [état opérationnel](ETAT_OPERATIONNEL_2026-11-29.md) avant de développer. Les 6/14 langues restent les profils applicatifs ; les contrats propriétaires en vigueur restent applicables. Les états antérieurs sont historiques.
+
 <!-- DIK-DOCS-LOCAL-1 -->
 > **Note documentaire du 23 novembre 2026 :** le code livré demeure V5.2 (`1.0.0-alpha.10`) ; les chapitres 53–60 spécifient seulement V5.3 et ne sont pas une nouvelle livraison logicielle.
 >
