@@ -1,3 +1,5 @@
+> **État de référence — 1 décembre 2026 :** [reprise courante](ai/START_HERE.md). Réserve alpha7 complète (637 codes), profil 80 compilé (83 fichiers avec registre). Ne pas relancer le dump. Protection physique à confirmer; lecteurs V6 et V5.24 implémentés, qualification Windows à poursuivre. Les contrats propriétaires et preuves historiques restent inchangés.
+
 # kOA — architecture multilingue de référence
 
 **Référentiel de développement cible — 29 novembre 2026 (heure locale), export du 30 novembre UTC.** Les énoncés fonctionnels décrivent le système achevé à construire; ils ne sont pas un rapport de mise en service. Les seuls écarts, vérifications et adaptations de code sont recensés dans [CODE_A_METTRE_A_JOUR_MULTILINGUE.md](CODE_A_METTRE_A_JOUR_MULTILINGUE.md). Les anciens guides de version et rapports demeurent des preuves historiques. Les contrats versionnés, pins, locks, autorisations et décisions propriétaires en vigueur gouvernent l'exécution jusqu'à adoption formelle de leur révision.
@@ -63,9 +65,9 @@ Une demande associe une référence typée namespacée, révision, langue, polit
 - Tests de repli exact/variante/anglais/absent, `mul`, `no`/`nb`/`nn`, accents et écritures RTL; italique sur toutes les surfaces sémantiques; formatage structuré et `novalue`/`somevalue`.
 - Mesurer couverture préférentielle réelle, variante, repli anglais, absence et valeurs structurées séparément; compter langue non matérialisée et indisponibilité séparément; dénominateurs explicites universel/portefeuille/surface; aucune extrapolation en preuve de certification.
 - Séparer la disponibilité de libellés, la couverture éditoriale des documents, les capacités grammaticales et la qualification de RuntimeSets. Tests de parité du sens, non simple comparaison de chaînes.
-- Tests de cache/révision, droits, non fuite, export minimal, offline, installation, audit et reprise. Aucune promesse de 100 % mondial à partir du portefeuille. Le profil 80 demeure configurable, pas une liste ratifiée.
+- Tests de cache/révision, droits, non fuite, export minimal, offline, installation, audit et reprise. Aucune promesse de 100 % mondial à partir du portefeuille. Le profil 80 demeure configurable; la sélection réellement compilée est épinglée dans le bilan du 1 décembre.
 - Conformité par contrat propriétaire, adoption explicite et tests d'intégration inter-dépôts avant release. Ne pas confondre documentation cible et état observé; les changements de code sont suivis dans le registre séparé.
 
 ## Patrimoine et continuité
 
-Lire `docs/inventory/PATRIMOINE_LOCAL_DIK_2026-11-29.md` et le bilan opérationnel daté. L’architecture alpha7 est le socle de développement, pas une preuve de compilation mondiale.
+Lire [le patrimoine courant](inventory/PATRIMOINE_LOCAL_DIK_2026-12-01.md) et [le bilan opérationnel du 1 décembre](ETAT_OPERATIONNEL_2026-12-01.md). Le rapport atteste l’achèvement alpha7; la protection et l’audit physique restent des gates indépendants.

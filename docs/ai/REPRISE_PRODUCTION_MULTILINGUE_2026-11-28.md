@@ -1,3 +1,5 @@
+> **Archive historique — non prescriptive pour la reprise actuelle.** Consulter [le point d’entrée courant](START_HERE.md). Le contenu daté ci-dessous est conservé comme preuve de son époque.
+
 # diK — Reprise production multilingue (28 novembre 2026)
 
 > **Cible V6 actualisée le 29 novembre 2026.** Toutes les identités Q/P, 80 langues à sélectionner + `mul`, une base par langue, extraction locale résiliente. Lire [architecture](../ARCHITECTURE_CIBLE_V6.md), [reprise IA](../ai/REPRISE_DIK_V6_2026-11-29.md) et [état opérationnel](../ETAT_OPERATIONNEL_2026-11-29.md) avant de développer. Les 6/14 langues restent les profils applicatifs ; les contrats propriétaires en vigueur restent applicables. Les états antérieurs sont historiques.

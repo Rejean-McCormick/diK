@@ -4,7 +4,7 @@
 
 # diK — Dictionaries and Semantic Identities for Kristal
 
-> **Cible V6 actualisée le 29 novembre 2026.** Toutes les identités Q/P, 80 langues à sélectionner + `mul`, une base par langue, extraction locale résiliente. Lire [architecture](docs/ARCHITECTURE_CIBLE_V6.md), [reprise IA](docs/ai/REPRISE_DIK_V6_2026-11-29.md) et [état opérationnel](docs/ETAT_OPERATIONNEL_2026-11-29.md) avant de développer. Les 6/14 langues restent les profils applicatifs ; les contrats propriétaires en vigueur restent applicables. Les états antérieurs sont historiques.
+> **État de référence — 1 décembre 2026 :** [reprise courante](docs/ai/START_HERE.md). Réserve alpha7 complète (637 codes), profil 80 compilé (83 fichiers avec registre). Ne pas relancer le dump. Protection physique à confirmer; lecteurs V6 et V5.24 implémentés, qualification Windows à poursuivre. Les contrats propriétaires et preuves historiques restent inchangés.
 
 <!-- DIK-DOCS-LOCAL-1 -->
 > **Documentation de référence actualisée (22 novembre 2026)** : [localiser puis référencer les ressources linguistiques](docs/DIK_GUIDE_MAITRE_RESOLUTION_LOCALE.md). diK résout une forme à partir d’un KQ/KP et d’une locale ; aucune langue n'est traduite vers une autre. Les chemins GF/Wikidata repérés ne constituent pas une intégration automatiquement active. Le rapport V3 est `PARTIEL`.

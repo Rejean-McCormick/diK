@@ -4,7 +4,7 @@
 
 # diK — Dictionnaires et identités Kristal
 
-> **Cible V6 actualisée le 29 novembre 2026.** Toutes les identités Q/P, 80 langues à sélectionner + `mul`, une base par langue, extraction locale résiliente. Lire [architecture](ARCHITECTURE_CIBLE_V6.md), [reprise IA](ai/REPRISE_DIK_V6_2026-11-29.md) et [état opérationnel](ETAT_OPERATIONNEL_2026-11-29.md) avant de développer. Les 6/14 langues restent les profils applicatifs ; les contrats propriétaires en vigueur restent applicables. Les états antérieurs sont historiques.
+> **État de référence — 1 décembre 2026 :** [reprise courante](ai/START_HERE.md). Réserve alpha7 complète (637 codes), profil 80 compilé (83 fichiers avec registre). Ne pas relancer le dump. Protection physique à confirmer; lecteurs V6 et V5.24 implémentés, qualification Windows à poursuivre. Les contrats propriétaires et preuves historiques restent inchangés.
 
 <!-- DIK-DOCS-LOCAL-1 -->
 > **Note documentaire du 23 novembre 2026 :** le code livré demeure V5.2 (`1.0.0-alpha.10`) ; les chapitres 53–60 spécifient seulement V5.3 et ne sont pas une nouvelle livraison logicielle.
@@ -13,7 +13,7 @@
 
 
 **Documentation de conception et de développement — v0.2.0 (2026-10-16).**  
-**Statut : spécification du futur logiciel. L'application diK n'est pas livrée dans cette archive.**  
+**Statut historique de l’archive du 16 octobre : spécification du futur logiciel.** Ne décrit pas le code ni les données actuels.  
 **Référence normative : Kristal Framework `11.0.0-draft.3`, schémas `schemas/v11/`.**
 
 ## En une phrase

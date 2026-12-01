@@ -1,3 +1,5 @@
+> **Archive historique — non prescriptive pour la reprise actuelle.** Consulter [le point d’entrée courant](ai/START_HERE.md). Le contenu daté ci-dessous est conservé comme preuve de son époque.
+
 # État opérationnel — 28 novembre 2026
 
 > Bilan historique conservé. Pour la reprise actuelle, lire [le bilan du 29 novembre](ETAT_OPERATIONNEL_2026-11-29.md).

@@ -4,15 +4,15 @@
 
 # Instructions impératives pour les agents IA — diK
 
-> **Cible V6 actualisée le 29 novembre 2026.** Toutes les identités Q/P, 80 langues à sélectionner + `mul`, une base par langue, extraction locale résiliente. Lire [architecture](docs/ARCHITECTURE_CIBLE_V6.md), [reprise IA](docs/ai/REPRISE_DIK_V6_2026-11-29.md) et [état opérationnel](docs/ETAT_OPERATIONNEL_2026-11-29.md) avant de développer. Les 6/14 langues restent les profils applicatifs ; les contrats propriétaires en vigueur restent applicables. Les états antérieurs sont historiques.
+> **État de référence — 1 décembre 2026 :** [reprise courante](docs/ai/START_HERE.md). Réserve alpha7 complète (637 codes), profil 80 compilé (83 fichiers avec registre). Ne pas relancer le dump. Protection physique à confirmer; lecteurs V6 et V5.24 implémentés, qualification Windows à poursuivre. Les contrats propriétaires et preuves historiques restent inchangés.
 
-**Reprise obligatoire :** ne pas relancer alpha5 ni refaire un inventaire global sans raison. Le dernier état est documenté ; le prochain travail est la sélection des 80 langues et la qualification du format existant, puis une extraction propre. Ne pas annoncer une opération locale comme faite sans rapport. Les ZIP + commande PS7 vérifiée et tests constituent le mode de livraison local ; aucune publication automatique.
+**Reprise obligatoire :** lire le point d’entrée courant, réutiliser le code et les ressources existants. Ne pas répéter les extractions ni inventaires sans besoin. ZIP + commande PS7 vérifiée, tests et preuves; aucune publication automatique.
 
 
 <!-- kOA-multilingual-resume-20261128:begin -->
-## Reprise production multilingue — lire en premier (28 novembre 2026)
+## Reprise production multilingue — contexte historique (28 novembre 2026)
 
-Lire le [guide de reprise daté](docs/ai/REPRISE_PRODUCTION_MULTILINGUE_2026-11-28.md) **avant toute intervention sur les langues ou les articles** : parcours natifs, registres et orchestrateur Spek, preuves privées Agriculture FR/EN, écarts restants. Les états précédents sont historiques; les contrats propriétaires prévalent. Réutiliser avant de développer; vérifier la lacune réelle. Aucune admission, activation ou publication automatique.
+Lire le [guide de reprise daté](docs/ai/REPRISE_PRODUCTION_MULTILINGUE_2026-11-28.md) en complément du point d’entrée courant, avant intervention sur les articles : parcours natifs, registres et orchestrateur Spek, preuves privées Agriculture FR/EN, écarts restants. Les états précédents sont historiques; les contrats propriétaires prévalent. Réutiliser avant de développer; vérifier la lacune réelle. Aucune admission, activation ou publication automatique.
 <!-- kOA-multilingual-resume-20261128:end -->
 
 
@@ -84,10 +84,3 @@ La source normative est `spec/diK-1.0/AGENTS.md`, puis `SPEC_LOCK.md`.
 ## Interface fédérée diK V5.9 — règle additive candidate
 
 Ne jamais traiter `dik.federated-semantic-registry/0.1-candidate` comme une source d’autorité canonique ou une permission de publier. Toute identité locale exige `namespace_id+KQ/KP`; un Q/P Wikidata n’est qu’un alignement externe revu. Le précontrôle vérifie uniquement l’intégrité. Consulter `docs/docs/68_REGISTRE_SEMANTIQUE_FEDERE_INTEROP_V5_9.md`. Les contraintes propriétaire existantes prévalent.
-
-
-<!-- DIK-PROTECTION-ALPHA7-20261201:BEGIN -->
-## Priorité de reprise — 1 décembre 2026
-
-Lire [docs/ETAT_OPERATIONNEL_2026-12-01.md](docs/ETAT_OPERATIONNEL_2026-12-01.md) avant les anciens plans. Alpha7 a terminé le profil 80 et sa réserve mondiale. Ne pas relancer le dump. Protection et audit physique à confirmer, puis fédération.
-<!-- DIK-PROTECTION-ALPHA7-20261201:END -->

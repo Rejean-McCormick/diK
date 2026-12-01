@@ -1,0 +1,848 @@
+{
+  "release": "2026.05.12",
+  "archives": {
+    "cygnet": {
+      "sha256": "65e93f3620d7cc5444350d9e204259e961096138767d9ea73403ade38964cc48",
+      "compressed_bytes": 161470535,
+      "decompressed_bytes": 401182720,
+      "quick_check": "ok",
+      "foreign_key_check_violations": 0
+    },
+    "provenance": {
+      "sha256": "f880cc1c7c01f7046d363a4c58b82dc56cdd7f8adea8d93150d45e22d2d089c8",
+      "compressed_bytes": 104070989,
+      "decompressed_bytes": 324583424,
+      "quick_check": "ok",
+      "foreign_key_check_violations": 0
+    }
+  },
+  "counts": {
+    "relation_types": 30,
+    "languages": 50,
+    "synsets": 189568,
+    "entries": 1509431,
+    "forms": 1548533,
+    "pronunciations": 56341,
+    "senses": 2492424,
+    "definitions": 537612,
+    "synset_relations": 393878,
+    "sense_relations": 123048,
+    "examples": 200905,
+    "sense_examples": 200905,
+    "definition_annotations": 0,
+    "example_annotations": 200905,
+    "resources": 66,
+    "arasaac": 8402,
+    "core_synsets": 4960
+  },
+  "ili": {
+    "identified": 117659,
+    "without_ili": 71909
+  },
+  "languages": [
+    {
+      "code": "cop",
+      "name": "Coptic",
+      "entries": 21967,
+      "senses": 215981,
+      "synsets": 25434
+    },
+    {
+      "code": "fi",
+      "name": "Finnish",
+      "entries": 130710,
+      "senses": 189182,
+      "synsets": 116763
+    },
+    {
+      "code": "en",
+      "name": "English",
+      "entries": 135950,
+      "senses": 185332,
+      "synsets": 107575
+    },
+    {
+      "code": "ja",
+      "name": "Japanese",
+      "entries": 94490,
+      "senses": 158649,
+      "synsets": 57607
+    },
+    {
+      "code": "es",
+      "name": "Spanish",
+      "entries": 92500,
+      "senses": 144408,
+      "synsets": 78508
+    },
+    {
+      "code": "tr",
+      "name": "Turkish",
+      "entries": 85380,
+      "senses": 110001,
+      "synsets": 75656
+    },
+    {
+      "code": "id",
+      "name": "Indonesian",
+      "entries": 41493,
+      "senses": 106977,
+      "synsets": 38220
+    },
+    {
+      "code": "zsm",
+      "name": "Standard Malay",
+      "entries": 39004,
+      "senses": 105747,
+      "synsets": 37370
+    },
+    {
+      "code": "fr",
+      "name": "French",
+      "entries": 56479,
+      "senses": 99909,
+      "synsets": 59412
+    },
+    {
+      "code": "ca",
+      "name": "Catalan",
+      "entries": 68093,
+      "senses": 98856,
+      "synsets": 60462
+    },
+    {
+      "code": "th",
+      "name": "Thai",
+      "entries": 83599,
+      "senses": 95920,
+      "synsets": 73495
+    },
+    {
+      "code": "de",
+      "name": "German",
+      "entries": 70624,
+      "senses": 92559,
+      "synsets": 20140
+    },
+    {
+      "code": "ro",
+      "name": "Romanian",
+      "entries": 52598,
+      "senses": 84636,
+      "synsets": 56026
+    },
+    {
+      "code": "cmn-Hans",
+      "name": "Mandarin Chinese (Simplified)",
+      "entries": 63532,
+      "senses": 80263,
+      "synsets": 42582
+    },
+    {
+      "code": "pt",
+      "name": "Portuguese",
+      "entries": 53600,
+      "senses": 79849,
+      "synsets": 52780
+    },
+    {
+      "code": "it",
+      "name": "Italian",
+      "entries": 48332,
+      "senses": 74140,
+      "synsets": 38310
+    },
+    {
+      "code": "uz",
+      "name": "Uzbek",
+      "entries": 20181,
+      "senses": 62660,
+      "synsets": 28140
+    },
+    {
+      "code": "nl",
+      "name": "Dutch",
+      "entries": 43500,
+      "senses": 60062,
+      "synsets": 30177
+    },
+    {
+      "code": "gl",
+      "name": "Galician",
+      "entries": 40845,
+      "senses": 53069,
+      "synsets": 34769
+    },
+    {
+      "code": "pl",
+      "name": "Polish",
+      "entries": 45421,
+      "senses": 52338,
+      "synsets": 33826
+    },
+    {
+      "code": "eu",
+      "name": "Basque",
+      "entries": 26385,
+      "senses": 48930,
+      "synsets": 29414
+    },
+    {
+      "code": "hr",
+      "name": "Croatian",
+      "entries": 29057,
+      "senses": 47864,
+      "synsets": 23115
+    },
+    {
+      "code": "sk",
+      "name": "Slovak",
+      "entries": 29198,
+      "senses": 43997,
+      "synsets": 18507
+    },
+    {
+      "code": "arb",
+      "name": "Standard Arabic",
+      "entries": 18663,
+      "senses": 38279,
+      "synsets": 10296
+    },
+    {
+      "code": "el",
+      "name": "Greek",
+      "entries": 18261,
+      "senses": 24103,
+      "synsets": 18049
+    },
+    {
+      "code": "lv",
+      "name": "Latvian",
+      "entries": 12079,
+      "senses": 16979,
+      "synsets": 8623
+    },
+    {
+      "code": "yue",
+      "name": "Cantonese",
+      "entries": 11589,
+      "senses": 16210,
+      "synsets": 5110
+    },
+    {
+      "code": "lt",
+      "name": "Lithuanian",
+      "entries": 11417,
+      "senses": 16021,
+      "synsets": 9462
+    },
+    {
+      "code": "is",
+      "name": "Icelandic",
+      "entries": 11573,
+      "senses": 15897,
+      "synsets": 4951
+    },
+    {
+      "code": "sq",
+      "name": "Albanian",
+      "entries": 6489,
+      "senses": 9599,
+      "synsets": 4675
+    },
+    {
+      "code": "bg",
+      "name": "Bulgarian",
+      "entries": 6737,
+      "senses": 8936,
+      "synsets": 4959
+    },
+    {
+      "code": "sv",
+      "name": "Swedish",
+      "entries": 5872,
+      "senses": 6904,
+      "synsets": 6796
+    },
+    {
+      "code": "he",
+      "name": "Hebrew",
+      "entries": 5374,
+      "senses": 6543,
+      "synsets": 5123
+    },
+    {
+      "code": "ckb",
+      "name": "Central Kurdish",
+      "entries": 3885,
+      "senses": 6240,
+      "synsets": 2144
+    },
+    {
+      "code": "da",
+      "name": "Danish",
+      "entries": 4521,
+      "senses": 5859,
+      "synsets": 4476
+    },
+    {
+      "code": "nb",
+      "name": "Norwegian Bokmål",
+      "entries": 4244,
+      "senses": 5586,
+      "synsets": 4455
+    },
+    {
+      "code": "kaw",
+      "name": "Kawi",
+      "entries": 3739,
+      "senses": 5018,
+      "synsets": 2031
+    },
+    {
+      "code": "nn",
+      "name": "Norwegian Nynorsk",
+      "entries": 3436,
+      "senses": 4762,
+      "synsets": 3671
+    },
+    {
+      "code": "abz",
+      "name": "Abui",
+      "entries": 1476,
+      "senses": 3605,
+      "synsets": 1474
+    },
+    {
+      "code": "my",
+      "name": "Burmese",
+      "entries": 2152,
+      "senses": 3042,
+      "synsets": 2042
+    },
+    {
+      "code": "ur",
+      "name": "Urdu",
+      "entries": 659,
+      "senses": 936,
+      "synsets": 911
+    },
+    {
+      "code": "vi",
+      "name": "Vietnamese",
+      "entries": 511,
+      "senses": 772,
+      "synsets": 697
+    },
+    {
+      "code": "ko",
+      "name": "Korean",
+      "entries": 502,
+      "senses": 750,
+      "synsets": 696
+    },
+    {
+      "code": "apc",
+      "name": "North Levantine Arabic",
+      "entries": 493,
+      "senses": 740,
+      "synsets": 608
+    },
+    {
+      "code": "km",
+      "name": "Khmer",
+      "entries": 469,
+      "senses": 727,
+      "synsets": 696
+    },
+    {
+      "code": "fil",
+      "name": "Filipino",
+      "entries": 482,
+      "senses": 727,
+      "synsets": 695
+    },
+    {
+      "code": "lo",
+      "name": "Lao",
+      "entries": 478,
+      "senses": 725,
+      "synsets": 693
+    },
+    {
+      "code": "ru",
+      "name": "Russian",
+      "entries": 474,
+      "senses": 723,
+      "synsets": 692
+    },
+    {
+      "code": "mn",
+      "name": "Mongolian",
+      "entries": 453,
+      "senses": 715,
+      "synsets": 676
+    },
+    {
+      "code": "pt-BR",
+      "name": "Portuguese (Brazil)",
+      "entries": 465,
+      "senses": 697,
+      "synsets": 673
+    }
+  ],
+  "provenance": [
+    {
+      "table": "synsets",
+      "rows": 208854,
+      "orphan_rows": 19286,
+      "matched_items": 189568,
+      "main_items": 189568
+    },
+    {
+      "table": "definitions",
+      "rows": 568826,
+      "orphan_rows": 0,
+      "matched_items": 537612,
+      "main_items": 537612
+    },
+    {
+      "table": "entries",
+      "rows": 1618656,
+      "orphan_rows": 63654,
+      "matched_items": 1509431,
+      "main_items": 1509431
+    },
+    {
+      "table": "senses",
+      "rows": 2561822,
+      "orphan_rows": 57620,
+      "matched_items": 2492424,
+      "main_items": 2492424
+    },
+    {
+      "table": "examples",
+      "rows": 208396,
+      "orphan_rows": 7491,
+      "matched_items": 200905,
+      "main_items": 200905
+    },
+    {
+      "table": "sense_relations",
+      "rows": 74802,
+      "orphan_rows": 1,
+      "matched_items": 74801,
+      "main_items": 123048
+    },
+    {
+      "table": "synset_relations",
+      "rows": 210625,
+      "orphan_rows": 13685,
+      "matched_items": 196940,
+      "main_items": 393878
+    }
+  ],
+  "resources": [
+    {
+      "code": "UzWordnet-uz",
+      "version": "1.0",
+      "label": "The Uzbek Wordnet (UzWordnet)",
+      "licence": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "code": "abwn",
+      "version": "0.1",
+      "label": "Abui Wordnet",
+      "licence": "https://creativecommons.org/licenses/by/"
+    },
+    {
+      "code": "cantown-yue",
+      "version": "1.0",
+      "label": "Cantonese Wordnet",
+      "licence": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "code": "cili",
+      "version": "1.0",
+      "label": "Collaborative Interlingual Index (CILI)",
+      "licence": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "code": "copwn-cop",
+      "version": "1.0",
+      "label": "Coptic Wordnet",
+      "licence": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "code": "kenet",
+      "version": "1.0",
+      "label": "Turkish WordNet KeNet",
+      "licence": "GPL-3"
+    },
+    {
+      "code": "kurdnet",
+      "version": "1.0",
+      "label": "KurdNet (Kurdish WordNet)",
+      "licence": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    {
+      "code": "mow",
+      "version": "0.1.3",
+      "label": "Myanmar Open Wordnet",
+      "licence": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "code": "odenet",
+      "version": "1.4",
+      "label": "Offenes Deutsches WordNet",
+      "licence": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    {
+      "code": "oewn",
+      "version": "2025",
+      "label": "Open English Wordnet",
+      "licence": "https://creativecommons.org/licenses/by/4.0"
+    },
+    {
+      "code": "omw-arb",
+      "version": "2.0",
+      "label": "Arabic WordNet (AWN v2)",
+      "licence": "https://creativecommons.org/licenses/by-sa/3.0/"
+    },
+    {
+      "code": "omw-bg",
+      "version": "2.0",
+      "label": "BulTreeBank Wordnet (BTB-WN)",
+      "licence": "https://creativecommons.org/licenses/by/3.0/"
+    },
+    {
+      "code": "omw-ca",
+      "version": "2.0",
+      "label": "Multilingual Central Repository (Catalan)",
+      "licence": "https://creativecommons.org/licenses/by/3.0/"
+    },
+    {
+      "code": "omw-cmn",
+      "version": "2.0",
+      "label": "Chinese Open Wordnet",
+      "licence": "wordnet"
+    },
+    {
+      "code": "omw-da",
+      "version": "2.0",
+      "label": "DanNet",
+      "licence": "wordnet"
+    },
+    {
+      "code": "omw-el",
+      "version": "2.0",
+      "label": "Greek Wordnet",
+      "licence": "https://opensource.org/licenses/Apache-2.0"
+    },
+    {
+      "code": "omw-es",
+      "version": "2.0",
+      "label": "Multilingual Central Repository (Spanish)",
+      "licence": "https://creativecommons.org/licenses/by/3.0/"
+    },
+    {
+      "code": "omw-eu",
+      "version": "2.0",
+      "label": "Multilingual Central Repository (Basque)",
+      "licence": "https://creativecommons.org/licenses/by/3.0/"
+    },
+    {
+      "code": "omw-fi",
+      "version": "2.0",
+      "label": "FinnWordNet",
+      "licence": "https://creativecommons.org/licenses/by/3.0/"
+    },
+    {
+      "code": "omw-fr",
+      "version": "2.0",
+      "label": "WOLF (Wordnet Libre du Français)",
+      "licence": "http://www.cecill.info/licenses/Licence_CeCILL-C_V1-en.html"
+    },
+    {
+      "code": "omw-gl",
+      "version": "2.0",
+      "label": "Multilingual Central Repository (Galician)",
+      "licence": "https://creativecommons.org/licenses/by/3.0/"
+    },
+    {
+      "code": "omw-he",
+      "version": "2.0",
+      "label": "Hebrew Wordnet",
+      "licence": "wordnet"
+    },
+    {
+      "code": "omw-hr",
+      "version": "2.0",
+      "label": "Croatian Wordnet",
+      "licence": "https://creativecommons.org/licenses/by/3.0/"
+    },
+    {
+      "code": "omw-id",
+      "version": "2.0",
+      "label": "Wordnet Bahasa (Indonesian)",
+      "licence": "https://opensource.org/licenses/MIT/"
+    },
+    {
+      "code": "omw-is",
+      "version": "2.0",
+      "label": "IceWordNet",
+      "licence": "https://creativecommons.org/licenses/by/3.0/"
+    },
+    {
+      "code": "omw-it",
+      "version": "2.0",
+      "label": "MultiWordNet (Italian)",
+      "licence": "https://creativecommons.org/licenses/by/3.0/"
+    },
+    {
+      "code": "omw-iwn",
+      "version": "2.0",
+      "label": "ItalWordNet",
+      "licence": "http://opendefinition.org/licenses/odc-by/"
+    },
+    {
+      "code": "omw-ja",
+      "version": "2.0",
+      "label": "Japanese Wordnet",
+      "licence": "wordnet"
+    },
+    {
+      "code": "omw-lt",
+      "version": "2.0",
+      "label": "Lithuanian  WordNet",
+      "licence": "https://creativecommons.org/licenses/by-sa/3.0/"
+    },
+    {
+      "code": "omw-nb",
+      "version": "2.0",
+      "label": "Norwegian Wordnet (Bokmål)",
+      "licence": "wordnet"
+    },
+    {
+      "code": "omw-nl",
+      "version": "2.0",
+      "label": "Open Dutch WordNet",
+      "licence": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    {
+      "code": "omw-nn",
+      "version": "2.0",
+      "label": "Norwegian Wordnet (Nynorsk)",
+      "licence": "wordnet"
+    },
+    {
+      "code": "omw-pl",
+      "version": "2.0",
+      "label": "plWordNet",
+      "licence": "wordnet"
+    },
+    {
+      "code": "omw-ro",
+      "version": "2.0",
+      "label": "Romanian Wordnet",
+      "licence": "https://creativecommons.org/licenses/by-sa/"
+    },
+    {
+      "code": "omw-sk",
+      "version": "2.0",
+      "label": "Slovak WordNet",
+      "licence": "https://creativecommons.org/licenses/by-sa/3.0/"
+    },
+    {
+      "code": "omw-sq",
+      "version": "2.0",
+      "label": "Albanet",
+      "licence": "https://creativecommons.org/licenses/by/3.0/"
+    },
+    {
+      "code": "omw-sv",
+      "version": "2.0",
+      "label": "WordNet-SALDO",
+      "licence": "https://creativecommons.org/licenses/by/3.0/"
+    },
+    {
+      "code": "omw-th",
+      "version": "2.0",
+      "label": "Thai Wordnet",
+      "licence": "wordnet"
+    },
+    {
+      "code": "omw-zsm",
+      "version": "2.0",
+      "label": "Wordnet Bahasa (Malaysian)",
+      "licence": "https://opensource.org/licenses/MIT/"
+    },
+    {
+      "code": "own-pt",
+      "version": "1.0.0",
+      "label": "OpenWordnet-PT",
+      "licence": "http://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "code": "pwn",
+      "version": "3.0",
+      "label": "Princeton WordNet",
+      "licence": "wordnet"
+    },
+    {
+      "code": "tufs-ar",
+      "version": "2026.04.06",
+      "label": "TUFS Basic Arabic Wordnet",
+      "licence": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "code": "tufs-as",
+      "version": "2026.04.06",
+      "label": "TUFS Basic Arabic, Syrian Wordnet",
+      "licence": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "code": "tufs-de",
+      "version": "2026.04.06",
+      "label": "TUFS Basic German Wordnet",
+      "licence": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "code": "tufs-en",
+      "version": "2026.04.06",
+      "label": "TUFS Basic English Wordnet",
+      "licence": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "code": "tufs-es",
+      "version": "2026.04.06",
+      "label": "TUFS Basic Spanish Wordnet",
+      "licence": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "code": "tufs-fr",
+      "version": "2026.04.06",
+      "label": "TUFS Basic French Wordnet",
+      "licence": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "code": "tufs-id",
+      "version": "2026.04.06",
+      "label": "TUFS Basic Indonesian Wordnet",
+      "licence": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "code": "tufs-ja",
+      "version": "2026.04.06",
+      "label": "TUFS Basic Japanese Wordnet",
+      "licence": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "code": "tufs-km",
+      "version": "2026.04.06",
+      "label": "TUFS Basic Khmer Wordnet",
+      "licence": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "code": "tufs-ko",
+      "version": "2026.04.06",
+      "label": "TUFS Basic Korean Wordnet",
+      "licence": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "code": "tufs-lo",
+      "version": "2026.04.06",
+      "label": "TUFS Basic Lao Wordnet",
+      "licence": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "code": "tufs-mn",
+      "version": "2026.04.06",
+      "label": "TUFS Basic Mongolian Wordnet",
+      "licence": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "code": "tufs-ms",
+      "version": "2026.04.06",
+      "label": "TUFS Basic Malay Wordnet",
+      "licence": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "code": "tufs-my",
+      "version": "2026.04.06",
+      "label": "TUFS Basic Burmese Wordnet",
+      "licence": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "code": "tufs-pb",
+      "version": "2026.04.06",
+      "label": "TUFS Basic Portuguese, Brazilian Wordnet",
+      "licence": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "code": "tufs-pt",
+      "version": "2026.04.06",
+      "label": "TUFS Basic Portuguese Wordnet",
+      "licence": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "code": "tufs-ru",
+      "version": "2026.04.06",
+      "label": "TUFS Basic Russian Wordnet",
+      "licence": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "code": "tufs-th",
+      "version": "2026.04.06",
+      "label": "TUFS Basic Thai Wordnet",
+      "licence": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "code": "tufs-tl",
+      "version": "2026.04.06",
+      "label": "TUFS Basic Filipino Wordnet",
+      "licence": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "code": "tufs-tr",
+      "version": "2026.04.06",
+      "label": "TUFS Basic Turkish Wordnet",
+      "licence": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "code": "tufs-ur",
+      "version": "2026.04.06",
+      "label": "TUFS Basic Urdu Wordnet",
+      "licence": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "code": "tufs-vi",
+      "version": "2026.04.06",
+      "label": "TUFS Basic Vietnamese Wordnet",
+      "licence": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "code": "tufs-zh",
+      "version": "2026.04.06",
+      "label": "TUFS Basic Chinese, Mandarin Wordnet",
+      "licence": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "code": "wnkaw",
+      "version": "2026.03.14",
+      "label": "Old Javanese Wordnet",
+      "licence": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "code": "wordnet_lv",
+      "version": "1.0",
+      "label": "Latvian Wordnet",
+      "licence": "https://creativecommons.org/licenses/by-nc/4.0/"
+    }
+  ],
+  "notes": [
+    "Cross-database orphans are not SQLite integrity errors. Cause not proven; no automatic activation.",
+    "Row IDs are local to this release; no native Wikidata mapping table found.",
+    "Licences are source declarations, not clearance."
+  ]
+}

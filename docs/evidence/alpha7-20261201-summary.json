@@ -1,0 +1,3176 @@
+{
+  "source_report_sha256": "fbfa0b90378ba22e1e6d0205aa9daee4ebfa1483b61c23c3996a0760c16013ca",
+  "source_archive": "DIK_V600_ALPHA7_20261201_075315_704066_RAPPORT.zip",
+  "status": "selection_complete",
+  "error": null,
+  "profile": "80",
+  "output": "W:\\diK\\wikidata-base-v6-alpha7\\sha1-c5bfd59f16c6cdf906ead1190d99729108e961be",
+  "workspace": "%LOCALAPPDATA%\\Kristal\\diK\\v600-alpha7",
+  "state": {
+    "version": "6.0-alpha7",
+    "source": {
+      "sha1": "c5bfd59f16c6cdf906ead1190d99729108e961be",
+      "path": "D:\\EncyKlopedia\\10_sources\\wikidata\\dumps\\current\\wikidata-20260922-all.json.bz2",
+      "bytes": 103222517992,
+      "mtime_ns": 1790385449442173100,
+      "expected_q": 121766444,
+      "expected_entities": 121780373
+    },
+    "progress": {
+      "line": 121780375,
+      "entities": 121780373,
+      "q": 121766444,
+      "p": 13929,
+      "other": {},
+      "prefix_sha256": "40ee26e5b10387a3b6ce05d3018032a99f9621b331783bf097473d0c2894ab72",
+      "complete": true,
+      "batch": 6090
+    },
+    "streams": {
+      "aae": {
+        "bytes": 668,
+        "rows": 11
+      },
+      "abs": {
+        "bytes": 1506125,
+        "rows": 153010
+      },
+      "aig": {
+        "bytes": 11764,
+        "rows": 302
+      },
+      "alt": {
+        "bytes": 1490538,
+        "rows": 111899
+      },
+      "ase": {
+        "bytes": 1508286,
+        "rows": 153026
+      },
+      "bag": {
+        "bytes": 2452,
+        "rows": 86
+      },
+      "ban-bali": {
+        "bytes": 27462,
+        "rows": 769
+      },
+      "bas": {
+        "bytes": 6112,
+        "rows": 217
+      },
+      "bax": {
+        "bytes": 1252,
+        "rows": 42
+      },
+      "bbj": {
+        "bytes": 2579,
+        "rows": 96
+      },
+      "bci": {
+        "bytes": 4411,
+        "rows": 77
+      },
+      "be-x-old": {
+        "bytes": 31104,
+        "rows": 953
+      },
+      "bfd": {
+        "bytes": 364,
+        "rows": 6
+      },
+      "bfw": {
+        "bytes": 288,
+        "rows": 3
+      },
+      "bgc": {
+        "bytes": 530,
+        "rows": 5
+      },
+      "bh": {
+        "bytes": 39036,
+        "rows": 3014
+      },
+      "bkc": {
+        "bytes": 2400,
+        "rows": 87
+      },
+      "bkh": {
+        "bytes": 2288,
+        "rows": 86
+      },
+      "bkm": {
+        "bytes": 2472,
+        "rows": 88
+      },
+      "bqz": {
+        "bytes": 287,
+        "rows": 4
+      },
+      "btm": {
+        "bytes": 1642475,
+        "rows": 160748
+      },
+      "bug-bugi": {
+        "bytes": 1241,
+        "rows": 14
+      },
+      "byv": {
+        "bytes": 2331,
+        "rows": 86
+      },
+      "ccp": {
+        "bytes": 7758,
+        "rows": 1201
+      },
+      "cdo-hant": {
+        "bytes": 1225,
+        "rows": 29
+      },
+      "cdo-latn": {
+        "bytes": 981,
+        "rows": 19
+      },
+      "cop": {
+        "bytes": 3828,
+        "rows": 46
+      },
+      "cpx": {
+        "bytes": 1364,
+        "rows": 25
+      },
+      "cpx-hans": {
+        "bytes": 419,
+        "rows": 6
+      },
+      "cpx-hant": {
+        "bytes": 477,
+        "rows": 7
+      },
+      "cpx-latn": {
+        "bytes": 526,
+        "rows": 9
+      },
+      "crh-ro": {
+        "bytes": 8375,
+        "rows": 266
+      },
+      "dlg": {
+        "bytes": 622,
+        "rows": 7
+      },
+      "dso": {
+        "bytes": 567,
+        "rows": 6
+      },
+      "es-formal": {
+        "bytes": 1531664,
+        "rows": 151885
+      },
+      "eto": {
+        "bytes": 2722,
+        "rows": 92
+      },
+      "etu": {
+        "bytes": 2387,
+        "rows": 86
+      },
+      "ewo": {
+        "bytes": 2438,
+        "rows": 89
+      },
+      "fmp": {
+        "bytes": 2871,
+        "rows": 108
+      },
+      "frs": {
+        "bytes": 209,
+        "rows": 3
+      },
+      "fvr": {
+        "bytes": 532,
+        "rows": 7
+      },
+      "gcf": {
+        "bytes": 439,
+        "rows": 7
+      },
+      "gju-arab": {
+        "bytes": 298,
+        "rows": 3
+      },
+      "gju-deva": {
+        "bytes": 328,
+        "rows": 3
+      },
+      "gld": {
+        "bytes": 1542,
+        "rows": 28
+      },
+      "gya": {
+        "bytes": 2210,
+        "rows": 86
+      },
+      "hak-hans": {
+        "bytes": 449,
+        "rows": 7
+      },
+      "hak-hant": {
+        "bytes": 3563,
+        "rows": 83
+      },
+      "hak-latn": {
+        "bytes": 1896,
+        "rows": 33
+      },
+      "hke": {
+        "bytes": 363,
+        "rows": 5
+      },
+      "hno": {
+        "bytes": 5891,
+        "rows": 126
+      },
+      "hoc-latn": {
+        "bytes": 219,
+        "rows": 3
+      },
+      "hsn": {
+        "bytes": 1217,
+        "rows": 25
+      },
+      "hu-formal": {
+        "bytes": 1506084,
+        "rows": 152951
+      },
+      "ibb": {
+        "bytes": 10071,
+        "rows": 206
+      },
+      "isu": {
+        "bytes": 2682,
+        "rows": 90
+      },
+      "isv-cyrl": {
+        "bytes": 17909,
+        "rows": 572
+      },
+      "isv-latn": {
+        "bytes": 13458,
+        "rows": 525
+      },
+      "ker": {
+        "bytes": 2323,
+        "rows": 86
+      },
+      "kgg": {
+        "bytes": 212,
+        "rows": 3
+      },
+      "kjh": {
+        "bytes": 2049,
+        "rows": 30
+      },
+      "kjp": {
+        "bytes": 2159643,
+        "rows": 249354
+      },
+      "ksf": {
+        "bytes": 452,
+        "rows": 7
+      },
+      "ksw": {
+        "bytes": 790,
+        "rows": 8
+      },
+      "lem": {
+        "bytes": 2489,
+        "rows": 86
+      },
+      "ljp": {
+        "bytes": 20634,
+        "rows": 578
+      },
+      "lns": {
+        "bytes": 2316,
+        "rows": 86
+      },
+      "mcp": {
+        "bytes": 2551,
+        "rows": 86
+      },
+      "mnc": {
+        "bytes": 163441,
+        "rows": 5537
+      },
+      "mnc-latn": {
+        "bytes": 655,
+        "rows": 13
+      },
+      "mnc-mong": {
+        "bytes": 536,
+        "rows": 6
+      },
+      "mua": {
+        "bytes": 4532,
+        "rows": 154
+      },
+      "nge": {
+        "bytes": 341,
+        "rows": 6
+      },
+      "nit": {
+        "bytes": 328,
+        "rows": 4
+      },
+      "nl-informal": {
+        "bytes": 1488986,
+        "rows": 150809
+      },
+      "nla": {
+        "bytes": 2023,
+        "rows": 66
+      },
+      "nmg": {
+        "bytes": 2301,
+        "rows": 87
+      },
+      "nmz": {
+        "bytes": 441,
+        "rows": 6
+      },
+      "nnh": {
+        "bytes": 2555,
+        "rows": 87
+      },
+      "nnz": {
+        "bytes": 346,
+        "rows": 6
+      },
+      "nqo": {
+        "bytes": 2790337,
+        "rows": 285307
+      },
+      "nyn": {
+        "bytes": 5792,
+        "rows": 133
+      },
+      "nyo": {
+        "bytes": 450,
+        "rows": 7
+      },
+      "osa-latn": {
+        "bytes": 492,
+        "rows": 8
+      },
+      "rmf": {
+        "bytes": 1618082,
+        "rows": 157285
+      },
+      "rut": {
+        "bytes": 528,
+        "rows": 9
+      },
+      "sas": {
+        "bytes": 3376,
+        "rows": 60
+      },
+      "se-fi": {
+        "bytes": 1297,
+        "rows": 25
+      },
+      "se-no": {
+        "bytes": 1367,
+        "rows": 26
+      },
+      "se-se": {
+        "bytes": 695,
+        "rows": 12
+      },
+      "sh-cyrl": {
+        "bytes": 12072,
+        "rows": 164
+      },
+      "sh-latn": {
+        "bytes": 5256,
+        "rows": 90
+      },
+      "shy-latn": {
+        "bytes": 1508435,
+        "rows": 153086
+      },
+      "sjd": {
+        "bytes": 1627156,
+        "rows": 156699
+      },
+      "skr-arab": {
+        "bytes": 2147861,
+        "rows": 250807
+      },
+      "sro": {
+        "bytes": 543,
+        "rows": 9
+      },
+      "sty": {
+        "bytes": 1509616,
+        "rows": 153080
+      },
+      "sva": {
+        "bytes": 286,
+        "rows": 4
+      },
+      "tdd": {
+        "bytes": 51141,
+        "rows": 1017
+      },
+      "thq": {
+        "bytes": 337,
+        "rows": 3
+      },
+      "tig": {
+        "bytes": 8158,
+        "rows": 183
+      },
+      "tly-cyrl": {
+        "bytes": 599,
+        "rows": 8
+      },
+      "tpv": {
+        "bytes": 306,
+        "rows": 5
+      },
+      "ttj": {
+        "bytes": 445,
+        "rows": 7
+      },
+      "tvu": {
+        "bytes": 2399,
+        "rows": 86
+      },
+      "uz-latn": {
+        "bytes": 1507941,
+        "rows": 153045
+      },
+      "vmw": {
+        "bytes": 698,
+        "rows": 10
+      },
+      "vut": {
+        "bytes": 2341,
+        "rows": 86
+      },
+      "wlx": {
+        "bytes": 39595,
+        "rows": 585
+      },
+      "wuu-hans": {
+        "bytes": 3457,
+        "rows": 80
+      },
+      "wuu-hant": {
+        "bytes": 5554,
+        "rows": 113
+      },
+      "wya": {
+        "bytes": 427,
+        "rows": 7
+      },
+      "yas": {
+        "bytes": 2443,
+        "rows": 87
+      },
+      "yat": {
+        "bytes": 2474,
+        "rows": 86
+      },
+      "ybb": {
+        "bytes": 42643,
+        "rows": 1304
+      },
+      "yue-hans": {
+        "bytes": 4024,
+        "rows": 83
+      },
+      "yue-hant": {
+        "bytes": 4087,
+        "rows": 81
+      },
+      "zgh-latn": {
+        "bytes": 310,
+        "rows": 5
+      },
+      "zh-classical": {
+        "bytes": 338,
+        "rows": 6
+      },
+      "zh-min-nan": {
+        "bytes": 1729,
+        "rows": 23
+      },
+      "zh-yue": {
+        "bytes": 9443,
+        "rows": 1203
+      },
+      "pap-aw": {
+        "bytes": 40121,
+        "rows": 1297
+      },
+      "wes": {
+        "bytes": 26019,
+        "rows": 648
+      },
+      "rsk": {
+        "bytes": 66234,
+        "rows": 1830
+      },
+      "uz-cyrl": {
+        "bytes": 1543925,
+        "rows": 153769
+      },
+      "abr": {
+        "bytes": 10887,
+        "rows": 183
+      },
+      "hyw": {
+        "bytes": 22176580,
+        "rows": 3190199
+      },
+      "isv": {
+        "bytes": 25995,
+        "rows": 732
+      },
+      "mcn": {
+        "bytes": 18407,
+        "rows": 738
+      },
+      "mni": {
+        "bytes": 4343480,
+        "rows": 837820
+      },
+      "rki": {
+        "bytes": 87114,
+        "rows": 2106
+      },
+      "skr": {
+        "bytes": 1914572,
+        "rows": 166175
+      },
+      "zgh": {
+        "bytes": 1717462,
+        "rows": 159371
+      },
+      "de-formal": {
+        "bytes": 1520636,
+        "rows": 151389
+      },
+      "ryu": {
+        "bytes": 10827548,
+        "rows": 2524632
+      },
+      "aa": {
+        "bytes": 5714731,
+        "rows": 497386
+      },
+      "ab": {
+        "bytes": 7679117,
+        "rows": 714639
+      },
+      "ace": {
+        "bytes": 38299392,
+        "rows": 8503508
+      },
+      "acf": {
+        "bytes": 1457,
+        "rows": 42
+      },
+      "acm": {
+        "bytes": 418221,
+        "rows": 42268
+      },
+      "ady": {
+        "bytes": 6087044,
+        "rows": 538934
+      },
+      "ady-cyrl": {
+        "bytes": 4751380,
+        "rows": 429589
+      },
+      "aeb": {
+        "bytes": 4734787,
+        "rows": 429225
+      },
+      "aeb-arab": {
+        "bytes": 4852908,
+        "rows": 436296
+      },
+      "aeb-latn": {
+        "bytes": 4827224,
+        "rows": 439574
+      },
+      "af": {
+        "bytes": 55131689,
+        "rows": 9751352
+      },
+      "agq": {
+        "bytes": 6991,
+        "rows": 195
+      },
+      "ak": {
+        "bytes": 7292628,
+        "rows": 718049
+      },
+      "aln": {
+        "bytes": 5555172,
+        "rows": 487467
+      },
+      "als": {
+        "bytes": 1216208,
+        "rows": 105560
+      },
+      "am": {
+        "bytes": 8235385,
+        "rows": 851617
+      },
+      "ami": {
+        "bytes": 57429,
+        "rows": 3638
+      },
+      "ang": {
+        "bytes": 7735275,
+        "rows": 745176
+      },
+      "ann": {
+        "bytes": 18979,
+        "rows": 632
+      },
+      "anp": {
+        "bytes": 5661463,
+        "rows": 585275
+      },
+      "apc": {
+        "bytes": 62622,
+        "rows": 1668
+      },
+      "arc": {
+        "bytes": 6853891,
+        "rows": 681073
+      },
+      "arn": {
+        "bytes": 5593663,
+        "rows": 489355
+      },
+      "arq": {
+        "bytes": 6527939,
+        "rows": 736501
+      },
+      "ary": {
+        "bytes": 33802931,
+        "rows": 5783005
+      },
+      "arz": {
+        "bytes": 53777191,
+        "rows": 7515682
+      },
+      "atj": {
+        "bytes": 7155839,
+        "rows": 714311
+      },
+      "av": {
+        "bytes": 7467959,
+        "rows": 763825
+      },
+      "avk": {
+        "bytes": 6775067,
+        "rows": 583949
+      },
+      "awa": {
+        "bytes": 7002156,
+        "rows": 638330
+      },
+      "ay": {
+        "bytes": 7714361,
+        "rows": 745462
+      },
+      "az": {
+        "bytes": 30080983,
+        "rows": 3692608
+      },
+      "azb": {
+        "bytes": 10807364,
+        "rows": 974778
+      },
+      "ba": {
+        "bytes": 37311919,
+        "rows": 7693135
+      },
+      "ban": {
+        "bytes": 8213044,
+        "rows": 685776
+      },
+      "bar": {
+        "bytes": 49685872,
+        "rows": 8864422
+      },
+      "bat-smg": {
+        "bytes": 1121469,
+        "rows": 89905
+      },
+      "bbc": {
+        "bytes": 5849842,
+        "rows": 511553
+      },
+      "bbc-latn": {
+        "bytes": 5134549,
+        "rows": 512540
+      },
+      "bcc": {
+        "bytes": 5409136,
+        "rows": 528367
+      },
+      "bcl": {
+        "bytes": 8310155,
+        "rows": 845280
+      },
+      "bdr": {
+        "bytes": 23079,
+        "rows": 600
+      },
+      "bew": {
+        "bytes": 945891,
+        "rows": 59038
+      },
+      "bgn": {
+        "bytes": 5360094,
+        "rows": 525618
+      },
+      "bho": {
+        "bytes": 31562990,
+        "rows": 6729162
+      },
+      "bi": {
+        "bytes": 6749716,
+        "rows": 665551
+      },
+      "bjn": {
+        "bytes": 28139768,
+        "rows": 6479152
+      },
+      "blk": {
+        "bytes": 189087,
+        "rows": 4580
+      },
+      "bm": {
+        "bytes": 8257258,
+        "rows": 796746
+      },
+      "bo": {
+        "bytes": 7617209,
+        "rows": 787317
+      },
+      "bol": {
+        "bytes": 1412,
+        "rows": 42
+      },
+      "bpy": {
+        "bytes": 13302455,
+        "rows": 2346947
+      },
+      "bqi": {
+        "bytes": 5404348,
+        "rows": 527908
+      },
+      "brh": {
+        "bytes": 5474813,
+        "rows": 474896
+      },
+      "bto": {
+        "bytes": 4910060,
+        "rows": 445266
+      },
+      "bug": {
+        "bytes": 26426316,
+        "rows": 6308059
+      },
+      "bxr": {
+        "bytes": 5769004,
+        "rows": 633107
+      },
+      "cak": {
+        "bytes": 2324,
+        "rows": 57
+      },
+      "cal": {
+        "bytes": 1601,
+        "rows": 44
+      },
+      "cbk-zam": {
+        "bytes": 6459645,
+        "rows": 658879
+      },
+      "cdo": {
+        "bytes": 7014353,
+        "rows": 746196
+      },
+      "ce": {
+        "bytes": 22513009,
+        "rows": 2443596
+      },
+      "ch": {
+        "bytes": 6293800,
+        "rows": 635732
+      },
+      "chn": {
+        "bytes": 1751,
+        "rows": 47
+      },
+      "cho": {
+        "bytes": 5631253,
+        "rows": 491735
+      },
+      "chr": {
+        "bytes": 6666033,
+        "rows": 727871
+      },
+      "chy": {
+        "bytes": 6295509,
+        "rows": 638775
+      },
+      "cnh": {
+        "bytes": 2163,
+        "rows": 50
+      },
+      "co": {
+        "bytes": 19106612,
+        "rows": 1690176
+      },
+      "cps": {
+        "bytes": 4910939,
+        "rows": 445421
+      },
+      "cr": {
+        "bytes": 6256187,
+        "rows": 624199
+      },
+      "crh": {
+        "bytes": 5738793,
+        "rows": 746753
+      },
+      "crh-cyrl": {
+        "bytes": 4758749,
+        "rows": 429847
+      },
+      "crh-latn": {
+        "bytes": 6457070,
+        "rows": 658455
+      },
+      "csb": {
+        "bytes": 9003419,
+        "rows": 948703
+      },
+      "cu": {
+        "bytes": 6207338,
+        "rows": 615978
+      },
+      "cv": {
+        "bytes": 11561636,
+        "rows": 1086798
+      },
+      "cy": {
+        "bytes": 79411537,
+        "rows": 11309435
+      },
+      "dag": {
+        "bytes": 9499055,
+        "rows": 863727
+      },
+      "dga": {
+        "bytes": 237135,
+        "rows": 4861
+      },
+      "din": {
+        "bytes": 4911166,
+        "rows": 444685
+      },
+      "diq": {
+        "bytes": 7563265,
+        "rows": 804255
+      },
+      "dsb": {
+        "bytes": 7978034,
+        "rows": 831551
+      },
+      "dtp": {
+        "bytes": 6139401,
+        "rows": 601919
+      },
+      "dty": {
+        "bytes": 22985659,
+        "rows": 5230857
+      },
+      "dua": {
+        "bytes": 5572,
+        "rows": 174
+      },
+      "dv": {
+        "bytes": 41414811,
+        "rows": 4061801
+      },
+      "dz": {
+        "bytes": 5460737,
+        "rows": 528189
+      },
+      "ee": {
+        "bytes": 7870773,
+        "rows": 744259
+      },
+      "efi": {
+        "bytes": 2056,
+        "rows": 52
+      },
+      "egl": {
+        "bytes": 5086440,
+        "rows": 456609
+      },
+      "eml": {
+        "bytes": 8759572,
+        "rows": 960504
+      },
+      "ext": {
+        "bytes": 58585875,
+        "rows": 4617382
+      },
+      "fat": {
+        "bytes": 319581,
+        "rows": 21767
+      },
+      "ff": {
+        "bytes": 8244523,
+        "rows": 774374
+      },
+      "fit": {
+        "bytes": 8236189,
+        "rows": 792147
+      },
+      "fiu-vro": {
+        "bytes": 1189446,
+        "rows": 96174
+      },
+      "fj": {
+        "bytes": 7683203,
+        "rows": 734991
+      },
+      "fkv": {
+        "bytes": 1551295,
+        "rows": 155320
+      },
+      "fo": {
+        "bytes": 31542516,
+        "rows": 6620745
+      },
+      "fon": {
+        "bytes": 132600,
+        "rows": 3574
+      },
+      "frc": {
+        "bytes": 7920826,
+        "rows": 820240
+      },
+      "frp": {
+        "bytes": 16890413,
+        "rows": 1514727
+      },
+      "frr": {
+        "bytes": 13740177,
+        "rows": 2008068
+      },
+      "fur": {
+        "bytes": 17443360,
+        "rows": 1598232
+      },
+      "ga": {
+        "bytes": 211065682,
+        "rows": 22662852
+      },
+      "gag": {
+        "bytes": 7629754,
+        "rows": 740887
+      },
+      "gan": {
+        "bytes": 17140029,
+        "rows": 1734194
+      },
+      "gan-hans": {
+        "bytes": 14901790,
+        "rows": 1470400
+      },
+      "gan-hant": {
+        "bytes": 8517490,
+        "rows": 728959
+      },
+      "gcr": {
+        "bytes": 4507850,
+        "rows": 723418
+      },
+      "gd": {
+        "bytes": 20711329,
+        "rows": 1953713
+      },
+      "glk": {
+        "bytes": 8164966,
+        "rows": 818187
+      },
+      "gn": {
+        "bytes": 25130862,
+        "rows": 5560851
+      },
+      "gom": {
+        "bytes": 6217058,
+        "rows": 542945
+      },
+      "gom-deva": {
+        "bytes": 5403504,
+        "rows": 526324
+      },
+      "gom-latn": {
+        "bytes": 4833024,
+        "rows": 439826
+      },
+      "gor": {
+        "bytes": 7082053,
+        "rows": 609195
+      },
+      "got": {
+        "bytes": 7763639,
+        "rows": 719911
+      },
+      "grc": {
+        "bytes": 5014654,
+        "rows": 447885
+      },
+      "guc": {
+        "bytes": 525319,
+        "rows": 49563
+      },
+      "gur": {
+        "bytes": 196918,
+        "rows": 4620
+      },
+      "guw": {
+        "bytes": 100884,
+        "rows": 3023
+      },
+      "gv": {
+        "bytes": 28632551,
+        "rows": 6030269
+      },
+      "hak": {
+        "bytes": 7520009,
+        "rows": 839013
+      },
+      "haw": {
+        "bytes": 6492186,
+        "rows": 657501
+      },
+      "hif": {
+        "bytes": 8030329,
+        "rows": 834470
+      },
+      "hif-latn": {
+        "bytes": 5720716,
+        "rows": 505031
+      },
+      "hil": {
+        "bytes": 4978002,
+        "rows": 448414
+      },
+      "ho": {
+        "bytes": 5633047,
+        "rows": 492359
+      },
+      "hoc": {
+        "bytes": 1524,
+        "rows": 41
+      },
+      "hrx": {
+        "bytes": 4988920,
+        "rows": 449124
+      },
+      "hsb": {
+        "bytes": 28608391,
+        "rows": 5873181
+      },
+      "ht": {
+        "bytes": 8187174,
+        "rows": 866783
+      },
+      "hz": {
+        "bytes": 5617123,
+        "rows": 490860
+      },
+      "ia": {
+        "bytes": 86726602,
+        "rows": 10930585
+      },
+      "iba": {
+        "bytes": 139652,
+        "rows": 4798
+      },
+      "ie": {
+        "bytes": 63357080,
+        "rows": 5194204
+      },
+      "ig": {
+        "bytes": 28925019,
+        "rows": 2533120
+      },
+      "igl": {
+        "bytes": 318631,
+        "rows": 8915
+      },
+      "ii": {
+        "bytes": 4747569,
+        "rows": 430079
+      },
+      "ik": {
+        "bytes": 5687381,
+        "rows": 492325
+      },
+      "ike-cans": {
+        "bytes": 4802663,
+        "rows": 432657
+      },
+      "ike-latn": {
+        "bytes": 5519165,
+        "rows": 484792
+      },
+      "ilo": {
+        "bytes": 31086344,
+        "rows": 7265607
+      },
+      "inh": {
+        "bytes": 5016869,
+        "rows": 442884
+      },
+      "io": {
+        "bytes": 81987785,
+        "rows": 7503004
+      },
+      "iu": {
+        "bytes": 5804563,
+        "rows": 500669
+      },
+      "jam": {
+        "bytes": 7941969,
+        "rows": 740380
+      },
+      "jbo": {
+        "bytes": 6331434,
+        "rows": 634471
+      },
+      "jut": {
+        "bytes": 8084391,
+        "rows": 785158
+      },
+      "jv": {
+        "bytes": 33984886,
+        "rows": 7053850
+      },
+      "jv-java": {
+        "bytes": 484,
+        "rows": 5
+      },
+      "kaa": {
+        "bytes": 8522409,
+        "rows": 1024981
+      },
+      "kab": {
+        "bytes": 7909527,
+        "rows": 729892
+      },
+      "kai": {
+        "bytes": 31894,
+        "rows": 966
+      },
+      "kaj": {
+        "bytes": 8986,
+        "rows": 339
+      },
+      "kbd": {
+        "bytes": 4867359,
+        "rows": 434545
+      },
+      "kbd-cyrl": {
+        "bytes": 4754046,
+        "rows": 429729
+      },
+      "kbp": {
+        "bytes": 4930585,
+        "rows": 446015
+      },
+      "kcg": {
+        "bytes": 215725,
+        "rows": 4060
+      },
+      "kea": {
+        "bytes": 4950671,
+        "rows": 447225
+      },
+      "kg": {
+        "bytes": 15435493,
+        "rows": 1406009
+      },
+      "kge": {
+        "bytes": 85456,
+        "rows": 3761
+      },
+      "kha": {
+        "bytes": 21981,
+        "rows": 355
+      },
+      "khw": {
+        "bytes": 4730242,
+        "rows": 429239
+      },
+      "ki": {
+        "bytes": 6344256,
+        "rows": 639146
+      },
+      "kiu": {
+        "bytes": 4784428,
+        "rows": 431931
+      },
+      "kj": {
+        "bytes": 5591538,
+        "rows": 488989
+      },
+      "kk": {
+        "bytes": 17229442,
+        "rows": 1546314
+      },
+      "kk-arab": {
+        "bytes": 5988310,
+        "rows": 522372
+      },
+      "kk-cn": {
+        "bytes": 5291075,
+        "rows": 467546
+      },
+      "kk-cyrl": {
+        "bytes": 9852849,
+        "rows": 800427
+      },
+      "kk-kz": {
+        "bytes": 9004726,
+        "rows": 739197
+      },
+      "kk-latn": {
+        "bytes": 8947500,
+        "rows": 839637
+      },
+      "kk-tr": {
+        "bytes": 8143474,
+        "rows": 779655
+      },
+      "kl": {
+        "bytes": 7412377,
+        "rows": 726835
+      },
+      "km": {
+        "bytes": 8046313,
+        "rows": 907186
+      },
+      "knc": {
+        "bytes": 638312,
+        "rows": 35229
+      },
+      "ko-kp": {
+        "bytes": 4857335,
+        "rows": 437314
+      },
+      "koi": {
+        "bytes": 5749689,
+        "rows": 598441
+      },
+      "kr": {
+        "bytes": 5128682,
+        "rows": 457012
+      },
+      "krc": {
+        "bytes": 5348120,
+        "rows": 544612
+      },
+      "kri": {
+        "bytes": 4894103,
+        "rows": 443914
+      },
+      "krj": {
+        "bytes": 5636695,
+        "rows": 490682
+      },
+      "krl": {
+        "bytes": 4891829,
+        "rows": 443714
+      },
+      "ks": {
+        "bytes": 7210236,
+        "rows": 845629
+      },
+      "ks-arab": {
+        "bytes": 4733444,
+        "rows": 429294
+      },
+      "ks-deva": {
+        "bytes": 5388615,
+        "rows": 525723
+      },
+      "ksh": {
+        "bytes": 9730802,
+        "rows": 1101338
+      },
+      "ku": {
+        "bytes": 27410182,
+        "rows": 5615072
+      },
+      "ku-arab": {
+        "bytes": 4838574,
+        "rows": 435357
+      },
+      "ku-latn": {
+        "bytes": 10648650,
+        "rows": 1694699
+      },
+      "kum": {
+        "bytes": 1507727,
+        "rows": 153066
+      },
+      "kus": {
+        "bytes": 116142,
+        "rows": 2431
+      },
+      "kv": {
+        "bytes": 4976723,
+        "rows": 441635
+      },
+      "kw": {
+        "bytes": 25631744,
+        "rows": 5676809
+      },
+      "ky": {
+        "bytes": 33322740,
+        "rows": 7538684
+      },
+      "lad": {
+        "bytes": 8983816,
+        "rows": 952385
+      },
+      "lbe": {
+        "bytes": 4806606,
+        "rows": 431822
+      },
+      "lez": {
+        "bytes": 5424584,
+        "rows": 545914
+      },
+      "lfn": {
+        "bytes": 7712978,
+        "rows": 731160
+      },
+      "lg": {
+        "bytes": 6088567,
+        "rows": 505513
+      },
+      "lij": {
+        "bytes": 15463824,
+        "rows": 1306669
+      },
+      "liv": {
+        "bytes": 4839989,
+        "rows": 440092
+      },
+      "lki": {
+        "bytes": 5419605,
+        "rows": 528542
+      },
+      "lkt": {
+        "bytes": 1329,
+        "rows": 40
+      },
+      "lld": {
+        "bytes": 3583990,
+        "rows": 227719
+      },
+      "lmo": {
+        "bytes": 9086299,
+        "rows": 910378
+      },
+      "ln": {
+        "bytes": 6518145,
+        "rows": 660627
+      },
+      "lo": {
+        "bytes": 7441852,
+        "rows": 820816
+      },
+      "loz": {
+        "bytes": 5432718,
+        "rows": 479922
+      },
+      "lrc": {
+        "bytes": 5397594,
+        "rows": 527460
+      },
+      "lt": {
+        "bytes": 106698424,
+        "rows": 17521833
+      },
+      "ltg": {
+        "bytes": 5542663,
+        "rows": 485550
+      },
+      "lua": {
+        "bytes": 54546,
+        "rows": 762
+      },
+      "lus": {
+        "bytes": 5434752,
+        "rows": 479988
+      },
+      "luz": {
+        "bytes": 5980416,
+        "rows": 565155
+      },
+      "lzh": {
+        "bytes": 17920076,
+        "rows": 1947234
+      },
+      "lzz": {
+        "bytes": 5470546,
+        "rows": 474684
+      },
+      "mad": {
+        "bytes": 1380117,
+        "rows": 85326
+      },
+      "mag": {
+        "bytes": 328337,
+        "rows": 7333
+      },
+      "mai": {
+        "bytes": 6513799,
+        "rows": 655099
+      },
+      "map-bms": {
+        "bytes": 24160629,
+        "rows": 5478874
+      },
+      "mdf": {
+        "bytes": 6129239,
+        "rows": 641790
+      },
+      "mg": {
+        "bytes": 16746061,
+        "rows": 1513653
+      },
+      "mh": {
+        "bytes": 5544795,
+        "rows": 486339
+      },
+      "mhr": {
+        "bytes": 9726384,
+        "rows": 906636
+      },
+      "mi": {
+        "bytes": 9597553,
+        "rows": 987041
+      },
+      "ml": {
+        "bytes": 83871328,
+        "rows": 11367889
+      },
+      "mn": {
+        "bytes": 32215209,
+        "rows": 6541174
+      },
+      "mnw": {
+        "bytes": 3549516,
+        "rows": 311414
+      },
+      "mo": {
+        "bytes": 5495752,
+        "rows": 475491
+      },
+      "mos": {
+        "bytes": 449449,
+        "rows": 74694
+      },
+      "mrh": {
+        "bytes": 2281,
+        "rows": 53
+      },
+      "mrj": {
+        "bytes": 5034051,
+        "rows": 444779
+      },
+      "ms-arab": {
+        "bytes": 1361573,
+        "rows": 89793
+      },
+      "mt": {
+        "bytes": 11350122,
+        "rows": 1184681
+      },
+      "mui": {
+        "bytes": 1711,
+        "rows": 46
+      },
+      "mus": {
+        "bytes": 5732174,
+        "rows": 498735
+      },
+      "mwl": {
+        "bytes": 7419066,
+        "rows": 829084
+      },
+      "my": {
+        "bytes": 28689243,
+        "rows": 5764124
+      },
+      "myv": {
+        "bytes": 5510622,
+        "rows": 479065
+      },
+      "mzn": {
+        "bytes": 9726840,
+        "rows": 1158419
+      },
+      "na": {
+        "bytes": 5696360,
+        "rows": 496539
+      },
+      "nah": {
+        "bytes": 5910298,
+        "rows": 516199
+      },
+      "nan": {
+        "bytes": 151348736,
+        "rows": 31419738
+      },
+      "nan-hani": {
+        "bytes": 105703,
+        "rows": 2558
+      },
+      "nan-hant": {
+        "bytes": 150839,
+        "rows": 3983
+      },
+      "nan-latn-pehoeji": {
+        "bytes": 169624,
+        "rows": 3848
+      },
+      "nan-latn-tailo": {
+        "bytes": 160908,
+        "rows": 3704
+      },
+      "nap": {
+        "bytes": 36804968,
+        "rows": 7032119
+      },
+      "nds-nl": {
+        "bytes": 37800185,
+        "rows": 7191057
+      },
+      "ne": {
+        "bytes": 37737980,
+        "rows": 7565163
+      },
+      "new": {
+        "bytes": 11472233,
+        "rows": 1073850
+      },
+      "ng": {
+        "bytes": 5590420,
+        "rows": 488817
+      },
+      "nia": {
+        "bytes": 54143,
+        "rows": 2037
+      },
+      "niu": {
+        "bytes": 4907774,
+        "rows": 444657
+      },
+      "no": {
+        "bytes": 3001618,
+        "rows": 234237
+      },
+      "nod": {
+        "bytes": 4794585,
+        "rows": 432070
+      },
+      "nog": {
+        "bytes": 1919,
+        "rows": 51
+      },
+      "nov": {
+        "bytes": 6413978,
+        "rows": 647046
+      },
+      "nr": {
+        "bytes": 18467,
+        "rows": 437
+      },
+      "nrm": {
+        "bytes": 15038068,
+        "rows": 1288671
+      },
+      "nso": {
+        "bytes": 6357483,
+        "rows": 642335
+      },
+      "nup": {
+        "bytes": 40783,
+        "rows": 1290
+      },
+      "nv": {
+        "bytes": 6217460,
+        "rows": 514698
+      },
+      "ny": {
+        "bytes": 5654565,
+        "rows": 492631
+      },
+      "nys": {
+        "bytes": 5073067,
+        "rows": 452231
+      },
+      "oc": {
+        "bytes": 186046642,
+        "rows": 36585604
+      },
+      "ojb": {
+        "bytes": 1793,
+        "rows": 48
+      },
+      "olo": {
+        "bytes": 5186718,
+        "rows": 463044
+      },
+      "om": {
+        "bytes": 6268400,
+        "rows": 625439
+      },
+      "os": {
+        "bytes": 11060959,
+        "rows": 1081699
+      },
+      "ota": {
+        "bytes": 5441047,
+        "rows": 528731
+      },
+      "pag": {
+        "bytes": 6321266,
+        "rows": 636696
+      },
+      "pam": {
+        "bytes": 27389081,
+        "rows": 6361065
+      },
+      "pap": {
+        "bytes": 30920745,
+        "rows": 2649570
+      },
+      "pcd": {
+        "bytes": 15910800,
+        "rows": 1449460
+      },
+      "pcm": {
+        "bytes": 446553,
+        "rows": 19369
+      },
+      "pdc": {
+        "bytes": 5951909,
+        "rows": 511419
+      },
+      "pdt": {
+        "bytes": 5746339,
+        "rows": 499354
+      },
+      "pfl": {
+        "bytes": 6801059,
+        "rows": 677487
+      },
+      "pi": {
+        "bytes": 6459740,
+        "rows": 694427
+      },
+      "pih": {
+        "bytes": 5710076,
+        "rows": 495515
+      },
+      "pms": {
+        "bytes": 19515667,
+        "rows": 1776189
+      },
+      "pnb": {
+        "bytes": 9123120,
+        "rows": 1009216
+      },
+      "pnt": {
+        "bytes": 5779832,
+        "rows": 598484
+      },
+      "ppl": {
+        "bytes": 7699,
+        "rows": 241
+      },
+      "prg": {
+        "bytes": 7206542,
+        "rows": 605594
+      },
+      "ps": {
+        "bytes": 29358374,
+        "rows": 6632728
+      },
+      "pwn": {
+        "bytes": 45451,
+        "rows": 2476
+      },
+      "qu": {
+        "bytes": 7066616,
+        "rows": 692585
+      },
+      "quc": {
+        "bytes": 2742,
+        "rows": 67
+      },
+      "qug": {
+        "bytes": 5554625,
+        "rows": 486911
+      },
+      "rgn": {
+        "bytes": 7055685,
+        "rows": 689310
+      },
+      "rif": {
+        "bytes": 5543059,
+        "rows": 486506
+      },
+      "rm": {
+        "bytes": 16810967,
+        "rows": 1516874
+      },
+      "rmc": {
+        "bytes": 3706,
+        "rows": 101
+      },
+      "rmy": {
+        "bytes": 23009229,
+        "rows": 5384576
+      },
+      "rn": {
+        "bytes": 5639160,
+        "rows": 491116
+      },
+      "roa-rup": {
+        "bytes": 1522,
+        "rows": 43
+      },
+      "roa-tara": {
+        "bytes": 6088197,
+        "rows": 544005
+      },
+      "rue": {
+        "bytes": 10213481,
+        "rows": 1012763
+      },
+      "rup": {
+        "bytes": 6573523,
+        "rows": 655666
+      },
+      "ruq": {
+        "bytes": 4816872,
+        "rows": 433348
+      },
+      "ruq-cyrl": {
+        "bytes": 4800226,
+        "rows": 432083
+      },
+      "ruq-latn": {
+        "bytes": 5494470,
+        "rows": 482957
+      },
+      "rw": {
+        "bytes": 5933060,
+        "rows": 506468
+      },
+      "rwr": {
+        "bytes": 5434899,
+        "rows": 528156
+      },
+      "sah": {
+        "bytes": 6700611,
+        "rows": 725094
+      },
+      "sat": {
+        "bytes": 8384351,
+        "rows": 854853
+      },
+      "sc": {
+        "bytes": 17994822,
+        "rows": 1583186
+      },
+      "scn": {
+        "bytes": 39040040,
+        "rows": 7092436
+      },
+      "sd": {
+        "bytes": 25233794,
+        "rows": 5587349
+      },
+      "sdc": {
+        "bytes": 5703950,
+        "rows": 497165
+      },
+      "sdh": {
+        "bytes": 5367737,
+        "rows": 526932
+      },
+      "se": {
+        "bytes": 35098262,
+        "rows": 7306921
+      },
+      "sei": {
+        "bytes": 5567416,
+        "rows": 489026
+      },
+      "ses": {
+        "bytes": 4782654,
+        "rows": 431862
+      },
+      "sg": {
+        "bytes": 6359964,
+        "rows": 649257
+      },
+      "sgs": {
+        "bytes": 7882950,
+        "rows": 831787
+      },
+      "sh": {
+        "bytes": 39831301,
+        "rows": 6686182
+      },
+      "shi": {
+        "bytes": 4907813,
+        "rows": 440246
+      },
+      "shi-latn": {
+        "bytes": 5493107,
+        "rows": 482921
+      },
+      "shi-tfng": {
+        "bytes": 4738425,
+        "rows": 429578
+      },
+      "shn": {
+        "bytes": 6466899,
+        "rows": 569011
+      },
+      "shy": {
+        "bytes": 4100,
+        "rows": 89
+      },
+      "si": {
+        "bytes": 28419573,
+        "rows": 5878955
+      },
+      "simple": {
+        "bytes": 1922808,
+        "rows": 223304
+      },
+      "sje": {
+        "bytes": 8525263,
+        "rows": 811702
+      },
+      "sju": {
+        "bytes": 1625379,
+        "rows": 157381
+      },
+      "sli": {
+        "bytes": 5702403,
+        "rows": 497056
+      },
+      "sm": {
+        "bytes": 5723115,
+        "rows": 496232
+      },
+      "sma": {
+        "bytes": 8488810,
+        "rows": 806686
+      },
+      "smj": {
+        "bytes": 7821929,
+        "rows": 769550
+      },
+      "sms": {
+        "bytes": 2393626,
+        "rows": 211480
+      },
+      "sn": {
+        "bytes": 8132584,
+        "rows": 785731
+      },
+      "so": {
+        "bytes": 6818643,
+        "rows": 672743
+      },
+      "sr-ec": {
+        "bytes": 131098453,
+        "rows": 31283369
+      },
+      "sr-el": {
+        "bytes": 110494935,
+        "rows": 29392615
+      },
+      "srn": {
+        "bytes": 8117031,
+        "rows": 867737
+      },
+      "srq": {
+        "bytes": 4893504,
+        "rows": 443842
+      },
+      "ss": {
+        "bytes": 5586315,
+        "rows": 488692
+      },
+      "st": {
+        "bytes": 6164784,
+        "rows": 625738
+      },
+      "stq": {
+        "bytes": 26286669,
+        "rows": 6173261
+      },
+      "su": {
+        "bytes": 27914628,
+        "rows": 5831274
+      },
+      "syl": {
+        "bytes": 382384,
+        "rows": 25197
+      },
+      "szl": {
+        "bytes": 7100931,
+        "rows": 618608
+      },
+      "szy": {
+        "bytes": 1606733,
+        "rows": 158184
+      },
+      "ta": {
+        "bytes": 52311503,
+        "rows": 9186430
+      },
+      "tay": {
+        "bytes": 1576227,
+        "rows": 157508
+      },
+      "tcy": {
+        "bytes": 5772065,
+        "rows": 547507
+      },
+      "te": {
+        "bytes": 28789529,
+        "rows": 4003848
+      },
+      "tet": {
+        "bytes": 6159730,
+        "rows": 530544
+      },
+      "th": {
+        "bytes": 153562995,
+        "rows": 35207088
+      },
+      "ti": {
+        "bytes": 4826410,
+        "rows": 432506
+      },
+      "tk": {
+        "bytes": 6960773,
+        "rows": 757386
+      },
+      "tl": {
+        "bytes": 127552768,
+        "rows": 34182369
+      },
+      "tly": {
+        "bytes": 4926415,
+        "rows": 442417
+      },
+      "tn": {
+        "bytes": 6417435,
+        "rows": 639465
+      },
+      "to": {
+        "bytes": 5645370,
+        "rows": 491930
+      },
+      "tok": {
+        "bytes": 219381,
+        "rows": 9215
+      },
+      "tpi": {
+        "bytes": 6757227,
+        "rows": 700647
+      },
+      "tru": {
+        "bytes": 5469570,
+        "rows": 474657
+      },
+      "trv": {
+        "bytes": 52003,
+        "rows": 4016
+      },
+      "ts": {
+        "bytes": 6388740,
+        "rows": 653662
+      },
+      "tum": {
+        "bytes": 5732971,
+        "rows": 497549
+      },
+      "ty": {
+        "bytes": 7679725,
+        "rows": 613394
+      },
+      "tyv": {
+        "bytes": 5344310,
+        "rows": 542067
+      },
+      "tzm": {
+        "bytes": 1541069,
+        "rows": 154554
+      },
+      "udm": {
+        "bytes": 5436527,
+        "rows": 466528
+      },
+      "ug": {
+        "bytes": 7077069,
+        "rows": 687312
+      },
+      "ug-arab": {
+        "bytes": 4740924,
+        "rows": 429495
+      },
+      "ug-latn": {
+        "bytes": 5495635,
+        "rows": 483023
+      },
+      "ur": {
+        "bytes": 81541718,
+        "rows": 15394541
+      },
+      "uz": {
+        "bytes": 20342614,
+        "rows": 1857785
+      },
+      "ve": {
+        "bytes": 6932307,
+        "rows": 598973
+      },
+      "vec": {
+        "bytes": 29522075,
+        "rows": 2862278
+      },
+      "vep": {
+        "bytes": 7491389,
+        "rows": 631685
+      },
+      "vls": {
+        "bytes": 17288966,
+        "rows": 1528001
+      },
+      "vmf": {
+        "bytes": 7473884,
+        "rows": 622577
+      },
+      "vo": {
+        "bytes": 66329351,
+        "rows": 5369643
+      },
+      "vot": {
+        "bytes": 5531728,
+        "rows": 477626
+      },
+      "vro": {
+        "bytes": 9061503,
+        "rows": 920281
+      },
+      "wa": {
+        "bytes": 20568591,
+        "rows": 1869605
+      },
+      "wal": {
+        "bytes": 15950,
+        "rows": 295
+      },
+      "war": {
+        "bytes": 63260766,
+        "rows": 5246108
+      },
+      "wls": {
+        "bytes": 26180,
+        "rows": 648
+      },
+      "wo": {
+        "bytes": 16013346,
+        "rows": 1369500
+      },
+      "wuu": {
+        "bytes": 150513500,
+        "rows": 31841833
+      },
+      "xal": {
+        "bytes": 6862929,
+        "rows": 679644
+      },
+      "xh": {
+        "bytes": 9481524,
+        "rows": 896950
+      },
+      "xmf": {
+        "bytes": 8353025,
+        "rows": 914163
+      },
+      "xsy": {
+        "bytes": 1510297,
+        "rows": 153370
+      },
+      "yav": {
+        "bytes": 3659,
+        "rows": 125
+      },
+      "yrl": {
+        "bytes": 9839,
+        "rows": 226
+      },
+      "yua": {
+        "bytes": 17905,
+        "rows": 343
+      },
+      "za": {
+        "bytes": 9181042,
+        "rows": 950303
+      },
+      "zu": {
+        "bytes": 19434106,
+        "rows": 1785886
+      },
+      "@registry": {
+        "bytes": 909721571,
+        "rows": 121780373
+      },
+      "an": {
+        "bytes": 114149257,
+        "rows": 15119439
+      },
+      "ar": {
+        "bytes": 447908357,
+        "rows": 62606582
+      },
+      "as": {
+        "bytes": 93622640,
+        "rows": 8448088
+      },
+      "ast": {
+        "bytes": 743608302,
+        "rows": 64253612
+      },
+      "be": {
+        "bytes": 67854201,
+        "rows": 10953983
+      },
+      "be-tarask": {
+        "bytes": 59891871,
+        "rows": 9703173
+      },
+      "bg": {
+        "bytes": 266207938,
+        "rows": 44479304
+      },
+      "bn": {
+        "bytes": 515526414,
+        "rows": 60540493
+      },
+      "br": {
+        "bytes": 54290581,
+        "rows": 9207719
+      },
+      "bs": {
+        "bytes": 51781391,
+        "rows": 10086513
+      },
+      "ca": {
+        "bytes": 332073891,
+        "rows": 52933713
+      },
+      "ceb": {
+        "bytes": 106407461,
+        "rows": 8601087
+      },
+      "ckb": {
+        "bytes": 39866797,
+        "rows": 8239509
+      },
+      "cs": {
+        "bytes": 317403728,
+        "rows": 46625637
+      },
+      "da": {
+        "bytes": 285797629,
+        "rows": 44532453
+      },
+      "de": {
+        "bytes": 700116241,
+        "rows": 77191532
+      },
+      "de-at": {
+        "bytes": 46942697,
+        "rows": 7853718
+      },
+      "de-ch": {
+        "bytes": 50694842,
+        "rows": 8767107
+      },
+      "el": {
+        "bytes": 182601456,
+        "rows": 40458513
+      },
+      "en": {
+        "bytes": 3363777863,
+        "rows": 112084637
+      },
+      "en-ca": {
+        "bytes": 196341712,
+        "rows": 30095051
+      },
+      "en-gb": {
+        "bytes": 235117545,
+        "rows": 33518720
+      },
+      "en-us": {
+        "bytes": 10074867,
+        "rows": 995526
+      },
+      "eo": {
+        "bytes": 248580393,
+        "rows": 48515608
+      },
+      "es": {
+        "bytes": 606982242,
+        "rows": 70601538
+      },
+      "es-419": {
+        "bytes": 1943756,
+        "rows": 162167
+      },
+      "et": {
+        "bytes": 178214456,
+        "rows": 40490206
+      },
+      "eu": {
+        "bytes": 144831299,
+        "rows": 17934467
+      },
+      "fa": {
+        "bytes": 128574439,
+        "rows": 20072683
+      },
+      "fi": {
+        "bytes": 255092219,
+        "rows": 45616607
+      },
+      "fr": {
+        "bytes": 655347941,
+        "rows": 72991763
+      },
+      "fy": {
+        "bytes": 54211521,
+        "rows": 11110234
+      },
+      "gaa": {
+        "bytes": 139529,
+        "rows": 3240
+      },
+      "gl": {
+        "bytes": 272448782,
+        "rows": 49689645
+      },
+      "gpe": {
+        "bytes": 1405284,
+        "rows": 53959
+      },
+      "gsw": {
+        "bytes": 55937902,
+        "rows": 9908436
+      },
+      "gu": {
+        "bytes": 48779729,
+        "rows": 9813206
+      },
+      "ha": {
+        "bytes": 10588319,
+        "rows": 856296
+      },
+      "he": {
+        "bytes": 210994421,
+        "rows": 46068057
+      },
+      "hi": {
+        "bytes": 69808064,
+        "rows": 11072901
+      },
+      "hr": {
+        "bytes": 71438674,
+        "rows": 10972535
+      },
+      "hu": {
+        "bytes": 185745799,
+        "rows": 39371320
+      },
+      "hy": {
+        "bytes": 217807146,
+        "rows": 35233920
+      },
+      "id": {
+        "bytes": 204291068,
+        "rows": 41157864
+      },
+      "is": {
+        "bytes": 27007451,
+        "rows": 3003757
+      },
+      "it": {
+        "bytes": 425879648,
+        "rows": 55468712
+      },
+      "ja": {
+        "bytes": 295893734,
+        "rows": 46114082
+      },
+      "ka": {
+        "bytes": 149263941,
+        "rows": 36056054
+      },
+      "kn": {
+        "bytes": 16833275,
+        "rows": 2538320
+      },
+      "ko": {
+        "bytes": 230888634,
+        "rows": 43430702
+      },
+      "la": {
+        "bytes": 97649660,
+        "rows": 13154126
+      },
+      "lb": {
+        "bytes": 59184419,
+        "rows": 10636942
+      },
+      "li": {
+        "bytes": 47537849,
+        "rows": 9130963
+      },
+      "lv": {
+        "bytes": 59436988,
+        "rows": 11063498
+      },
+      "min": {
+        "bytes": 45153494,
+        "rows": 7752023
+      },
+      "mk": {
+        "bytes": 61386854,
+        "rows": 11004009
+      },
+      "mr": {
+        "bytes": 38941351,
+        "rows": 8070555
+      },
+      "ms": {
+        "bytes": 58705494,
+        "rows": 9707466
+      },
+      "mul": {
+        "bytes": 273680590,
+        "rows": 20488487
+      },
+      "nb": {
+        "bytes": 226403001,
+        "rows": 45955319
+      },
+      "nds": {
+        "bytes": 55919217,
+        "rows": 9616322
+      },
+      "nl": {
+        "bytes": 2107707010,
+        "rows": 88523268
+      },
+      "nn": {
+        "bytes": 202710217,
+        "rows": 44775273
+      },
+      "or": {
+        "bytes": 30153922,
+        "rows": 4931651
+      },
+      "pa": {
+        "bytes": 16044393,
+        "rows": 2155048
+      },
+      "pl": {
+        "bytes": 333816622,
+        "rows": 48999534
+      },
+      "pt": {
+        "bytes": 399449850,
+        "rows": 53454336
+      },
+      "pt-br": {
+        "bytes": 289161954,
+        "rows": 46323881
+      },
+      "ro": {
+        "bytes": 279291810,
+        "rows": 48809572
+      },
+      "ru": {
+        "bytes": 430109790,
+        "rows": 54631561
+      },
+      "sa": {
+        "bytes": 9464980,
+        "rows": 1077164
+      },
+      "sco": {
+        "bytes": 55724380,
+        "rows": 9982638
+      },
+      "sk": {
+        "bytes": 216453497,
+        "rows": 42253935
+      },
+      "sl": {
+        "bytes": 175497520,
+        "rows": 23813293
+      },
+      "smn": {
+        "bytes": 6726007,
+        "rows": 843094
+      },
+      "sq": {
+        "bytes": 434114438,
+        "rows": 51926801
+      },
+      "sr": {
+        "bytes": 216812324,
+        "rows": 41299159
+      },
+      "sv": {
+        "bytes": 338832588,
+        "rows": 48960908
+      },
+      "sw": {
+        "bytes": 50802497,
+        "rows": 8793933
+      },
+      "tg": {
+        "bytes": 78480078,
+        "rows": 18419164
+      },
+      "tg-cyrl": {
+        "bytes": 144418064,
+        "rows": 38927993
+      },
+      "tg-latn": {
+        "bytes": 68994140,
+        "rows": 17007604
+      },
+      "tr": {
+        "bytes": 259911790,
+        "rows": 45679410
+      },
+      "tt": {
+        "bytes": 53230039,
+        "rows": 9064514
+      },
+      "tt-cyrl": {
+        "bytes": 28610893,
+        "rows": 6224690
+      },
+      "tt-latn": {
+        "bytes": 26210413,
+        "rows": 5957923
+      },
+      "tw": {
+        "bytes": 7482286,
+        "rows": 777151
+      },
+      "uk": {
+        "bytes": 616419617,
+        "rows": 84229300
+      },
+      "vi": {
+        "bytes": 272643454,
+        "rows": 45466393
+      },
+      "yi": {
+        "bytes": 25216190,
+        "rows": 3970223
+      },
+      "yo": {
+        "bytes": 46276086,
+        "rows": 9170150
+      },
+      "yue": {
+        "bytes": 183980821,
+        "rows": 39351614
+      },
+      "zea": {
+        "bytes": 38910613,
+        "rows": 8854242
+      },
+      "zh": {
+        "bytes": 416981217,
+        "rows": 52675606
+      },
+      "zh-cn": {
+        "bytes": 178617068,
+        "rows": 36550264
+      },
+      "zh-hans": {
+        "bytes": 222199145,
+        "rows": 44436437
+      },
+      "zh-hant": {
+        "bytes": 227318533,
+        "rows": 43841939
+      },
+      "zh-hk": {
+        "bytes": 166844400,
+        "rows": 35606504
+      },
+      "zh-mo": {
+        "bytes": 158065328,
+        "rows": 34361107
+      },
+      "zh-my": {
+        "bytes": 163156413,
+        "rows": 34779408
+      },
+      "zh-sg": {
+        "bytes": 166181844,
+        "rows": 35344307
+      },
+      "zh-tw": {
+        "bytes": 173054628,
+        "rows": 35664308
+      }
+    },
+    "files": {
+      "@registry": {
+        "language": null,
+        "file": "identities.sqlite3",
+        "bytes": 2216411136,
+        "sha256": "2d42b664f08ee4fbf874ebdcc4726cd56f5878b21974a4d063ce4967dfd71406",
+        "rows": 121780373
+      },
+      "fr": {
+        "language": "fr",
+        "file": "languages\\fr.sqlite3",
+        "bytes": 4667527168,
+        "sha256": "09fdad69956b6389c8691e7fdbcac687624e7c1b36c66c4e6e4ed65b9821bb15",
+        "rows": 72991763
+      },
+      "en": {
+        "language": "en",
+        "file": "languages\\en.sqlite3",
+        "bytes": 12942176256,
+        "sha256": "4bd46ff4dcbc9a64eb9807ee04bb1a7ae58ec97b7dbc5401687335d74acd73ed",
+        "rows": 112084637
+      },
+      "es": {
+        "language": "es",
+        "file": "languages\\es.sqlite3",
+        "bytes": 4794957824,
+        "sha256": "1aa0f30e6f0b35ad85cda96db6e55eda0e4af2148fabd39952794d6efab523f3",
+        "rows": 70601538
+      },
+      "it": {
+        "language": "it",
+        "file": "languages\\it.sqlite3",
+        "bytes": 3324051456,
+        "sha256": "7c4f6c6ccae0e1aeedb9a96a1648b1bd289afce3229fc883a85ee6f6b98b936f",
+        "rows": 55468712
+      },
+      "fi": {
+        "language": "fi",
+        "file": "languages\\fi.sqlite3",
+        "bytes": 2327527424,
+        "sha256": "67f35ed221acdc2fef8f0b914f2d49a3aea1a799089538cc9aab0a324d02c4f4",
+        "rows": 45616607
+      },
+      "de": {
+        "language": "de",
+        "file": "languages\\de.sqlite3",
+        "bytes": 5332586496,
+        "sha256": "8a7a9d2c836d53b7a2a32e62fc463cec676855ca32d3c85c0f83b08b1984a1a3",
+        "rows": 77191532
+      },
+      "mul": {
+        "language": "mul",
+        "file": "languages\\mul.sqlite3",
+        "bytes": 1009315840,
+        "sha256": "d29b5167cae7da17af9cb20782539ba43883ae03d0ad4beb580de0bc76e52ef8",
+        "rows": 20488487
+      },
+      "nl": {
+        "language": "nl",
+        "file": "languages\\nl.sqlite3",
+        "bytes": 8582496256,
+        "sha256": "b8fa162151f804bd3142f2b829578bf956ebabc49ff91b53ce7db9683044b964",
+        "rows": 88523268
+      },
+      "sv": {
+        "language": "sv",
+        "file": "languages\\sv.sqlite3",
+        "bytes": 2761043968,
+        "sha256": "5dbe8644114be3cfccb592fc077eaf5688b0c0fe737ed63e9b1d0f36595ac7ad",
+        "rows": 48960908
+      },
+      "da": {
+        "language": "da",
+        "file": "languages\\da.sqlite3",
+        "bytes": 2815811584,
+        "sha256": "e766cadbddf2b851ffee443278f994cc7a0b4ef69f750d1dcf9398b25c08a235",
+        "rows": 44532453
+      },
+      "no": {
+        "language": "no",
+        "file": "languages\\no.sqlite3",
+        "bytes": 13787136,
+        "sha256": "292edaea0d520b508973ced8ce04b3d3502215cb8e36f120ca1bab1aa9476799",
+        "rows": 234237
+      },
+      "nn": {
+        "language": "nn",
+        "file": "languages\\nn.sqlite3",
+        "bytes": 2211704832,
+        "sha256": "d9d6412b3f31964913671449dbf400d68ca08f7548ee7ead99971e13a0e393be",
+        "rows": 44775273
+      },
+      "et": {
+        "language": "et",
+        "file": "languages\\et.sqlite3",
+        "bytes": 1962041344,
+        "sha256": "09713a629a20899d0311d850e9815e5cc9fff8d0a844e2c783ccc94918849875",
+        "rows": 40490206
+      },
+      "af": {
+        "language": "af",
+        "file": "languages\\af.sqlite3",
+        "bytes": 468160512,
+        "sha256": "1eba1ea709b7a97084ae4acfaf8a746fb8a3bec63c724f6d03de175fbb2fb380",
+        "rows": 9751352
+      },
+      "pt": {
+        "language": "pt",
+        "file": "languages\\pt.sqlite3",
+        "bytes": 3268390912,
+        "sha256": "69efb34526397e46ba409b54832bc7d39a89d64168abc1d6abae281b5687c1b3",
+        "rows": 53454336
+      },
+      "nb": {
+        "language": "nb",
+        "file": "languages\\nb.sqlite3",
+        "bytes": 2345308160,
+        "sha256": "3273db14a8e41f05331546e4d55155890cb7b415ef557f12762028e8e015a881",
+        "rows": 45955319
+      },
+      "uk": {
+        "language": "uk",
+        "file": "languages\\uk.sqlite3",
+        "bytes": 8078577664,
+        "sha256": "5c4a369a6b05ffa9258bc534e99ce7438f10d0d62981a342220f89bca4978880",
+        "rows": 84229300
+      },
+      "bn": {
+        "language": "bn",
+        "file": "languages\\bn.sqlite3",
+        "bytes": 6795198464,
+        "sha256": "b559c5e2193cff16a8c9ea873dd8bbc49c20837246e266515a9c211cad8d21f7",
+        "rows": 60540493
+      },
+      "ar": {
+        "language": "ar",
+        "file": "languages\\ar.sqlite3",
+        "bytes": 4557647872,
+        "sha256": "8002b423022f8e6108ed50a803d05baac886a8c09e9c133377edf8a6c55dc29a",
+        "rows": 62606582
+      },
+      "sq": {
+        "language": "sq",
+        "file": "languages\\sq.sqlite3",
+        "bytes": 3000594432,
+        "sha256": "0fc4c7a1cb2708bb8cadb4aa68ca110d0f4cec07ee09ccbdf9d2b964026abc13",
+        "rows": 51926801
+      },
+      "ru": {
+        "language": "ru",
+        "file": "languages\\ru.sqlite3",
+        "bytes": 4257865728,
+        "sha256": "4adcb86bcd82c3e006572579ee2e6597aeb4cf5ad70b9551705466fb41964330",
+        "rows": 54631561
+      },
+      "zh": {
+        "language": "zh",
+        "file": "languages\\zh.sqlite3",
+        "bytes": 2757169152,
+        "sha256": "9a671f9a5037baef7d5510e7938b2a13a81bcf3adc99fbf67ee72591689a2844",
+        "rows": 52675606
+      },
+      "pl": {
+        "language": "pl",
+        "file": "languages\\pl.sqlite3",
+        "bytes": 2713382912,
+        "sha256": "27f14e3d972e544ced2456367ff6c44fb99e67cfb8df1a705b92edde763120d9",
+        "rows": 48999534
+      },
+      "ca": {
+        "language": "ca",
+        "file": "languages\\ca.sqlite3",
+        "bytes": 2686042112,
+        "sha256": "39d8cfe008312acc788070e379f148f3029d2049c85eea5adb4ee0ae44824f3a",
+        "rows": 52933713
+      },
+      "cs": {
+        "language": "cs",
+        "file": "languages\\cs.sqlite3",
+        "bytes": 2766680064,
+        "sha256": "3c0cf2bd5b384848e4da45264839916733b4dabc4c22d791bf1b50a3367f6309",
+        "rows": 46625637
+      },
+      "ja": {
+        "language": "ja",
+        "file": "languages\\ja.sqlite3",
+        "bytes": 2480193536,
+        "sha256": "27745becabe60c42d19c168dfd208bc155dfb2b2ee1f4f1f49f163715c3d48b6",
+        "rows": 46114082
+      },
+      "ro": {
+        "language": "ro",
+        "file": "languages\\ro.sqlite3",
+        "bytes": 2659098624,
+        "sha256": "86286b5d921eb686ee5694111088a09b78842b0042d63c5701712978ff39e49e",
+        "rows": 48809572
+      },
+      "vi": {
+        "language": "vi",
+        "file": "languages\\vi.sqlite3",
+        "bytes": 2636681216,
+        "sha256": "7a2031ee7db5c7c67d0e26224e8afa7bd347dc02a20122baa978bb2088547905",
+        "rows": 45466393
+      },
+      "gl": {
+        "language": "gl",
+        "file": "languages\\gl.sqlite3",
+        "bytes": 2474209280,
+        "sha256": "6704954effdb31bfea6239f89e67c60d1399f925d88b544cd5a4999396cce6bb",
+        "rows": 49689645
+      },
+      "bg": {
+        "language": "bg",
+        "file": "languages\\bg.sqlite3",
+        "bytes": 3085959168,
+        "sha256": "42f293a632c7e61b9dbd5d68bb24eea031d5bdf593abdb7c9dbf606a90f16aad",
+        "rows": 44479304
+      },
+      "tr": {
+        "language": "tr",
+        "file": "languages\\tr.sqlite3",
+        "bytes": 2432086016,
+        "sha256": "51fc1e0deba9a9fd29690dff05fcc376fca9f6ea8b225363262c47466f8b5a65",
+        "rows": 45679410
+      },
+      "eo": {
+        "language": "eo",
+        "file": "languages\\eo.sqlite3",
+        "bytes": 2291154944,
+        "sha256": "4978bfb65bd833eb818691318963759810f1764c7bc2f2146a3c79ce90c7373c",
+        "rows": 48515608
+      },
+      "ko": {
+        "language": "ko",
+        "file": "languages\\ko.sqlite3",
+        "bytes": 2025758720,
+        "sha256": "fa5281d1cf783c048ade6318233233e320704504dc9b587b10f219c4ae10e181",
+        "rows": 43430702
+      },
+      "hy": {
+        "language": "hy",
+        "file": "languages\\hy.sqlite3",
+        "bytes": 3174326272,
+        "sha256": "2235b68cfa4a0d766f6e72afe3715b5873a2d091833b6f1800c01dadbc2b9cfa",
+        "rows": 35233920
+      },
+      "sr": {
+        "language": "sr",
+        "file": "languages\\sr.sqlite3",
+        "bytes": 2843234304,
+        "sha256": "0b139cbbb7b4c99e29d0767cc69fa287482b0a0eb42e0ca27356f67e76f2e6a3",
+        "rows": 41299159
+      },
+      "sk": {
+        "language": "sk",
+        "file": "languages\\sk.sqlite3",
+        "bytes": 2332635136,
+        "sha256": "bd6ee7d82e66fa80c7f68f748191257096a3f7e01ae4c213ba23ad126111bcdb",
+        "rows": 42253935
+      },
+      "ga": {
+        "language": "ga",
+        "file": "languages\\ga.sqlite3",
+        "bytes": 1261101056,
+        "sha256": "3cd89eaea2d2a2b4c921001d328eca5661469de87381a1adff24da8328dabedb",
+        "rows": 22662852
+      },
+      "he": {
+        "language": "he",
+        "file": "languages\\he.sqlite3",
+        "bytes": 2362023936,
+        "sha256": "3d85799676c7cfb5ad28b5c97fa812505a0a3da3d1aaf9bfb3771fb0218b5731",
+        "rows": 46068057
+      },
+      "id": {
+        "language": "id",
+        "file": "languages\\id.sqlite3",
+        "bytes": 1907441664,
+        "sha256": "79b5fbe3605779323cfd5cfc0a7c117c67dd6e74b289f6e010d0209c36fc3730",
+        "rows": 41157864
+      },
+      "hu": {
+        "language": "hu",
+        "file": "languages\\hu.sqlite3",
+        "bytes": 1878319104,
+        "sha256": "43204ac50211fc9115204d85f08754b1458df6b33c5d326d97308ccd3dc9cb1b",
+        "rows": 39371320
+      },
+      "el": {
+        "language": "el",
+        "file": "languages\\el.sqlite3",
+        "bytes": 2952433664,
+        "sha256": "cc8e912d961a48914407069a62e4b1d7a3251821759be41c3212906157f9ab06",
+        "rows": 40458513
+      },
+      "sl": {
+        "language": "sl",
+        "file": "languages\\sl.sqlite3",
+        "bytes": 1373913088,
+        "sha256": "7533bcc90f7c53148f6b72e90b101c0944d7b98303682db750e797e188d549e5",
+        "rows": 23813293
+      },
+      "th": {
+        "language": "th",
+        "file": "languages\\th.sqlite3",
+        "bytes": 3376607232,
+        "sha256": "fc201ec68af1b226da4bee74d1ce6a41311140cedd117e793b5b2097ebe573a2",
+        "rows": 35207088
+      },
+      "ka": {
+        "language": "ka",
+        "file": "languages\\ka.sqlite3",
+        "bytes": 3099951104,
+        "sha256": "3177f942f92a918dc2ac64471a78464f0a7d6e6ab27e4dd99a2eef82b4df979b",
+        "rows": 36056054
+      },
+      "eu": {
+        "language": "eu",
+        "file": "languages\\eu.sqlite3",
+        "bytes": 917118976,
+        "sha256": "239754380b5ebc5641d9cc9536f48312ea86081a864a024057269d6c2608f5be",
+        "rows": 17934467
+      },
+      "fa": {
+        "language": "fa",
+        "file": "languages\\fa.sqlite3",
+        "bytes": 1261010944,
+        "sha256": "60e3a1dea7ecedb9b600cabd50ed7b88cc92ddf4b2fe538fa02e61568172b2fb",
+        "rows": 20072683
+      },
+      "tl": {
+        "language": "tl",
+        "file": "languages\\tl.sqlite3",
+        "bytes": 1747099648,
+        "sha256": "3ce7a21806f99baa1303d5e4069748770d66f7c3245c118cbb2cd1ab584fc9e3",
+        "rows": 34182369
+      },
+      "lt": {
+        "language": "lt",
+        "file": "languages\\lt.sqlite3",
+        "bytes": 1141641216,
+        "sha256": "2f37c1040fc6d5f36866556739c6a71a9e5f1cbc2afd3a046845abfc94d71276",
+        "rows": 17521833
+      },
+      "la": {
+        "language": "la",
+        "file": "languages\\la.sqlite3",
+        "bytes": 674258944,
+        "sha256": "a26774dccae5f6224b130dd3c2f86f4e67b85e19d0ebe5d10efdd8042e079e9b",
+        "rows": 13154126
+      },
+      "ml": {
+        "language": "ml",
+        "file": "languages\\ml.sqlite3",
+        "bytes": 993955840,
+        "sha256": "7c8d113fa3ab7ed8cc2e9289b1b424045038b305358e062c0fc5309c6068df35",
+        "rows": 11367889
+      },
+      "ur": {
+        "language": "ur",
+        "file": "languages\\ur.sqlite3",
+        "bytes": 879128576,
+        "sha256": "75a0dc1496a7466c51893bffe972c60dd0d49d02a6bc97573d404a72704acc20",
+        "rows": 15394541
+      },
+      "cy": {
+        "language": "cy",
+        "file": "languages\\cy.sqlite3",
+        "bytes": 606375936,
+        "sha256": "d0d66cb4e1f3abb13617483362d59fed4d49dc09ce941f31ebbb765aee6856bf",
+        "rows": 11309435
+      },
+      "hr": {
+        "language": "hr",
+        "file": "languages\\hr.sqlite3",
+        "bytes": 592404480,
+        "sha256": "8f53ac7455af7feb956e75840aca461653b245712c9edb2bd32a3ec55720c519",
+        "rows": 10972535
+      },
+      "hi": {
+        "language": "hi",
+        "file": "languages\\hi.sqlite3",
+        "bytes": 882966528,
+        "sha256": "425d6d6cfcc7cc9ecb6abf543fc2b54a724b2750a1c66a4cd547710246c22dea",
+        "rows": 11072901
+      },
+      "mk": {
+        "language": "mk",
+        "file": "languages\\mk.sqlite3",
+        "bytes": 827146240,
+        "sha256": "068c6058c74f3f500a2b218a87c251fa4a8ce9fe096314e6a3c380bfd9a8f93c",
+        "rows": 11004009
+      },
+      "lv": {
+        "language": "lv",
+        "file": "languages\\lv.sqlite3",
+        "bytes": 661749760,
+        "sha256": "a4cfd6cd50e6a1789656df74dcecd53c660e065b71435fd89397687fcc79f925",
+        "rows": 11063498
+      },
+      "ms": {
+        "language": "ms",
+        "file": "languages\\ms.sqlite3",
+        "bytes": 473837568,
+        "sha256": "bbd3c9d6863adbcc8f12e90fc9e2f640d8db2d73db59d10fbc2a00a73d51fcc9",
+        "rows": 9707466
+      },
+      "ta": {
+        "language": "ta",
+        "file": "languages\\ta.sqlite3",
+        "bytes": 858943488,
+        "sha256": "dfa2c6341ef007c5c5ea8b240e6963677467e7021ea119878e9786511e0b8fce",
+        "rows": 9186430
+      },
+      "bs": {
+        "language": "bs",
+        "file": "languages\\bs.sqlite3",
+        "bytes": 552419328,
+        "sha256": "7e70aef463c7d0d4a4b70a9b313d85e57fc972698205cea66ab6cc0f7c5e4a38",
+        "rows": 10086513
+      },
+      "sw": {
+        "language": "sw",
+        "file": "languages\\sw.sqlite3",
+        "bytes": 428982272,
+        "sha256": "2cd2bee64ce462cb39b3ee0c6782214ff31944694dc76f72026da38684778cf8",
+        "rows": 8793933
+      },
+      "gu": {
+        "language": "gu",
+        "file": "languages\\gu.sqlite3",
+        "bytes": 758439936,
+        "sha256": "c24e4ee0658504793b1482fb1a38388a1821e9e6f3f54828d4f3597d8f98c5dc",
+        "rows": 9813206
+      },
+      "yo": {
+        "language": "yo",
+        "file": "languages\\yo.sqlite3",
+        "bytes": 467623936,
+        "sha256": "368e40badb5a2deec7989ec7a0d4fb788300deb612dd0d3ec61da21ed69390c1",
+        "rows": 9170150
+      },
+      "mr": {
+        "language": "mr",
+        "file": "languages\\mr.sqlite3",
+        "bytes": 599265280,
+        "sha256": "59705249b8a3ab65b008e9cb640facca52eb5003bd18cf9a08f77b03a384c3b7",
+        "rows": 8070555
+      },
+      "ne": {
+        "language": "ne",
+        "file": "languages\\ne.sqlite3",
+        "bytes": 569372672,
+        "sha256": "c5a4009f1df59338083a50d1470f0bd5a22bffa0ea288ae3a9d1095f4f5aeee8",
+        "rows": 7565163
+      },
+      "mn": {
+        "language": "mn",
+        "file": "languages\\mn.sqlite3",
+        "bytes": 406048768,
+        "sha256": "41a5aa7d2177bd70962cc0a76b7ffb75742f55f390826821c0c6744545352a70",
+        "rows": 6541174
+      },
+      "az": {
+        "language": "az",
+        "file": "languages\\az.sqlite3",
+        "bytes": 216588288,
+        "sha256": "2974f208b27701cce33f0475d395a94d34dbb15356fe72a028c95ea177909421",
+        "rows": 3692608
+      },
+      "ig": {
+        "language": "ig",
+        "file": "languages\\ig.sqlite3",
+        "bytes": 156377088,
+        "sha256": "1e6a1948ea11fb1f52fd9c77426d66a1ff4463f341f24d7c638d7707e4584d73",
+        "rows": 2533120
+      },
+      "te": {
+        "language": "te",
+        "file": "languages\\te.sqlite3",
+        "bytes": 334438400,
+        "sha256": "27c4f66e12dc10dd06457def32f661a237451a5c23d67e76d800a7b772e11e08",
+        "rows": 4003848
+      },
+      "my": {
+        "language": "my",
+        "file": "languages\\my.sqlite3",
+        "bytes": 445124608,
+        "sha256": "f596daa078323d50d276bcab16b6e5601c46c0a931e62a88fc35caff021d1f29",
+        "rows": 5764124
+      },
+      "is": {
+        "language": "is",
+        "file": "languages\\is.sqlite3",
+        "bytes": 166649856,
+        "sha256": "f85f6025b3ca59087986d46be013c3c8a324dc37f8c2e4f688a59f0695b555e3",
+        "rows": 3003757
+      },
+      "uz": {
+        "language": "uz",
+        "file": "languages\\uz.sqlite3",
+        "bytes": 92311552,
+        "sha256": "3414627086eb64eef9dcc7a05b43bc995a9b0e1e5728750cb76f94062ec671e6",
+        "rows": 1857785
+      },
+      "zu": {
+        "language": "zu",
+        "file": "languages\\zu.sqlite3",
+        "bytes": 78262272,
+        "sha256": "3b650d4f47813bbfcd4d0abe21354452ffeabaa8390382fda30cd68d94854669",
+        "rows": 1785886
+      },
+      "kk": {
+        "language": "kk",
+        "file": "languages\\kk.sqlite3",
+        "bytes": 106442752,
+        "sha256": "862f21dc5b3236a193a52e800ba9a2deea4ef45e3851d82ead0aadb27c664367",
+        "rows": 1546314
+      },
+      "kn": {
+        "language": "kn",
+        "file": "languages\\kn.sqlite3",
+        "bytes": 185081856,
+        "sha256": "01bb0488a8cb0291071ac89177f99b3afe6263dc76febdc1d573241dbd1a786a",
+        "rows": 2538320
+      },
+      "pa": {
+        "language": "pa",
+        "file": "languages\\pa.sqlite3",
+        "bytes": 167915520,
+        "sha256": "579b4d7e6425f2c7f4e6d649110961c2c705dd2e3398a89b198af53b17fd411f",
+        "rows": 2155048
+      },
+      "ha": {
+        "language": "ha",
+        "file": "languages\\ha.sqlite3",
+        "bytes": 39374848,
+        "sha256": "2f7f0f6fd9183bfc62a0d91a50a7c9f2118d9e058f50c769a6120281e0ddda2d",
+        "rows": 856296
+      },
+      "xh": {
+        "language": "xh",
+        "file": "languages\\xh.sqlite3",
+        "bytes": 39878656,
+        "sha256": "5f0a505eef81b2dfd21c3d679d9d7db3ab6451a879c54e51cfbbe1c86cf5425a",
+        "rows": 896950
+      },
+      "sa": {
+        "language": "sa",
+        "file": "languages\\sa.sqlite3",
+        "bytes": 63483904,
+        "sha256": "428cdbc495be0237a9c5b93912cec667b82f3c32f155e6fa27181d0df671faf7",
+        "rows": 1077164
+      },
+      "am": {
+        "language": "am",
+        "file": "languages\\am.sqlite3",
+        "bytes": 46063616,
+        "sha256": "630f7ae6b81f045f09119cd32939b9bf4c38ce61857ed012a76b0e12d0fc1357",
+        "rows": 851617
+      },
+      "km": {
+        "language": "km",
+        "file": "languages\\km.sqlite3",
+        "bytes": 55209984,
+        "sha256": "632b6f8f11f9e760fe35683ffe233415b3474c77b57c14b2a07cf19f3a06ed3b",
+        "rows": 907186
+      },
+      "so": {
+        "language": "so",
+        "file": "languages\\so.sqlite3",
+        "bytes": 27348992,
+        "sha256": "174915ee40a9d39153735cfb3b91559c043862de6ef442afdae9fc05b71247c9",
+        "rows": 672743
+      },
+      "grc": {
+        "language": "grc",
+        "file": "languages\\grc.sqlite3",
+        "bytes": 17743872,
+        "sha256": "4edf9a259a9d549ccf0d61e6c47b2b2746c0b50a2f201c9c550bf8ed323bfd74",
+        "rows": 447885
+      }
+    },
+    "active": null,
+    "last_missing_codes": []
+  },
+  "timing": {
+    "stage_s": 5157.179436802457,
+    "publish_s": 6419.3618729998125,
+    "extract_s": 75615.9542719,
+    "other_extract_s": 64039.41296209773
+  },
+  "note": "Extraction des champs du rapport; chemin atelier rendu portable. Pas de nouvel audit physique."
+}

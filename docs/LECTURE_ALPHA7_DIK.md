@@ -5,6 +5,8 @@ Le module `src/dik/wikidata_v6.py` consomme le manifeste publié par
 au catalogue transactionnel C:, au compilateur, ni au réseau. Il réutilise les
 SQLite fermés publiés par le compilateur. Il ne crée pas de dictionnaire.
 
+> **Actualisation du 1 décembre :** la collection mondiale alpha7 est compilée selon le [rapport final](ETAT_OPERATIONNEL_2026-12-01.md). Les résultats de tests ci-dessous restent historiques et synthétiques pour le miroir; la qualification native Windows reste à faire. La fédération V5.24 est implémentée (voir dernière section), pas à réécrire.
+
 ## Commandes natives
 
 Depuis le repo diK (Python avec les dépendances diK et `src` dans PYTHONPATH) :
@@ -95,7 +97,7 @@ Aging et Accounting sont absents de cette copie. La CLI a aussi produit
 un rapport Agriculture dans les six langues. Le corpus de test alpha7
 est synthétique; aucun accès à W: ni au dictionnaire opérationnel V5.24.3.
 
-**Suite fonctionnelle :** récupérer le lecteur/export V5 effectivement en
+**Suite fonctionnelle historique (résolue par le lot V5.24 ci-dessous) :** récupérer le lecteur/export V5 effectivement en
 service (format et emplacement exacts), puis fédérer ses libellés avec cette
 résolution, en préservant leurs statuts et provenances. Les transferts natifs
 `world gf-handoff` et `world semantik-knowledge` traitent les observations L/S/F,

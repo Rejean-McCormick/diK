@@ -1,3 +1,7 @@
+> **État de référence — 1 décembre 2026 :** [reprise courante](docs/ai/START_HERE.md). Réserve alpha7 complète (637 codes), profil 80 compilé (83 fichiers avec registre). Ne pas relancer le dump. Protection physique à confirmer; lecteurs V6 et V5.24 implémentés, qualification Windows à poursuivre. Les contrats propriétaires et preuves historiques restent inchangés.
+
+> **Portée de ce fichier :** historique de l’implémentation v1.0 candidate. Pour les données alpha7 et les lecteurs V6/V5.24, consulter le point d’entrée courant. Les manifestes de release historiques ne sont pas régénérés par un overlay documentaire.
+
 ## Dernière version : V5.7 / alpha.15 (23 novembre 2026)
 
 - [x] DIK-LEX-1 : matérialisation réelle de 14 dictionnaires lexicaux SQLite candidats, import **complet de l’index EncyK** pour chaque code strict, source en lecture seule et sortie distincte sur D:.

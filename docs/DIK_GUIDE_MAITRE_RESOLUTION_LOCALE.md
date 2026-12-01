@@ -1,6 +1,6 @@
 # diK — Guide maître : identités, sources locales, 14 langues
 
-> **Cible V6 actualisée le 29 novembre 2026.** Toutes les identités Q/P, 80 langues à sélectionner + `mul`, une base par langue, extraction locale résiliente. Lire [architecture](ARCHITECTURE_CIBLE_V6.md), [reprise IA](ai/REPRISE_DIK_V6_2026-11-29.md) et [état opérationnel](ETAT_OPERATIONNEL_2026-11-29.md) avant de développer. Les 6/14 langues restent les profils applicatifs ; les contrats propriétaires en vigueur restent applicables. Les états antérieurs sont historiques.
+> **État de référence — 1 décembre 2026 :** [reprise courante](ai/START_HERE.md). Réserve alpha7 complète (637 codes), profil 80 compilé (83 fichiers avec registre). Ne pas relancer le dump. Protection physique à confirmer; lecteurs V6 et V5.24 implémentés, qualification Windows à poursuivre. Les contrats propriétaires et preuves historiques restent inchangés.
 
 
 **Historique consolidé du pack V4.1 (23 novembre 2026) :** le registre de références locales et la résolution via catalogues v11 audités sont implémentés. Les chapitres **44–47** décrivent le code et sa revue actuelle ; les chapitres 34–43 conservent aussi les étapes historiques et la cible non encore réalisée.

@@ -20,3 +20,12 @@ Ce bilan supplante les anciens plans d'extraction alpha5/6/7. Source : rapport `
 L'outil `proteger_alpha7.py` est livré en complément du moteur pour sauvegarder la réserve et les catalogues sur D: et auditer physiquement W:. Les résultats de cette protection restent **à confirmer sur Windows**. Ne pas confondre les validations du rapport avec un audit indépendant des octets. Les bases SQLite dérivées ne sont pas incluses par défaut dans la sauvegarde. Procédure de restauration sur nouveau volume encore à développer et tester. D: a subi des déconnexions auparavant ; une seconde copie indépendante ou hors site reste souhaitable.
 
 Puis : interface commune de consultation en lecture seule, qualification et fédération V5.7/EncyKlopedia, Cygnet/CILI/OMW et alignements English WordNet, L/S/F, GF et UniMorph. Conserver les provenances/licences ; aucune activation automatique des correspondances ni IA locale. Cygnet acquis (50 codes, 189 568 synsets, 117 659 CILI), audit précédent signale 161 737 références de provenance orphelines ; à traiter par le connecteur, pas à supprimer. Les 80 langues constituent le profil actif, non un plafond structurel. Optimiser les bases dérivées après mesure, sans reconstruire le dump.
+
+
+## Mise à jour de reprise — snapshot du 1 décembre 14 h 03
+
+Installation R2 confirmée par `DIK_ALPHA7_PROTECTION_INSTALL_20261201_102945_775474_RAPPORT.zip` (8 fichiers, aucun échec). Pas de rapport de protection physique reçu. Le dépôt contient `src/dik/wikidata_v6.py`, `src/dik/operational_v5.py` et leurs tests; ne pas reconstruire ces lecteurs. Le numéro de distribution Python dans `pyproject.toml` est `1.0.0a16`, distinct de la génération de données `6.0-alpha7`. Voir [lecture](LECTURE_ALPHA7_DIK.md).
+
+Codes effectivement compilés (82, dont nb et mul hors quota) : `fr, en, es, it, fi, de, mul, nl, sv, da, no, nn, et, af, pt, nb, uk, bn, ar, sq, ru, zh, pl, ca, cs, ja, ro, vi, gl, bg, tr, eo, ko, hy, sr, sk, ga, he, id, hu, el, sl, th, ka, eu, fa, tl, lt, la, ml, ur, cy, hr, hi, mk, lv, ms, ta, bs, sw, gu, yo, mr, ne, mn, az, ig, te, my, is, uz, zu, kk, kn, pa, ha, xh, sa, am, km, so, grc`.
+
+[Reçu détaillé dérivé du rapport](evidence/alpha7-20261201-summary.json) : tailles, lignes, hashes, liste complète des flux. [Patrimoine actualisé](inventory/PATRIMOINE_LOCAL_DIK_2026-12-01.md), [roadmap](ROADMAP_V6.md), [point d’entrée](ai/START_HERE.md).

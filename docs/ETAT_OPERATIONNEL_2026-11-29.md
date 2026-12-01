@@ -1,3 +1,5 @@
+> **Archive historique — non prescriptive pour la reprise actuelle.** Consulter [le point d’entrée courant](ai/START_HERE.md). Le contenu daté ci-dessous est conservé comme preuve de son époque.
+
 # État opérationnel — 29 novembre 2026
 
 État à la dernière réception de rapports, non audit direct du poste. La cible V6 n'est pas un produit livré.

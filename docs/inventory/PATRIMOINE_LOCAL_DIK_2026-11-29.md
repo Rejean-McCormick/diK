@@ -1,3 +1,5 @@
+> **Archive historique — non prescriptive pour la reprise actuelle.** Consulter [le point d’entrée courant](../ai/START_HERE.md). Le contenu daté ci-dessous est conservé comme preuve de son époque.
+
 # Patrimoine local — ne pas reconstruire ni télécharger sans besoin
 
 Inventaire du 29 novembre 2026. Les tailles sont physiques et peuvent se recouper. Les chemins sont ceux observés ; réutiliser avant toute acquisition.
