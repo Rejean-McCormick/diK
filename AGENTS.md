@@ -84,3 +84,10 @@ La source normative est `spec/diK-1.0/AGENTS.md`, puis `SPEC_LOCK.md`.
 ## Interface fédérée diK V5.9 — règle additive candidate
 
 Ne jamais traiter `dik.federated-semantic-registry/0.1-candidate` comme une source d’autorité canonique ou une permission de publier. Toute identité locale exige `namespace_id+KQ/KP`; un Q/P Wikidata n’est qu’un alignement externe revu. Le précontrôle vérifie uniquement l’intégrité. Consulter `docs/docs/68_REGISTRE_SEMANTIQUE_FEDERE_INTEROP_V5_9.md`. Les contraintes propriétaire existantes prévalent.
+
+
+<!-- DIK-PROTECTION-ALPHA7-20261201:BEGIN -->
+## Priorité de reprise — 1 décembre 2026
+
+Lire [docs/ETAT_OPERATIONNEL_2026-12-01.md](docs/ETAT_OPERATIONNEL_2026-12-01.md) avant les anciens plans. Alpha7 a terminé le profil 80 et sa réserve mondiale. Ne pas relancer le dump. Protection et audit physique à confirmer, puis fédération.
+<!-- DIK-PROTECTION-ALPHA7-20261201:END -->

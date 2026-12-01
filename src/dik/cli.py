@@ -6,6 +6,8 @@ import csv
 import io
 import json
 import sys
+import sqlite3
+import zlib
 from pathlib import Path
 
 from . import __version__
@@ -54,6 +56,19 @@ def make_parser() -> argparse.ArgumentParser:
     resolve.add_argument('--project', required=True)
     resolve.add_argument('--id', required=True)
     resolve.add_argument('--locale', required=True)
+    resolve.add_argument('--v6-collection', help='Collection alpha7 publiee, optionnelle, lecture seule')
+    resolve.add_argument('--v5-db', help='Base dictionary.sqlite V5 opérationnelle, génération explicite en lecture seule')
+    resolve.add_argument('--allow-mul', action='store_true', help='Libelle generique applicable (V6)')
+    batch = ds.add_parser('resolve-batch', help='Consulter des KQ/KP en plusieurs langues, avec index natif en mémoire')
+    source = batch.add_mutually_exclusive_group(required=True)
+    source.add_argument('--project', help='Manifeste dik.project.json explicite')
+    source.add_argument('--kristal', help='Racine avec profil authoring v11 déclaré')
+    batch.add_argument('--id', nargs='+', help='KQ/KP sélectionnés; défaut: tous les KQ/KP du registre')
+    batch.add_argument('--locale', nargs='+', required=True)
+    batch.add_argument('--v6-collection', help='Collection alpha7 publiée facultative')
+    batch.add_argument('--v5-db', help='Base dictionary.sqlite V5 opérationnelle, génération explicite en lecture seule')
+    batch.add_argument('--allow-mul', action='store_true')
+    batch.add_argument('--output', help='Nouveau rapport JSON privé')
     compare=ds.add_parser('compare',help='Comparer les sources d’un KQ/KP sans les fusionner')
     compare.add_argument('--project',required=True); compare.add_argument('--index',required=True)
     compare.add_argument('--id',required=True);compare.add_argument('--locale',required=True)
@@ -299,6 +314,12 @@ def make_parser() -> argparse.ArgumentParser:
     serve_p.add_argument('--workspace',help='Dossier distinct pour publier de nouveaux catalogues locaux; absent = consultation seulement')
     world = sub.add_parser('world', help='DIK-LEX-1 : registre mondial, IANA, lexèmes et relais GF (candidats)')
     world_sub = world.add_subparsers(dest='world_command', required=True)
+    v6 = world_sub.add_parser('v6-lookup', help='Lire les observations Q/P alpha7 sans dump ni compilateur')
+    v6.add_argument('--collection', required=True)
+    v6.add_argument('--id', nargs='+', required=True, help='Identifiants externes Q/P explicites')
+    v6.add_argument('--locale', nargs='+', required=True)
+    v6.add_argument('--allow-mul', action='store_true')
+    v6.add_argument('--output')
     federation_build = world_sub.add_parser('federation-build', help='Indexer KQ/KP et crosswalk Wikidata, lecture seule des Kristals')
     federation_build.add_argument('--official-root', required=True)
     federation_build.add_argument('--output-dir', required=True)
@@ -445,6 +466,12 @@ def _run_world(args: argparse.Namespace) -> dict:
     from .gf_handoff import build_gf_handoff, audit_gf_handoff
 
     cmd = args.world_command
+    if cmd == 'v6-lookup':
+        from .wikidata_v6 import Collection
+        with Collection(args.collection) as source:
+            return {'source_sha1': source.source['sha1'], 'publication_authorized': False,
+                    'results': [source.lookup(wid, loc, allow_mul=args.allow_mul)
+                                for wid in args.id for loc in args.locale]}
     if cmd=='federation-selection-review':
         from .canonical_selection import review_queue
         return review_queue(Path(args.dir),Path(args.output_file))
@@ -712,6 +739,16 @@ def run(args: argparse.Namespace) -> dict:
                                     registry=Path(args.registry), namespace=args.namespace,
                                     snapshot=args.snapshot,
                                     locales=args.locales.split(','), output=Path(args.output))
+    if args.area == 'dictionaries' and args.command == 'resolve-batch':
+        from .operations import load_authoring_project
+        from .wikidata_v6 import Collection, ProjectResolver
+        from contextlib import nullcontext
+        from .operational_v5 import OperationalDictionary
+        project = load_authoring_project(args.kristal) if args.kristal else load_project(args.project)
+        with (Collection(args.v6_collection) if args.v6_collection else nullcontext()) as source, \
+             (OperationalDictionary(args.v5_db) if args.v5_db else nullcontext()) as v5:
+            return ProjectResolver(project, source, args.locale, semantic_ids=args.id,
+                                   allow_mul=args.allow_mul, operational=v5).batch()
     project = load_project(args.project)
     if args.area == 'project':
         return inspect(project)
@@ -728,6 +765,13 @@ def run(args: argparse.Namespace) -> dict:
             return result
         if args.command == 'audit':
             return dictionaries_audit(project)
+        if args.v6_collection or args.v5_db:
+            from .wikidata_v6 import Collection, resolve_project
+            from .operational_v5 import OperationalDictionary
+            from contextlib import nullcontext
+            with (Collection(args.v6_collection) if args.v6_collection else nullcontext()) as source, \
+                 (OperationalDictionary(args.v5_db) if args.v5_db else nullcontext()) as v5:
+                return resolve_project(project, args.id, args.locale, source, allow_mul=args.allow_mul, operational=v5)
         return dictionary_resolve(project, args.id, args.locale)
     locales = args.locales.split(',') if args.locales else None
     report = coverage_report(project, locales=locales, sample_limit=args.missing_sample_limit)
@@ -763,7 +807,7 @@ def main(argv: list[str] | None = None) -> int:
             write_new(args.output, serialize_json(result))
         print(serialize_json(result), end='')
         return 0
-    except (DiKError, DictionaryError, OSError, ValueError, KeyError, json.JSONDecodeError) as e:
+    except (DiKError, DictionaryError, OSError, ValueError, KeyError, json.JSONDecodeError, sqlite3.Error, zlib.error) as e:
         print(f'diK: {e}', file=sys.stderr)
         return 2
 

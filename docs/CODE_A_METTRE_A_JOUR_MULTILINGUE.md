@@ -4,9 +4,13 @@
 
 | ID | Priorité | État | Travail |
 |---|---|---|---|
-| ML-DIK-01 | P0 | À vérifier / adapter | Réserve alpha7 documentée; aucun rapport mondial attesté dans le corpus. Fédérer V5.7/L/S/F, exposer un lecteur compatible, qualifier réel et récupération ciblée. |
+| ML-DIK-01 | P0 | Lecteur alpha7 candidat implémenté ; suite ouverte | Réserve alpha7 documentée; aucun rapport mondial attesté dans le corpus. Fédérer V5.7/L/S/F, exposer un lecteur compatible, qualifier réel et récupération ciblée. |
 | ML-DIK-02 | P1 | À vérifier | Cartographier les points de consommation linguistique et les champs de langue/ID/révision; réutiliser le contrat propriétaire et l’adaptateur diK là où il y a des concepts, sans dépendance diK artificielle. |
 | ML-DIK-03 | P1 | À qualifier | Tester ajout de langue sans dump, priorités de résolution, collisions namespaces, licence, cache révisionné, absence versus erreur I/O. |
+
+## Avancement fonctionnel — 29 novembre
+
+[Lecture alpha7 depuis diK](LECTURE_ALPHA7_DIK.md) : lecteur Q/P en lecture seule, commande native et extension optionnelle de `dictionaries resolve`. 32 tests ciblés réussis et exercice du producteur alpha7 sur son dump synthétique, avec ajout de langues sans dump. La qualification sur W: et la fédération V5.24.3/V5.7/L/S/F restent ouvertes.
 
 ## Conditions de réalisation
 
@@ -26,3 +30,21 @@
 - `docs/docs/02_ARCHITECTURE.md`
 - `spec/diK-1.0/contracts/README.md`
 - `spec/diK-1.0/docs/09_ARCHITECTURE.md`
+
+## Avancement — 30 novembre
+
+[Résolution collective](LECTURE_ALPHA7_DIK.md#résolution-collective--30-novembre-2026) :
+`dictionaries resolve-batch`, profil Kit déclaré ou manifeste diK, préindexage
+scan14 réutilisé, miroir alpha7 facultatif. 43 tests ciblés réussis et trois
+Kristals réels lus. La fédération V5 opérationnelle et la qualification sur
+W: restent ouvertes. Les transferts L/S/F existants ne sont pas remplacés.
+
+## Fédération opérationnelle V5.24 — 30 novembre
+
+La lecture privée de V5.24 est implémentée dans `src/dik/operational_v5.py`
+et intégrée au résolveur collectif existant (`--v5-db`). Voir
+[recette et qualification](LECTURE_ALPHA7_DIK.md#fédération-du-dictionnaire-opérationnel-v524--30-novembre).
+47 tests ciblés réussis, 820 compléments du lot Aerospace retrouvé en base de
+contrôle. Le travail V5.24 n'exige plus de nouveau producteur ni de reconstruction;
+interroger la génération locale réellement disponible. V6 mondial, V5.7/V5.8,
+L/S/F et qualification grammaticale complète restent des travaux distincts.

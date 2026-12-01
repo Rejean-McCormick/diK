@@ -52,6 +52,28 @@ def load_project(path: str | Path) -> Project:
     return Project(manifest=manifest, **paths)
 
 
+def load_authoring_project(root: str | Path) -> Project:
+    """Read the explicitly declared Kit v11 profile, never select another revision.
+
+    The existing diK inspection validates the pinned Framework contract. This
+    projection is not a new Kit authoring or admission operation.
+    """
+    root = Path(root).resolve()
+    manifest = _project_file(root, '.kristal/v11/authoring.json')
+    data = ref.read_json(manifest)
+    if not isinstance(data, dict) or set(data) != {
+        'format', 'semantic_profile', 'graph', 'registry', 'crosswalk', 'catalog'
+    } or data['format'] != 'kristal.authoring-v11-profile/1.0' or data['semantic_profile'] != 'kristal.semantic-identity/11.0':
+        raise DiKError('Unsupported v11 authoring profile')
+    paths = {k: _project_file(root, data[k]) for k in ('graph', 'registry', 'crosswalk', 'catalog')}
+    # Reuse the registered-artifact boundary from the Kit profile contract.
+    index = ref.read_json(_project_file(root, 'canon/state.index.json'))
+    registered = {x.get('path') for x in index['canonical_artifacts']}
+    if any(p.relative_to(root).as_posix() not in registered for p in paths.values()):
+        raise DiKError('Authoring profile references an unregistered canonical artifact')
+    return Project(manifest=manifest, **paths)
+
+
 def inspect(project: Project) -> dict:
     """Validate full semantic references, dictionary layers, and crosswalk integrity."""
     graph = ref.read_json(project.graph)

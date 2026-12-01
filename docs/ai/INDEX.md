@@ -56,3 +56,10 @@ Lire le [guide de reprise daté](REPRISE_PRODUCTION_MULTILINGUE_2026-11-28.md) *
 ## Multilingual alignment — 2026-11-26
 
 Read the [dated owner-context addendum](MULTILINGUAL_ALIGNMENT_2026-11-26.md). It records the observed scope, authority and pending gates; it does not replace owner contracts or certify current code.
+
+
+<!-- DIK-PROTECTION-ALPHA7-20261201:BEGIN -->
+## Priorité de reprise — 1 décembre 2026
+
+Lire [../ETAT_OPERATIONNEL_2026-12-01.md](../ETAT_OPERATIONNEL_2026-12-01.md) avant les anciens plans. Alpha7 a terminé le profil 80 et sa réserve mondiale. Ne pas relancer le dump. Protection et audit physique à confirmer, puis fédération.
+<!-- DIK-PROTECTION-ALPHA7-20261201:END -->
