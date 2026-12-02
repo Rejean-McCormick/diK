@@ -1,0 +1,144 @@
+{
+  "scope": "16 actual authoring profiles from locals snapshot; local catalogue only; no operational V5 or V6 database",
+  "snapshot_filename": "locals_Code_snapshot(1).zip",
+  "snapshot_sha256": "3c83af62218bc1ffe263deb22fd7cdc2a2aae61d5159de19ee512908f1d98b37",
+  "publication_authorized": false,
+  "results": [
+    {
+      "kristal": "Kristal-Astronomy",
+      "status": "OK",
+      "excluded": 15,
+      "identities": 757,
+      "cells": 10598,
+      "aliases": 515
+    },
+    {
+      "kristal": "Kristal-Biodiversity",
+      "status": "OK",
+      "excluded": 11,
+      "identities": 317,
+      "cells": 4438,
+      "aliases": 137
+    },
+    {
+      "kristal": "Kristal-Chemistry",
+      "status": "OK",
+      "excluded": 15,
+      "identities": 3453,
+      "cells": 48342,
+      "aliases": 2095
+    },
+    {
+      "kristal": "Kristal-Fungi",
+      "status": "OK",
+      "excluded": 15,
+      "identities": 804,
+      "cells": 11256,
+      "aliases": 474
+    },
+    {
+      "kristal": "Kristal-GeographySpace",
+      "status": "OK",
+      "excluded": 11,
+      "identities": 464,
+      "cells": 6496,
+      "aliases": 288
+    },
+    {
+      "kristal": "Kristal-History",
+      "status": "OK",
+      "excluded": 16,
+      "identities": 1247,
+      "cells": 17458,
+      "aliases": 895
+    },
+    {
+      "kristal": "Kristal-HistoryTech",
+      "status": "OK",
+      "excluded": 19,
+      "identities": 2955,
+      "cells": 41370,
+      "aliases": 1375
+    },
+    {
+      "kristal": "Kristal-Literature",
+      "status": "OK",
+      "excluded": 17,
+      "identities": 1699,
+      "cells": 23786,
+      "aliases": 1014
+    },
+    {
+      "kristal": "Kristal-Mineralogy",
+      "status": "OK",
+      "excluded": 15,
+      "identities": 1109,
+      "cells": 15526,
+      "aliases": 765
+    },
+    {
+      "kristal": "Kristal-Mythology",
+      "status": "OK",
+      "excluded": 10,
+      "identities": 796,
+      "cells": 11144,
+      "aliases": 428
+    },
+    {
+      "kristal": "Kristal-Paleontology",
+      "status": "OK",
+      "excluded": 13,
+      "identities": 835,
+      "cells": 11690,
+      "aliases": 550
+    },
+    {
+      "kristal": "Kristal-SolarSystem",
+      "status": "OK",
+      "excluded": 16,
+      "identities": 3804,
+      "cells": 53256,
+      "aliases": 2243
+    },
+    {
+      "kristal": "Kristal-Sports",
+      "status": "OK",
+      "excluded": 13,
+      "identities": 857,
+      "cells": 11998,
+      "aliases": 510
+    },
+    {
+      "kristal": "Kristal-Theatre",
+      "status": "OK",
+      "excluded": 13,
+      "identities": 1309,
+      "cells": 18326,
+      "aliases": 679
+    },
+    {
+      "kristal": "Kristal-VisualArts",
+      "status": "OK",
+      "excluded": 13,
+      "identities": 1060,
+      "cells": 14840,
+      "aliases": 645
+    },
+    {
+      "kristal": "Kristal-Zoology",
+      "status": "OK",
+      "excluded": 15,
+      "identities": 2085,
+      "cells": 29190,
+      "aliases": 1199
+    }
+  ],
+  "pytest": {
+    "command": "PYTHONPATH=src pytest -q",
+    "passed": 408,
+    "skipped": 2,
+    "subtests_passed": 37
+  },
+  "windows_operational_v5": "NOT_RUN",
+  "windows_v6": "NOT_RUN"
+}

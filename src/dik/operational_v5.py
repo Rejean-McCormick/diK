@@ -21,6 +21,29 @@ _DISPLAY_METHODS = {'assistant_authored_technical_gloss',
                     'ENGLISH_ASSISTANT_TECHNICAL_GLOSS_PROPOSED'}
 
 
+def _provenance_flags(provenance, source):
+    """Preserve evidence as-is; derive a conservative aggregate only.
+
+    Multiple reviews are never upgraded: expose a scalar only on unanimity.
+    Opaque/empty lists are display-only rather than qualified observations.
+    """
+    if isinstance(provenance, dict):
+        entries = [provenance]
+    elif isinstance(provenance, list):
+        entries = provenance
+    else:
+        raise ValueError('V5 provenance must be an object or list')
+    opaque = not entries or any(not isinstance(item, dict) for item in entries)
+    records = [item for item in entries if isinstance(item, dict)]
+    display_only = (opaque or source in _DISPLAY_SOURCES or any(
+        item.get('display_only') is True or item.get('kind') in _DISPLAY_METHODS
+        or item.get('source') in _DISPLAY_SOURCES for item in records))
+    reviews = [item.get('review_status') for item in records]
+    review_status = (reviews[0] if not opaque and reviews and
+                     all(value == reviews[0] for value in reviews) else None)
+    return display_only, review_status
+
+
 class OperationalDictionary:
     """Read-only connection reusable across projects. No new persistent index."""
     def __init__(self, path):
@@ -81,11 +104,10 @@ class OperationalDictionary:
                 not isinstance(label, str) or not label.strip()):
                 continue
             provenance = json.loads(raw)
-            display_only = (provenance.get('display_only') is True or source in _DISPLAY_SOURCES
-                            or provenance.get('kind') in _DISPLAY_METHODS)
+            display_only, review_status = _provenance_flags(provenance, source)
             entry['cells'][lang] = {'term': label, 'source': source,
                 'provenance': provenance, 'display_only': display_only,
-                'review_status': provenance.get('review_status'),
+                'review_status': review_status,
                 'publication_authorized': False}
         return result
 

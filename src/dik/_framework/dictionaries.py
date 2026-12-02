@@ -217,7 +217,8 @@ def layer_records(path,kind):
                 yield entry,None
 
 
-def audit(catalog_path, crosswalk_path=None, registry_path=None):
+def audit(catalog_path, crosswalk_path=None, registry_path=None, *, record_reader=layer_records):
+    # diK adapter hook v1; strict upstream reader remains the default.
     catalog=read_json(catalog_path)
     check_schema(catalog,'kristal-dictionary-catalog.schema.json')
     ns=catalog['namespace_id']
@@ -261,7 +262,7 @@ def audit(catalog_path, crosswalk_path=None, registry_path=None):
             if sha256(p)!=layer['sha256']:
                 raise DictionaryError(f'layer digest mismatch: {layer["path"]}')
             seen_refs=set()
-            for entry,parent in layer_records(p,layer['kind']):
+            for entry,parent in record_reader(p,layer['kind']):
                 kid=entry['semantic_id']
                 if kid in seen_refs:
                     raise DictionaryError(f'duplicate KQ/KP in one layer {layer["path"]}: {kid}')

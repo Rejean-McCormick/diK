@@ -1,0 +1,187 @@
+{
+  "profile": "dik.canonical-alignment/r2-candidate",
+  "status": "VERIFIED_CANDIDATE_GENERATION",
+  "counts": {
+    "source_observations": 13887,
+    "corrected_observations": 16,
+    "canonical_pairs": 13875,
+    "duplicate_pair_groups": 12,
+    "redundant_pair_observations": 12,
+    "unique_canonical_qids": 13875,
+    "missing_ili_records": 117,
+    "approved_equivalences": 0
+  },
+  "local_checks": {
+    "checked_qids": 13875,
+    "historical_qids_checked": 16,
+    "discrepancies": [],
+    "status": "VERIFIED"
+  },
+  "source_sha1": "c5bfd59f16c6cdf906ead1190d99729108e961be",
+  "oewn_commit": "9b6aca775ae10ad3d2dc9956e8ad42a4ce1e076b",
+  "api_evidence": {
+    "url": "https://www.wikidata.org/w/api.php?action=query&redirects=1&titles=Q4210000%7CQ2775569%7CQ12547146%7CQ2909080%7CQ40658797%7CQ116910164%7CQ50414774%7CQ1756525%7CQ67183571%7CQ17087190%7CQ2398560%7CQ3234422%7CQ57982892%7CQ2101433%7CQ10384150%7CQ6901506&format=json&formatversion=2&maxlag=5",
+    "observed_at_utc": "2026-12-02T00:25:31.790707+00:00",
+    "file": "api-redirects.json",
+    "sha256": "0aeedc7716f12f71a14a11ba047b3c752307dda895a3cbb634ce43fec1a364da",
+    "bytes": 1362,
+    "not_snapshot": true,
+    "publication_authorized": false
+  },
+  "source_files_sha256": {
+    "docs/evidence/PIVOT_20261202_002511_69bf81e3_REPORT.json": "cc87fcbfd41425e6b2ffddfbfe3c7a8be939e9770cf79e198fd41a439fc2e65e",
+    "docs/evidence/CYGNET_PONT_20261201_RAPPORT.zip": "8d197eae089e0e0d67046c590c9d0da236bbd98f4b91836f30a55b27b32ada3f",
+    "docs/pivot-generation-r1.zip": "aefa4266301be9e6a6cec7bf0919229d6ff281ec59d845d27d78ff24d6695697"
+  },
+  "corrections": [
+    {
+      "ili": "i61137",
+      "source_row_index": 3716,
+      "old_qid": "Q4210000",
+      "canonical_qid": "Q2417827",
+      "basis": "WIKIDATA_ACTION_API_REDIRECT",
+      "api_sha256": "0aeedc7716f12f71a14a11ba047b3c752307dda895a3cbb634ce43fec1a364da",
+      "observed_at_utc": "2026-12-02T00:25:31.790707+00:00"
+    },
+    {
+      "ili": "i89760",
+      "source_row_index": 7142,
+      "old_qid": "Q2775569",
+      "canonical_qid": "Q1373245",
+      "basis": "WIKIDATA_ACTION_API_REDIRECT",
+      "api_sha256": "0aeedc7716f12f71a14a11ba047b3c752307dda895a3cbb634ce43fec1a364da",
+      "observed_at_utc": "2026-12-02T00:25:31.790707+00:00"
+    },
+    {
+      "ili": "i90661",
+      "source_row_index": 7304,
+      "old_qid": "Q12547146",
+      "canonical_qid": "Q12364462",
+      "basis": "WIKIDATA_ACTION_API_REDIRECT",
+      "api_sha256": "0aeedc7716f12f71a14a11ba047b3c752307dda895a3cbb634ce43fec1a364da",
+      "observed_at_utc": "2026-12-02T00:25:31.790707+00:00"
+    },
+    {
+      "ili": "i105569",
+      "source_row_index": 10818,
+      "old_qid": "Q2909080",
+      "canonical_qid": "Q1413705",
+      "basis": "WIKIDATA_ACTION_API_REDIRECT",
+      "api_sha256": "0aeedc7716f12f71a14a11ba047b3c752307dda895a3cbb634ce43fec1a364da",
+      "observed_at_utc": "2026-12-02T00:25:31.790707+00:00"
+    },
+    {
+      "ili": "i43470",
+      "source_row_index": 12657,
+      "old_qid": "Q40658797",
+      "canonical_qid": "Q1315689",
+      "basis": "WIKIDATA_ACTION_API_REDIRECT",
+      "api_sha256": "0aeedc7716f12f71a14a11ba047b3c752307dda895a3cbb634ce43fec1a364da",
+      "observed_at_utc": "2026-12-02T00:25:31.790707+00:00"
+    },
+    {
+      "ili": "i48483",
+      "source_row_index": 12814,
+      "old_qid": "Q116910164",
+      "canonical_qid": "Q27179",
+      "basis": "WIKIDATA_ACTION_API_REDIRECT",
+      "api_sha256": "0aeedc7716f12f71a14a11ba047b3c752307dda895a3cbb634ce43fec1a364da",
+      "observed_at_utc": "2026-12-02T00:25:31.790707+00:00"
+    },
+    {
+      "ili": "i50907",
+      "source_row_index": 12849,
+      "old_qid": "Q50414774",
+      "canonical_qid": "Q485027",
+      "basis": "WIKIDATA_ACTION_API_REDIRECT",
+      "api_sha256": "0aeedc7716f12f71a14a11ba047b3c752307dda895a3cbb634ce43fec1a364da",
+      "observed_at_utc": "2026-12-02T00:25:31.790707+00:00"
+    },
+    {
+      "ili": "i59983",
+      "source_row_index": 12909,
+      "old_qid": "Q1756525",
+      "canonical_qid": "Q1047832",
+      "basis": "WIKIDATA_ACTION_API_REDIRECT",
+      "api_sha256": "0aeedc7716f12f71a14a11ba047b3c752307dda895a3cbb634ce43fec1a364da",
+      "observed_at_utc": "2026-12-02T00:25:31.790707+00:00"
+    },
+    {
+      "ili": "i60131",
+      "source_row_index": 12912,
+      "old_qid": "Q67183571",
+      "canonical_qid": "Q25635419",
+      "basis": "WIKIDATA_ACTION_API_REDIRECT",
+      "api_sha256": "0aeedc7716f12f71a14a11ba047b3c752307dda895a3cbb634ce43fec1a364da",
+      "observed_at_utc": "2026-12-02T00:25:31.790707+00:00"
+    },
+    {
+      "ili": "i60918",
+      "source_row_index": 12914,
+      "old_qid": "Q17087190",
+      "canonical_qid": "Q3771516",
+      "basis": "WIKIDATA_ACTION_API_REDIRECT",
+      "api_sha256": "0aeedc7716f12f71a14a11ba047b3c752307dda895a3cbb634ce43fec1a364da",
+      "observed_at_utc": "2026-12-02T00:25:31.790707+00:00"
+    },
+    {
+      "ili": "i69587",
+      "source_row_index": 12945,
+      "old_qid": "Q2398560",
+      "canonical_qid": "Q1511109",
+      "basis": "WIKIDATA_ACTION_API_REDIRECT",
+      "api_sha256": "0aeedc7716f12f71a14a11ba047b3c752307dda895a3cbb634ce43fec1a364da",
+      "observed_at_utc": "2026-12-02T00:25:31.790707+00:00"
+    },
+    {
+      "ili": "i72008",
+      "source_row_index": 12957,
+      "old_qid": "Q3234422",
+      "canonical_qid": "Q2104404",
+      "basis": "WIKIDATA_ACTION_API_REDIRECT",
+      "api_sha256": "0aeedc7716f12f71a14a11ba047b3c752307dda895a3cbb634ce43fec1a364da",
+      "observed_at_utc": "2026-12-02T00:25:31.790707+00:00"
+    },
+    {
+      "ili": "i72903",
+      "source_row_index": 12964,
+      "old_qid": "Q57982892",
+      "canonical_qid": "Q19877481",
+      "basis": "WIKIDATA_ACTION_API_REDIRECT",
+      "api_sha256": "0aeedc7716f12f71a14a11ba047b3c752307dda895a3cbb634ce43fec1a364da",
+      "observed_at_utc": "2026-12-02T00:25:31.790707+00:00"
+    },
+    {
+      "ili": "i88294",
+      "source_row_index": 13009,
+      "old_qid": "Q2101433",
+      "canonical_qid": "Q1685165",
+      "basis": "WIKIDATA_ACTION_API_REDIRECT",
+      "api_sha256": "0aeedc7716f12f71a14a11ba047b3c752307dda895a3cbb634ce43fec1a364da",
+      "observed_at_utc": "2026-12-02T00:25:31.790707+00:00"
+    },
+    {
+      "ili": "i93755",
+      "source_row_index": 13017,
+      "old_qid": "Q10384150",
+      "canonical_qid": "Q9304839",
+      "basis": "WIKIDATA_ACTION_API_REDIRECT",
+      "api_sha256": "0aeedc7716f12f71a14a11ba047b3c752307dda895a3cbb634ce43fec1a364da",
+      "observed_at_utc": "2026-12-02T00:25:31.790707+00:00"
+    },
+    {
+      "ili": "i111775",
+      "source_row_index": 13867,
+      "old_qid": "Q6901506",
+      "canonical_qid": "Q1313618",
+      "basis": "WIKIDATA_ACTION_API_REDIRECT",
+      "api_sha256": "0aeedc7716f12f71a14a11ba047b3c752307dda895a3cbb634ce43fec1a364da",
+      "observed_at_utc": "2026-12-02T00:25:31.790707+00:00"
+    }
+  ],
+  "publication_authorized": false,
+  "canonical_mutation": false,
+  "semantic_equivalence_approved": false,
+  "migration_plan_status": "PROPOSED_ONLY_NO_DOWNSTREAM_WRITES",
+  "source_originals_modified": false
+}

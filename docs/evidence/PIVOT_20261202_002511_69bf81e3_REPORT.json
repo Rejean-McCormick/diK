@@ -1,0 +1,3945 @@
+{
+  "profile": "dik.consultation-pivot/1.0-observations",
+  "observed_at_utc": "2026-12-02T00:25:11.175332+00:00",
+  "publication_authorized": false,
+  "canonical_mutation": false,
+  "snapshot_sha1": "c5bfd59f16c6cdf906ead1190d99729108e961be",
+  "queries": [
+    {
+      "profile": "dik.local-federation/r1-candidate",
+      "publication_authorized": false,
+      "query": {
+        "qid": "Q4210000",
+        "ili": null,
+        "term": null,
+        "lang": "fr"
+      },
+      "sources": {
+        "oewn_cili_links": [
+          {
+            "qid": "Q4210000",
+            "ili": "i61137",
+            "oewn_synset": "04589911-n",
+            "path": "src/yaml/noun.artifact.yaml",
+            "blob_sha256": "f5ab605c82277c1cd685c95b91af80cd06d0a8ca040ff2c78eccdc73ebfa3b2b",
+            "cygnet_rowids": [
+              61137
+            ],
+            "wikidata_identity_state": "IDENTITY_NOT_FOUND",
+            "status": "BLOCKED_FOR_REVIEW",
+            "issues": [
+              "IDENTITY_NOT_FOUND"
+            ],
+            "publication_authorized": false,
+            "pwn_offsets": {
+              "30": [
+                "04582625-n"
+              ],
+              "31": [
+                "04589911-n"
+              ]
+            }
+          }
+        ],
+        "v6": {
+          "status": "OBSERVED",
+          "result": {
+            "namespace_id": "wikidata",
+            "external_id": "Q4210000",
+            "source_sha1": "c5bfd59f16c6cdf906ead1190d99729108e961be",
+            "identity_state": "IDENTITY_NOT_FOUND",
+            "requested_locale": "fr",
+            "requested_code_state": "COMPILED",
+            "effective_locale": null,
+            "term": null,
+            "italic": false,
+            "source_kind": "WIKIDATA_V6_MIRROR",
+            "publication_authorized": false,
+            "rights_status": "NOT_REVIEWED_FOR_PUBLICATION",
+            "status": "IDENTITY_NOT_FOUND"
+          }
+        },
+        "compact": {
+          "status": "OBSERVED",
+          "result": {
+            "state": "NOT_FOUND",
+            "rows": [],
+            "aggregated_edges": {},
+            "dump_file": "wikidata-20260922-all.json.bz2",
+            "indexed_languages": "fr,en,mul",
+            "statement_original": false
+          }
+        },
+        "wikipedia": {
+          "status": "OBSERVED",
+          "result": {
+            "pages": [],
+            "truncated": false,
+            "language": "en",
+            "context_only": true,
+            "direct_source_signature": {
+              "bytes": 117840843481,
+              "hash_scope": "FIRST_AND_LAST_MIB_ONLY",
+              "head_tail_sha256": "d71fcab73b89088add217119b779cdb789c71a7b2f39565ef26f760d1442e639",
+              "mtime_ns": 1794255872149882800,
+              "path": "D:\\EncyKlopedia\\30_working\\wikipedia_en_uncompressed\\enwiki-latest-pages-articles-multistream.xml"
+            },
+            "offsets_only": true
+          }
+        },
+        "cygnet": {
+          "status": "OBSERVED",
+          "result": [
+            {
+              "profile": "dik.cygnet-bridge/0.1-candidate",
+              "release": "2026.05.12",
+              "ili": "i61137",
+              "status": "CANDIDATE_ONLY",
+              "publication_authorized": false,
+              "rights_status": "NOT_REVIEWED",
+              "concept_rowids": [
+                61137
+              ],
+              "observations": [],
+              "truncated": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "profile": "dik.local-federation/r1-candidate",
+      "publication_authorized": false,
+      "query": {
+        "qid": "Q2775569",
+        "ili": null,
+        "term": null,
+        "lang": "fr"
+      },
+      "sources": {
+        "oewn_cili_links": [
+          {
+            "qid": "Q2775569",
+            "ili": "i89760",
+            "oewn_synset": "10077522-n",
+            "path": "src/yaml/noun.person.yaml",
+            "blob_sha256": "14daccfaae22a72e2cb85d2fbbedf5d9671e8694c9b2f93bb65f7ccbb4291fdf",
+            "cygnet_rowids": [
+              89760
+            ],
+            "wikidata_identity_state": "IDENTITY_NOT_FOUND",
+            "status": "BLOCKED_FOR_REVIEW",
+            "issues": [
+              "IDENTITY_NOT_FOUND"
+            ],
+            "publication_authorized": false,
+            "pwn_offsets": {
+              "30": [
+                "10057714-n"
+              ],
+              "31": [
+                "10077522-n"
+              ]
+            }
+          }
+        ],
+        "v6": {
+          "status": "OBSERVED",
+          "result": {
+            "namespace_id": "wikidata",
+            "external_id": "Q2775569",
+            "source_sha1": "c5bfd59f16c6cdf906ead1190d99729108e961be",
+            "identity_state": "IDENTITY_NOT_FOUND",
+            "requested_locale": "fr",
+            "requested_code_state": "COMPILED",
+            "effective_locale": null,
+            "term": null,
+            "italic": false,
+            "source_kind": "WIKIDATA_V6_MIRROR",
+            "publication_authorized": false,
+            "rights_status": "NOT_REVIEWED_FOR_PUBLICATION",
+            "status": "IDENTITY_NOT_FOUND"
+          }
+        },
+        "compact": {
+          "status": "OBSERVED",
+          "result": {
+            "state": "NOT_FOUND",
+            "rows": [],
+            "aggregated_edges": {},
+            "dump_file": "wikidata-20260922-all.json.bz2",
+            "indexed_languages": "fr,en,mul",
+            "statement_original": false
+          }
+        },
+        "wikipedia": {
+          "status": "OBSERVED",
+          "result": {
+            "pages": [],
+            "truncated": false,
+            "language": "en",
+            "context_only": true,
+            "direct_source_signature": {
+              "bytes": 117840843481,
+              "hash_scope": "FIRST_AND_LAST_MIB_ONLY",
+              "head_tail_sha256": "d71fcab73b89088add217119b779cdb789c71a7b2f39565ef26f760d1442e639",
+              "mtime_ns": 1794255872149882800,
+              "path": "D:\\EncyKlopedia\\30_working\\wikipedia_en_uncompressed\\enwiki-latest-pages-articles-multistream.xml"
+            },
+            "offsets_only": true
+          }
+        },
+        "cygnet": {
+          "status": "OBSERVED",
+          "result": [
+            {
+              "profile": "dik.cygnet-bridge/0.1-candidate",
+              "release": "2026.05.12",
+              "ili": "i89760",
+              "status": "CANDIDATE_ONLY",
+              "publication_authorized": false,
+              "rights_status": "NOT_REVIEWED",
+              "concept_rowids": [
+                89760
+              ],
+              "observations": [
+                {
+                  "sense_rowid": 1470594,
+                  "entry_rowid": 873212,
+                  "form_rowid": 899978,
+                  "synset_rowid": 89760,
+                  "language": "fr",
+                  "pos": "NOUN",
+                  "form": "ingénieur",
+                  "rank": 0,
+                  "synsets_evidence": [
+                    {
+                      "rowid": 89760,
+                      "code": "pwn",
+                      "version": "3.0",
+                      "original_id": "10057714-n",
+                      "resource_matches": [
+                        {
+                          "rowid": 66,
+                          "code": "pwn",
+                          "version": "3.0",
+                          "label": "Princeton WordNet",
+                          "url": "https://wordnet.princeton.edu/",
+                          "licence": "wordnet",
+                          "citation": "Christiane Fellbaum (Ed.) 1998 WordNet: An electronic lexical database. MIT Press."
+                        }
+                      ]
+                    }
+                  ],
+                  "entries_evidence": [
+                    {
+                      "rowid": 3149657,
+                      "code": "omw-fr",
+                      "version": "2.0",
+                      "original_id": "omw-fr-ingénieur-n",
+                      "resource_matches": [
+                        {
+                          "rowid": 20,
+                          "code": "omw-fr",
+                          "version": "2.0",
+                          "label": "WOLF (Wordnet Libre du Français)",
+                          "url": "http://pauillac.inria.fr/~sagot/index.html#wolf",
+                          "licence": "http://www.cecill.info/licenses/Licence_CeCILL-C_V1-en.html",
+                          "citation": "Benoit Sagot and Darla Fišer. 2008. Building a free French wordnet from multilingual resources, *E.L.R.A. (ELRA) (ed.), Proceedings of the Sixth International Language Resources and Evaluation (LREC 2008)*. Marrakech, Morocco."
+                        }
+                      ]
+                    }
+                  ],
+                  "senses_evidence": [
+                    {
+                      "rowid": 3250411,
+                      "code": "omw-fr",
+                      "version": "2.0",
+                      "original_id": "omw-fr-ingénieur-10057714-n",
+                      "resource_matches": [
+                        {
+                          "rowid": 20,
+                          "code": "omw-fr",
+                          "version": "2.0",
+                          "label": "WOLF (Wordnet Libre du Français)",
+                          "url": "http://pauillac.inria.fr/~sagot/index.html#wolf",
+                          "licence": "http://www.cecill.info/licenses/Licence_CeCILL-C_V1-en.html",
+                          "citation": "Benoit Sagot and Darla Fišer. 2008. Building a free French wordnet from multilingual resources, *E.L.R.A. (ELRA) (ed.), Proceedings of the Sixth International Language Resources and Evaluation (LREC 2008)*. Marrakech, Morocco."
+                        }
+                      ]
+                    }
+                  ],
+                  "form_provenance": "NOT_INDEPENDENTLY_ATTRIBUTED"
+                },
+                {
+                  "sense_rowid": 1472475,
+                  "entry_rowid": 874485,
+                  "form_rowid": 901251,
+                  "synset_rowid": 89760,
+                  "language": "fr",
+                  "pos": "NOUN",
+                  "form": "Conducteur de train",
+                  "rank": 0,
+                  "synsets_evidence": [
+                    {
+                      "rowid": 89760,
+                      "code": "pwn",
+                      "version": "3.0",
+                      "original_id": "10057714-n",
+                      "resource_matches": [
+                        {
+                          "rowid": 66,
+                          "code": "pwn",
+                          "version": "3.0",
+                          "label": "Princeton WordNet",
+                          "url": "https://wordnet.princeton.edu/",
+                          "licence": "wordnet",
+                          "citation": "Christiane Fellbaum (Ed.) 1998 WordNet: An electronic lexical database. MIT Press."
+                        }
+                      ]
+                    }
+                  ],
+                  "entries_evidence": [
+                    {
+                      "rowid": 3150930,
+                      "code": "omw-fr",
+                      "version": "2.0",
+                      "original_id": "omw-fr-Conducteur_de_train-n",
+                      "resource_matches": [
+                        {
+                          "rowid": 20,
+                          "code": "omw-fr",
+                          "version": "2.0",
+                          "label": "WOLF (Wordnet Libre du Français)",
+                          "url": "http://pauillac.inria.fr/~sagot/index.html#wolf",
+                          "licence": "http://www.cecill.info/licenses/Licence_CeCILL-C_V1-en.html",
+                          "citation": "Benoit Sagot and Darla Fišer. 2008. Building a free French wordnet from multilingual resources, *E.L.R.A. (ELRA) (ed.), Proceedings of the Sixth International Language Resources and Evaluation (LREC 2008)*. Marrakech, Morocco."
+                        }
+                      ]
+                    }
+                  ],
+                  "senses_evidence": [
+                    {
+                      "rowid": 3252292,
+                      "code": "omw-fr",
+                      "version": "2.0",
+                      "original_id": "omw-fr-Conducteur_de_train-10057714-n",
+                      "resource_matches": [
+                        {
+                          "rowid": 20,
+                          "code": "omw-fr",
+                          "version": "2.0",
+                          "label": "WOLF (Wordnet Libre du Français)",
+                          "url": "http://pauillac.inria.fr/~sagot/index.html#wolf",
+                          "licence": "http://www.cecill.info/licenses/Licence_CeCILL-C_V1-en.html",
+                          "citation": "Benoit Sagot and Darla Fišer. 2008. Building a free French wordnet from multilingual resources, *E.L.R.A. (ELRA) (ed.), Proceedings of the Sixth International Language Resources and Evaluation (LREC 2008)*. Marrakech, Morocco."
+                        }
+                      ]
+                    },
+                    {
+                      "rowid": 5454501,
+                      "code": "omw-fr",
+                      "version": "2.0",
+                      "original_id": "omw-fr-conducteur_de_train-10057714-n",
+                      "resource_matches": [
+                        {
+                          "rowid": 20,
+                          "code": "omw-fr",
+                          "version": "2.0",
+                          "label": "WOLF (Wordnet Libre du Français)",
+                          "url": "http://pauillac.inria.fr/~sagot/index.html#wolf",
+                          "licence": "http://www.cecill.info/licenses/Licence_CeCILL-C_V1-en.html",
+                          "citation": "Benoit Sagot and Darla Fišer. 2008. Building a free French wordnet from multilingual resources, *E.L.R.A. (ELRA) (ed.), Proceedings of the Sixth International Language Resources and Evaluation (LREC 2008)*. Marrakech, Morocco."
+                        }
+                      ]
+                    }
+                  ],
+                  "form_provenance": "NOT_INDEPENDENTLY_ATTRIBUTED"
+                },
+                {
+                  "sense_rowid": 1472475,
+                  "entry_rowid": 874485,
+                  "form_rowid": 1603326,
+                  "synset_rowid": 89760,
+                  "language": "fr",
+                  "pos": "NOUN",
+                  "form": "conducteur de train",
+                  "rank": 0,
+                  "synsets_evidence": [
+                    {
+                      "rowid": 89760,
+                      "code": "pwn",
+                      "version": "3.0",
+                      "original_id": "10057714-n",
+                      "resource_matches": [
+                        {
+                          "rowid": 66,
+                          "code": "pwn",
+                          "version": "3.0",
+                          "label": "Princeton WordNet",
+                          "url": "https://wordnet.princeton.edu/",
+                          "licence": "wordnet",
+                          "citation": "Christiane Fellbaum (Ed.) 1998 WordNet: An electronic lexical database. MIT Press."
+                        }
+                      ]
+                    }
+                  ],
+                  "entries_evidence": [
+                    {
+                      "rowid": 3150930,
+                      "code": "omw-fr",
+                      "version": "2.0",
+                      "original_id": "omw-fr-Conducteur_de_train-n",
+                      "resource_matches": [
+                        {
+                          "rowid": 20,
+                          "code": "omw-fr",
+                          "version": "2.0",
+                          "label": "WOLF (Wordnet Libre du Français)",
+                          "url": "http://pauillac.inria.fr/~sagot/index.html#wolf",
+                          "licence": "http://www.cecill.info/licenses/Licence_CeCILL-C_V1-en.html",
+                          "citation": "Benoit Sagot and Darla Fišer. 2008. Building a free French wordnet from multilingual resources, *E.L.R.A. (ELRA) (ed.), Proceedings of the Sixth International Language Resources and Evaluation (LREC 2008)*. Marrakech, Morocco."
+                        }
+                      ]
+                    }
+                  ],
+                  "senses_evidence": [
+                    {
+                      "rowid": 3252292,
+                      "code": "omw-fr",
+                      "version": "2.0",
+                      "original_id": "omw-fr-Conducteur_de_train-10057714-n",
+                      "resource_matches": [
+                        {
+                          "rowid": 20,
+                          "code": "omw-fr",
+                          "version": "2.0",
+                          "label": "WOLF (Wordnet Libre du Français)",
+                          "url": "http://pauillac.inria.fr/~sagot/index.html#wolf",
+                          "licence": "http://www.cecill.info/licenses/Licence_CeCILL-C_V1-en.html",
+                          "citation": "Benoit Sagot and Darla Fišer. 2008. Building a free French wordnet from multilingual resources, *E.L.R.A. (ELRA) (ed.), Proceedings of the Sixth International Language Resources and Evaluation (LREC 2008)*. Marrakech, Morocco."
+                        }
+                      ]
+                    },
+                    {
+                      "rowid": 5454501,
+                      "code": "omw-fr",
+                      "version": "2.0",
+                      "original_id": "omw-fr-conducteur_de_train-10057714-n",
+                      "resource_matches": [
+                        {
+                          "rowid": 20,
+                          "code": "omw-fr",
+                          "version": "2.0",
+                          "label": "WOLF (Wordnet Libre du Français)",
+                          "url": "http://pauillac.inria.fr/~sagot/index.html#wolf",
+                          "licence": "http://www.cecill.info/licenses/Licence_CeCILL-C_V1-en.html",
+                          "citation": "Benoit Sagot and Darla Fišer. 2008. Building a free French wordnet from multilingual resources, *E.L.R.A. (ELRA) (ed.), Proceedings of the Sixth International Language Resources and Evaluation (LREC 2008)*. Marrakech, Morocco."
+                        }
+                      ]
+                    }
+                  ],
+                  "form_provenance": "NOT_INDEPENDENTLY_ATTRIBUTED"
+                }
+              ],
+              "truncated": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "profile": "dik.local-federation/r1-candidate",
+      "publication_authorized": false,
+      "query": {
+        "qid": "Q12547146",
+        "ili": null,
+        "term": null,
+        "lang": "fr"
+      },
+      "sources": {
+        "oewn_cili_links": [
+          {
+            "qid": "Q12547146",
+            "ili": "i90661",
+            "oewn_synset": "10219108-n",
+            "path": "src/yaml/noun.person.yaml",
+            "blob_sha256": "14daccfaae22a72e2cb85d2fbbedf5d9671e8694c9b2f93bb65f7ccbb4291fdf",
+            "cygnet_rowids": [
+              90661
+            ],
+            "wikidata_identity_state": "IDENTITY_NOT_FOUND",
+            "status": "BLOCKED_FOR_REVIEW",
+            "issues": [
+              "IDENTITY_NOT_FOUND"
+            ],
+            "publication_authorized": false,
+            "pwn_offsets": {
+              "30": [
+                "10199489-n"
+              ],
+              "31": [
+                "10219108-n"
+              ]
+            }
+          }
+        ],
+        "v6": {
+          "status": "OBSERVED",
+          "result": {
+            "namespace_id": "wikidata",
+            "external_id": "Q12547146",
+            "source_sha1": "c5bfd59f16c6cdf906ead1190d99729108e961be",
+            "identity_state": "IDENTITY_NOT_FOUND",
+            "requested_locale": "fr",
+            "requested_code_state": "COMPILED",
+            "effective_locale": null,
+            "term": null,
+            "italic": false,
+            "source_kind": "WIKIDATA_V6_MIRROR",
+            "publication_authorized": false,
+            "rights_status": "NOT_REVIEWED_FOR_PUBLICATION",
+            "status": "IDENTITY_NOT_FOUND"
+          }
+        },
+        "compact": {
+          "status": "OBSERVED",
+          "result": {
+            "state": "NOT_FOUND",
+            "rows": [],
+            "aggregated_edges": {},
+            "dump_file": "wikidata-20260922-all.json.bz2",
+            "indexed_languages": "fr,en,mul",
+            "statement_original": false
+          }
+        },
+        "wikipedia": {
+          "status": "OBSERVED",
+          "result": {
+            "pages": [],
+            "truncated": false,
+            "language": "en",
+            "context_only": true,
+            "direct_source_signature": {
+              "bytes": 117840843481,
+              "hash_scope": "FIRST_AND_LAST_MIB_ONLY",
+              "head_tail_sha256": "d71fcab73b89088add217119b779cdb789c71a7b2f39565ef26f760d1442e639",
+              "mtime_ns": 1794255872149882800,
+              "path": "D:\\EncyKlopedia\\30_working\\wikipedia_en_uncompressed\\enwiki-latest-pages-articles-multistream.xml"
+            },
+            "offsets_only": true
+          }
+        },
+        "cygnet": {
+          "status": "OBSERVED",
+          "result": [
+            {
+              "profile": "dik.cygnet-bridge/0.1-candidate",
+              "release": "2026.05.12",
+              "ili": "i90661",
+              "status": "CANDIDATE_ONLY",
+              "publication_authorized": false,
+              "rights_status": "NOT_REVIEWED",
+              "concept_rowids": [
+                90661
+              ],
+              "observations": [
+                {
+                  "sense_rowid": 1472999,
+                  "entry_rowid": 874894,
+                  "form_rowid": 901660,
+                  "synset_rowid": 90661,
+                  "language": "fr",
+                  "pos": "NOUN",
+                  "form": "immigrante",
+                  "rank": 0,
+                  "synsets_evidence": [
+                    {
+                      "rowid": 90661,
+                      "code": "pwn",
+                      "version": "3.0",
+                      "original_id": "10199489-n",
+                      "resource_matches": [
+                        {
+                          "rowid": 66,
+                          "code": "pwn",
+                          "version": "3.0",
+                          "label": "Princeton WordNet",
+                          "url": "https://wordnet.princeton.edu/",
+                          "licence": "wordnet",
+                          "citation": "Christiane Fellbaum (Ed.) 1998 WordNet: An electronic lexical database. MIT Press."
+                        }
+                      ]
+                    }
+                  ],
+                  "entries_evidence": [
+                    {
+                      "rowid": 3151339,
+                      "code": "omw-fr",
+                      "version": "2.0",
+                      "original_id": "omw-fr-immigrante-n",
+                      "resource_matches": [
+                        {
+                          "rowid": 20,
+                          "code": "omw-fr",
+                          "version": "2.0",
+                          "label": "WOLF (Wordnet Libre du Français)",
+                          "url": "http://pauillac.inria.fr/~sagot/index.html#wolf",
+                          "licence": "http://www.cecill.info/licenses/Licence_CeCILL-C_V1-en.html",
+                          "citation": "Benoit Sagot and Darla Fišer. 2008. Building a free French wordnet from multilingual resources, *E.L.R.A. (ELRA) (ed.), Proceedings of the Sixth International Language Resources and Evaluation (LREC 2008)*. Marrakech, Morocco."
+                        }
+                      ]
+                    }
+                  ],
+                  "senses_evidence": [
+                    {
+                      "rowid": 3252816,
+                      "code": "omw-fr",
+                      "version": "2.0",
+                      "original_id": "omw-fr-immigrante-10199489-n",
+                      "resource_matches": [
+                        {
+                          "rowid": 20,
+                          "code": "omw-fr",
+                          "version": "2.0",
+                          "label": "WOLF (Wordnet Libre du Français)",
+                          "url": "http://pauillac.inria.fr/~sagot/index.html#wolf",
+                          "licence": "http://www.cecill.info/licenses/Licence_CeCILL-C_V1-en.html",
+                          "citation": "Benoit Sagot and Darla Fišer. 2008. Building a free French wordnet from multilingual resources, *E.L.R.A. (ELRA) (ed.), Proceedings of the Sixth International Language Resources and Evaluation (LREC 2008)*. Marrakech, Morocco."
+                        }
+                      ]
+                    }
+                  ],
+                  "form_provenance": "NOT_INDEPENDENTLY_ATTRIBUTED"
+                },
+                {
+                  "sense_rowid": 1473000,
+                  "entry_rowid": 874895,
+                  "form_rowid": 901661,
+                  "synset_rowid": 90661,
+                  "language": "fr",
+                  "pos": "NOUN",
+                  "form": "immigrant",
+                  "rank": 0,
+                  "synsets_evidence": [
+                    {
+                      "rowid": 90661,
+                      "code": "pwn",
+                      "version": "3.0",
+                      "original_id": "10199489-n",
+                      "resource_matches": [
+                        {
+                          "rowid": 66,
+                          "code": "pwn",
+                          "version": "3.0",
+                          "label": "Princeton WordNet",
+                          "url": "https://wordnet.princeton.edu/",
+                          "licence": "wordnet",
+                          "citation": "Christiane Fellbaum (Ed.) 1998 WordNet: An electronic lexical database. MIT Press."
+                        }
+                      ]
+                    }
+                  ],
+                  "entries_evidence": [
+                    {
+                      "rowid": 3151340,
+                      "code": "omw-fr",
+                      "version": "2.0",
+                      "original_id": "omw-fr-immigrant-n",
+                      "resource_matches": [
+                        {
+                          "rowid": 20,
+                          "code": "omw-fr",
+                          "version": "2.0",
+                          "label": "WOLF (Wordnet Libre du Français)",
+                          "url": "http://pauillac.inria.fr/~sagot/index.html#wolf",
+                          "licence": "http://www.cecill.info/licenses/Licence_CeCILL-C_V1-en.html",
+                          "citation": "Benoit Sagot and Darla Fišer. 2008. Building a free French wordnet from multilingual resources, *E.L.R.A. (ELRA) (ed.), Proceedings of the Sixth International Language Resources and Evaluation (LREC 2008)*. Marrakech, Morocco."
+                        }
+                      ]
+                    }
+                  ],
+                  "senses_evidence": [
+                    {
+                      "rowid": 3252817,
+                      "code": "omw-fr",
+                      "version": "2.0",
+                      "original_id": "omw-fr-immigrant-10199489-n",
+                      "resource_matches": [
+                        {
+                          "rowid": 20,
+                          "code": "omw-fr",
+                          "version": "2.0",
+                          "label": "WOLF (Wordnet Libre du Français)",
+                          "url": "http://pauillac.inria.fr/~sagot/index.html#wolf",
+                          "licence": "http://www.cecill.info/licenses/Licence_CeCILL-C_V1-en.html",
+                          "citation": "Benoit Sagot and Darla Fišer. 2008. Building a free French wordnet from multilingual resources, *E.L.R.A. (ELRA) (ed.), Proceedings of the Sixth International Language Resources and Evaluation (LREC 2008)*. Marrakech, Morocco."
+                        }
+                      ]
+                    }
+                  ],
+                  "form_provenance": "NOT_INDEPENDENTLY_ATTRIBUTED"
+                }
+              ],
+              "truncated": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "profile": "dik.local-federation/r1-candidate",
+      "publication_authorized": false,
+      "query": {
+        "qid": "Q2909080",
+        "ili": null,
+        "term": null,
+        "lang": "fr"
+      },
+      "sources": {
+        "oewn_cili_links": [
+          {
+            "qid": "Q2909080",
+            "ili": "i105569",
+            "oewn_synset": "13124636-n",
+            "path": "src/yaml/noun.plant.yaml",
+            "blob_sha256": "5182e5de008de643d143c5834c83c71be3b29a98b49bcecbfcf088bea2439aaf",
+            "cygnet_rowids": [
+              105569
+            ],
+            "wikidata_identity_state": "IDENTITY_NOT_FOUND",
+            "status": "BLOCKED_FOR_REVIEW",
+            "issues": [
+              "IDENTITY_NOT_FOUND"
+            ],
+            "publication_authorized": false,
+            "pwn_offsets": {
+              "30": [
+                "13103877-n"
+              ],
+              "31": [
+                "13124636-n"
+              ]
+            }
+          }
+        ],
+        "v6": {
+          "status": "OBSERVED",
+          "result": {
+            "namespace_id": "wikidata",
+            "external_id": "Q2909080",
+            "source_sha1": "c5bfd59f16c6cdf906ead1190d99729108e961be",
+            "identity_state": "IDENTITY_NOT_FOUND",
+            "requested_locale": "fr",
+            "requested_code_state": "COMPILED",
+            "effective_locale": null,
+            "term": null,
+            "italic": false,
+            "source_kind": "WIKIDATA_V6_MIRROR",
+            "publication_authorized": false,
+            "rights_status": "NOT_REVIEWED_FOR_PUBLICATION",
+            "status": "IDENTITY_NOT_FOUND"
+          }
+        },
+        "compact": {
+          "status": "OBSERVED",
+          "result": {
+            "state": "NOT_FOUND",
+            "rows": [],
+            "aggregated_edges": {},
+            "dump_file": "wikidata-20260922-all.json.bz2",
+            "indexed_languages": "fr,en,mul",
+            "statement_original": false
+          }
+        },
+        "wikipedia": {
+          "status": "OBSERVED",
+          "result": {
+            "pages": [],
+            "truncated": false,
+            "language": "en",
+            "context_only": true,
+            "direct_source_signature": {
+              "bytes": 117840843481,
+              "hash_scope": "FIRST_AND_LAST_MIB_ONLY",
+              "head_tail_sha256": "d71fcab73b89088add217119b779cdb789c71a7b2f39565ef26f760d1442e639",
+              "mtime_ns": 1794255872149882800,
+              "path": "D:\\EncyKlopedia\\30_working\\wikipedia_en_uncompressed\\enwiki-latest-pages-articles-multistream.xml"
+            },
+            "offsets_only": true
+          }
+        },
+        "cygnet": {
+          "status": "OBSERVED",
+          "result": [
+            {
+              "profile": "dik.cygnet-bridge/0.1-candidate",
+              "release": "2026.05.12",
+              "ili": "i105569",
+              "status": "CANDIDATE_ONLY",
+              "publication_authorized": false,
+              "rights_status": "NOT_REVIEWED",
+              "concept_rowids": [
+                105569
+              ],
+              "observations": [],
+              "truncated": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "profile": "dik.local-federation/r1-candidate",
+      "publication_authorized": false,
+      "query": {
+        "qid": "Q40658797",
+        "ili": null,
+        "term": null,
+        "lang": "fr"
+      },
+      "sources": {
+        "oewn_cili_links": [
+          {
+            "qid": "Q40658797",
+            "ili": "i43470",
+            "oewn_synset": "01563434-n",
+            "path": "src/yaml/noun.animal.yaml",
+            "blob_sha256": "b6c220576edb727d7c7a24aba106d22876537396a90e4f27c8d8625b7b8bc693",
+            "status": "BLOCKED_FOR_REVIEW",
+            "issues": [
+              "NON_SCALAR_WIKIDATA"
+            ],
+            "publication_authorized": false,
+            "wikidata_identity_state": "IDENTITY_NOT_FOUND"
+          }
+        ],
+        "v6": {
+          "status": "OBSERVED",
+          "result": {
+            "namespace_id": "wikidata",
+            "external_id": "Q40658797",
+            "source_sha1": "c5bfd59f16c6cdf906ead1190d99729108e961be",
+            "identity_state": "IDENTITY_NOT_FOUND",
+            "requested_locale": "fr",
+            "requested_code_state": "COMPILED",
+            "effective_locale": null,
+            "term": null,
+            "italic": false,
+            "source_kind": "WIKIDATA_V6_MIRROR",
+            "publication_authorized": false,
+            "rights_status": "NOT_REVIEWED_FOR_PUBLICATION",
+            "status": "IDENTITY_NOT_FOUND"
+          }
+        },
+        "compact": {
+          "status": "OBSERVED",
+          "result": {
+            "state": "NOT_FOUND",
+            "rows": [],
+            "aggregated_edges": {},
+            "dump_file": "wikidata-20260922-all.json.bz2",
+            "indexed_languages": "fr,en,mul",
+            "statement_original": false
+          }
+        },
+        "wikipedia": {
+          "status": "OBSERVED",
+          "result": {
+            "pages": [],
+            "truncated": false,
+            "language": "en",
+            "context_only": true,
+            "direct_source_signature": {
+              "bytes": 117840843481,
+              "hash_scope": "FIRST_AND_LAST_MIB_ONLY",
+              "head_tail_sha256": "d71fcab73b89088add217119b779cdb789c71a7b2f39565ef26f760d1442e639",
+              "mtime_ns": 1794255872149882800,
+              "path": "D:\\EncyKlopedia\\30_working\\wikipedia_en_uncompressed\\enwiki-latest-pages-articles-multistream.xml"
+            },
+            "offsets_only": true
+          }
+        },
+        "cygnet": {
+          "status": "OBSERVED",
+          "result": [
+            {
+              "profile": "dik.cygnet-bridge/0.1-candidate",
+              "release": "2026.05.12",
+              "ili": "i43470",
+              "status": "CANDIDATE_ONLY",
+              "publication_authorized": false,
+              "rights_status": "NOT_REVIEWED",
+              "concept_rowids": [
+                43470
+              ],
+              "observations": [
+                {
+                  "sense_rowid": 1427458,
+                  "entry_rowid": 844316,
+                  "form_rowid": 871082,
+                  "synset_rowid": 43470,
+                  "language": "fr",
+                  "pos": "NOUN",
+                  "form": "saxicola torquata",
+                  "rank": 0,
+                  "synsets_evidence": [
+                    {
+                      "rowid": 43470,
+                      "code": "pwn",
+                      "version": "3.0",
+                      "original_id": "01560793-n",
+                      "resource_matches": [
+                        {
+                          "rowid": 66,
+                          "code": "pwn",
+                          "version": "3.0",
+                          "label": "Princeton WordNet",
+                          "url": "https://wordnet.princeton.edu/",
+                          "licence": "wordnet",
+                          "citation": "Christiane Fellbaum (Ed.) 1998 WordNet: An electronic lexical database. MIT Press."
+                        }
+                      ]
+                    }
+                  ],
+                  "entries_evidence": [
+                    {
+                      "rowid": 3120761,
+                      "code": "omw-fr",
+                      "version": "2.0",
+                      "original_id": "omw-fr-saxicola_torquata-n",
+                      "resource_matches": [
+                        {
+                          "rowid": 20,
+                          "code": "omw-fr",
+                          "version": "2.0",
+                          "label": "WOLF (Wordnet Libre du Français)",
+                          "url": "http://pauillac.inria.fr/~sagot/index.html#wolf",
+                          "licence": "http://www.cecill.info/licenses/Licence_CeCILL-C_V1-en.html",
+                          "citation": "Benoit Sagot and Darla Fišer. 2008. Building a free French wordnet from multilingual resources, *E.L.R.A. (ELRA) (ed.), Proceedings of the Sixth International Language Resources and Evaluation (LREC 2008)*. Marrakech, Morocco."
+                        }
+                      ]
+                    }
+                  ],
+                  "senses_evidence": [
+                    {
+                      "rowid": 3207275,
+                      "code": "omw-fr",
+                      "version": "2.0",
+                      "original_id": "omw-fr-saxicola_torquata-01560793-n",
+                      "resource_matches": [
+                        {
+                          "rowid": 20,
+                          "code": "omw-fr",
+                          "version": "2.0",
+                          "label": "WOLF (Wordnet Libre du Français)",
+                          "url": "http://pauillac.inria.fr/~sagot/index.html#wolf",
+                          "licence": "http://www.cecill.info/licenses/Licence_CeCILL-C_V1-en.html",
+                          "citation": "Benoit Sagot and Darla Fišer. 2008. Building a free French wordnet from multilingual resources, *E.L.R.A. (ELRA) (ed.), Proceedings of the Sixth International Language Resources and Evaluation (LREC 2008)*. Marrakech, Morocco."
+                        }
+                      ]
+                    }
+                  ],
+                  "form_provenance": "NOT_INDEPENDENTLY_ATTRIBUTED"
+                }
+              ],
+              "truncated": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "profile": "dik.local-federation/r1-candidate",
+      "publication_authorized": false,
+      "query": {
+        "qid": "Q116910164",
+        "ili": null,
+        "term": null,
+        "lang": "fr"
+      },
+      "sources": {
+        "oewn_cili_links": [
+          {
+            "qid": "Q116910164",
+            "ili": "i48483",
+            "oewn_synset": "02445646-n",
+            "path": "src/yaml/noun.animal.yaml",
+            "blob_sha256": "b6c220576edb727d7c7a24aba106d22876537396a90e4f27c8d8625b7b8bc693",
+            "status": "BLOCKED_FOR_REVIEW",
+            "issues": [
+              "NON_SCALAR_WIKIDATA"
+            ],
+            "publication_authorized": false,
+            "wikidata_identity_state": "IDENTITY_NOT_FOUND"
+          }
+        ],
+        "v6": {
+          "status": "OBSERVED",
+          "result": {
+            "namespace_id": "wikidata",
+            "external_id": "Q116910164",
+            "source_sha1": "c5bfd59f16c6cdf906ead1190d99729108e961be",
+            "identity_state": "IDENTITY_NOT_FOUND",
+            "requested_locale": "fr",
+            "requested_code_state": "COMPILED",
+            "effective_locale": null,
+            "term": null,
+            "italic": false,
+            "source_kind": "WIKIDATA_V6_MIRROR",
+            "publication_authorized": false,
+            "rights_status": "NOT_REVIEWED_FOR_PUBLICATION",
+            "status": "IDENTITY_NOT_FOUND"
+          }
+        },
+        "compact": {
+          "status": "OBSERVED",
+          "result": {
+            "state": "NOT_FOUND",
+            "rows": [],
+            "aggregated_edges": {},
+            "dump_file": "wikidata-20260922-all.json.bz2",
+            "indexed_languages": "fr,en,mul",
+            "statement_original": false
+          }
+        },
+        "wikipedia": {
+          "status": "OBSERVED",
+          "result": {
+            "pages": [],
+            "truncated": false,
+            "language": "en",
+            "context_only": true,
+            "direct_source_signature": {
+              "bytes": 117840843481,
+              "hash_scope": "FIRST_AND_LAST_MIB_ONLY",
+              "head_tail_sha256": "d71fcab73b89088add217119b779cdb789c71a7b2f39565ef26f760d1442e639",
+              "mtime_ns": 1794255872149882800,
+              "path": "D:\\EncyKlopedia\\30_working\\wikipedia_en_uncompressed\\enwiki-latest-pages-articles-multistream.xml"
+            },
+            "offsets_only": true
+          }
+        },
+        "cygnet": {
+          "status": "OBSERVED",
+          "result": [
+            {
+              "profile": "dik.cygnet-bridge/0.1-candidate",
+              "release": "2026.05.12",
+              "ili": "i48483",
+              "status": "CANDIDATE_ONLY",
+              "publication_authorized": false,
+              "rights_status": "NOT_REVIEWED",
+              "concept_rowids": [
+                48483
+              ],
+              "observations": [
+                {
+                  "sense_rowid": 1437469,
+                  "entry_rowid": 851715,
+                  "form_rowid": 878481,
+                  "synset_rowid": 48483,
+                  "language": "fr",
+                  "pos": "NOUN",
+                  "form": "vison d'amérique",
+                  "rank": 0,
+                  "synsets_evidence": [
+                    {
+                      "rowid": 48483,
+                      "code": "pwn",
+                      "version": "3.0",
+                      "original_id": "02443015-n",
+                      "resource_matches": [
+                        {
+                          "rowid": 66,
+                          "code": "pwn",
+                          "version": "3.0",
+                          "label": "Princeton WordNet",
+                          "url": "https://wordnet.princeton.edu/",
+                          "licence": "wordnet",
+                          "citation": "Christiane Fellbaum (Ed.) 1998 WordNet: An electronic lexical database. MIT Press."
+                        }
+                      ]
+                    }
+                  ],
+                  "entries_evidence": [
+                    {
+                      "rowid": 3128160,
+                      "code": "omw-fr",
+                      "version": "2.0",
+                      "original_id": "omw-fr-vison_d-apos-amérique-n",
+                      "resource_matches": [
+                        {
+                          "rowid": 20,
+                          "code": "omw-fr",
+                          "version": "2.0",
+                          "label": "WOLF (Wordnet Libre du Français)",
+                          "url": "http://pauillac.inria.fr/~sagot/index.html#wolf",
+                          "licence": "http://www.cecill.info/licenses/Licence_CeCILL-C_V1-en.html",
+                          "citation": "Benoit Sagot and Darla Fišer. 2008. Building a free French wordnet from multilingual resources, *E.L.R.A. (ELRA) (ed.), Proceedings of the Sixth International Language Resources and Evaluation (LREC 2008)*. Marrakech, Morocco."
+                        }
+                      ]
+                    }
+                  ],
+                  "senses_evidence": [
+                    {
+                      "rowid": 3217286,
+                      "code": "omw-fr",
+                      "version": "2.0",
+                      "original_id": "omw-fr-vison_d-apos-amérique-02443015-n",
+                      "resource_matches": [
+                        {
+                          "rowid": 20,
+                          "code": "omw-fr",
+                          "version": "2.0",
+                          "label": "WOLF (Wordnet Libre du Français)",
+                          "url": "http://pauillac.inria.fr/~sagot/index.html#wolf",
+                          "licence": "http://www.cecill.info/licenses/Licence_CeCILL-C_V1-en.html",
+                          "citation": "Benoit Sagot and Darla Fišer. 2008. Building a free French wordnet from multilingual resources, *E.L.R.A. (ELRA) (ed.), Proceedings of the Sixth International Language Resources and Evaluation (LREC 2008)*. Marrakech, Morocco."
+                        }
+                      ]
+                    }
+                  ],
+                  "form_provenance": "NOT_INDEPENDENTLY_ATTRIBUTED"
+                },
+                {
+                  "sense_rowid": 1437470,
+                  "entry_rowid": 851716,
+                  "form_rowid": 878482,
+                  "synset_rowid": 48483,
+                  "language": "fr",
+                  "pos": "NOUN",
+                  "form": "mustela vison",
+                  "rank": 0,
+                  "synsets_evidence": [
+                    {
+                      "rowid": 48483,
+                      "code": "pwn",
+                      "version": "3.0",
+                      "original_id": "02443015-n",
+                      "resource_matches": [
+                        {
+                          "rowid": 66,
+                          "code": "pwn",
+                          "version": "3.0",
+                          "label": "Princeton WordNet",
+                          "url": "https://wordnet.princeton.edu/",
+                          "licence": "wordnet",
+                          "citation": "Christiane Fellbaum (Ed.) 1998 WordNet: An electronic lexical database. MIT Press."
+                        }
+                      ]
+                    }
+                  ],
+                  "entries_evidence": [
+                    {
+                      "rowid": 3128161,
+                      "code": "omw-fr",
+                      "version": "2.0",
+                      "original_id": "omw-fr-mustela_vison-n",
+                      "resource_matches": [
+                        {
+                          "rowid": 20,
+                          "code": "omw-fr",
+                          "version": "2.0",
+                          "label": "WOLF (Wordnet Libre du Français)",
+                          "url": "http://pauillac.inria.fr/~sagot/index.html#wolf",
+                          "licence": "http://www.cecill.info/licenses/Licence_CeCILL-C_V1-en.html",
+                          "citation": "Benoit Sagot and Darla Fišer. 2008. Building a free French wordnet from multilingual resources, *E.L.R.A. (ELRA) (ed.), Proceedings of the Sixth International Language Resources and Evaluation (LREC 2008)*. Marrakech, Morocco."
+                        }
+                      ]
+                    }
+                  ],
+                  "senses_evidence": [
+                    {
+                      "rowid": 3217287,
+                      "code": "omw-fr",
+                      "version": "2.0",
+                      "original_id": "omw-fr-mustela_vison-02443015-n",
+                      "resource_matches": [
+                        {
+                          "rowid": 20,
+                          "code": "omw-fr",
+                          "version": "2.0",
+                          "label": "WOLF (Wordnet Libre du Français)",
+                          "url": "http://pauillac.inria.fr/~sagot/index.html#wolf",
+                          "licence": "http://www.cecill.info/licenses/Licence_CeCILL-C_V1-en.html",
+                          "citation": "Benoit Sagot and Darla Fišer. 2008. Building a free French wordnet from multilingual resources, *E.L.R.A. (ELRA) (ed.), Proceedings of the Sixth International Language Resources and Evaluation (LREC 2008)*. Marrakech, Morocco."
+                        }
+                      ]
+                    }
+                  ],
+                  "form_provenance": "NOT_INDEPENDENTLY_ATTRIBUTED"
+                }
+              ],
+              "truncated": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "profile": "dik.local-federation/r1-candidate",
+      "publication_authorized": false,
+      "query": {
+        "qid": "Q50414774",
+        "ili": null,
+        "term": null,
+        "lang": "fr"
+      },
+      "sources": {
+        "oewn_cili_links": [
+          {
+            "qid": "Q50414774",
+            "ili": "i50907",
+            "oewn_synset": "02865388-n",
+            "path": "src/yaml/noun.artifact.yaml",
+            "blob_sha256": "f5ab605c82277c1cd685c95b91af80cd06d0a8ca040ff2c78eccdc73ebfa3b2b",
+            "status": "BLOCKED_FOR_REVIEW",
+            "issues": [
+              "NON_SCALAR_WIKIDATA"
+            ],
+            "publication_authorized": false,
+            "wikidata_identity_state": "IDENTITY_NOT_FOUND"
+          }
+        ],
+        "v6": {
+          "status": "OBSERVED",
+          "result": {
+            "namespace_id": "wikidata",
+            "external_id": "Q50414774",
+            "source_sha1": "c5bfd59f16c6cdf906ead1190d99729108e961be",
+            "identity_state": "IDENTITY_NOT_FOUND",
+            "requested_locale": "fr",
+            "requested_code_state": "COMPILED",
+            "effective_locale": null,
+            "term": null,
+            "italic": false,
+            "source_kind": "WIKIDATA_V6_MIRROR",
+            "publication_authorized": false,
+            "rights_status": "NOT_REVIEWED_FOR_PUBLICATION",
+            "status": "IDENTITY_NOT_FOUND"
+          }
+        },
+        "compact": {
+          "status": "OBSERVED",
+          "result": {
+            "state": "NOT_FOUND",
+            "rows": [],
+            "aggregated_edges": {},
+            "dump_file": "wikidata-20260922-all.json.bz2",
+            "indexed_languages": "fr,en,mul",
+            "statement_original": false
+          }
+        },
+        "wikipedia": {
+          "status": "OBSERVED",
+          "result": {
+            "pages": [],
+            "truncated": false,
+            "language": "en",
+            "context_only": true,
+            "direct_source_signature": {
+              "bytes": 117840843481,
+              "hash_scope": "FIRST_AND_LAST_MIB_ONLY",
+              "head_tail_sha256": "d71fcab73b89088add217119b779cdb789c71a7b2f39565ef26f760d1442e639",
+              "mtime_ns": 1794255872149882800,
+              "path": "D:\\EncyKlopedia\\30_working\\wikipedia_en_uncompressed\\enwiki-latest-pages-articles-multistream.xml"
+            },
+            "offsets_only": true
+          }
+        },
+        "cygnet": {
+          "status": "OBSERVED",
+          "result": [
+            {
+              "profile": "dik.cygnet-bridge/0.1-candidate",
+              "release": "2026.05.12",
+              "ili": "i50907",
+              "status": "CANDIDATE_ONLY",
+              "publication_authorized": false,
+              "rights_status": "NOT_REVIEWED",
+              "concept_rowids": [
+                50907
+              ],
+              "observations": [
+                {
+                  "sense_rowid": 1441434,
+                  "entry_rowid": 854217,
+                  "form_rowid": 880983,
+                  "synset_rowid": 50907,
+                  "language": "fr",
+                  "pos": "NOUN",
+                  "form": "cataphractaire",
+                  "rank": 0,
+                  "synsets_evidence": [
+                    {
+                      "rowid": 50907,
+                      "code": "pwn",
+                      "version": "3.0",
+                      "original_id": "02862048-n",
+                      "resource_matches": [
+                        {
+                          "rowid": 66,
+                          "code": "pwn",
+                          "version": "3.0",
+                          "label": "Princeton WordNet",
+                          "url": "https://wordnet.princeton.edu/",
+                          "licence": "wordnet",
+                          "citation": "Christiane Fellbaum (Ed.) 1998 WordNet: An electronic lexical database. MIT Press."
+                        }
+                      ]
+                    }
+                  ],
+                  "entries_evidence": [
+                    {
+                      "rowid": 3130662,
+                      "code": "omw-fr",
+                      "version": "2.0",
+                      "original_id": "omw-fr-cataphractaire-n",
+                      "resource_matches": [
+                        {
+                          "rowid": 20,
+                          "code": "omw-fr",
+                          "version": "2.0",
+                          "label": "WOLF (Wordnet Libre du Français)",
+                          "url": "http://pauillac.inria.fr/~sagot/index.html#wolf",
+                          "licence": "http://www.cecill.info/licenses/Licence_CeCILL-C_V1-en.html",
+                          "citation": "Benoit Sagot and Darla Fišer. 2008. Building a free French wordnet from multilingual resources, *E.L.R.A. (ELRA) (ed.), Proceedings of the Sixth International Language Resources and Evaluation (LREC 2008)*. Marrakech, Morocco."
+                        }
+                      ]
+                    }
+                  ],
+                  "senses_evidence": [
+                    {
+                      "rowid": 3221251,
+                      "code": "omw-fr",
+                      "version": "2.0",
+                      "original_id": "omw-fr-cataphractaire-02862048-n",
+                      "resource_matches": [
+                        {
+                          "rowid": 20,
+                          "code": "omw-fr",
+                          "version": "2.0",
+                          "label": "WOLF (Wordnet Libre du Français)",
+                          "url": "http://pauillac.inria.fr/~sagot/index.html#wolf",
+                          "licence": "http://www.cecill.info/licenses/Licence_CeCILL-C_V1-en.html",
+                          "citation": "Benoit Sagot and Darla Fišer. 2008. Building a free French wordnet from multilingual resources, *E.L.R.A. (ELRA) (ed.), Proceedings of the Sixth International Language Resources and Evaluation (LREC 2008)*. Marrakech, Morocco."
+                        }
+                      ]
+                    },
+                    {
+                      "rowid": 5453919,
+                      "code": "omw-fr",
+                      "version": "2.0",
+                      "original_id": "omw-fr-Cataphractaire-02862048-n",
+                      "resource_matches": [
+                        {
+                          "rowid": 20,
+                          "code": "omw-fr",
+                          "version": "2.0",
+                          "label": "WOLF (Wordnet Libre du Français)",
+                          "url": "http://pauillac.inria.fr/~sagot/index.html#wolf",
+                          "licence": "http://www.cecill.info/licenses/Licence_CeCILL-C_V1-en.html",
+                          "citation": "Benoit Sagot and Darla Fišer. 2008. Building a free French wordnet from multilingual resources, *E.L.R.A. (ELRA) (ed.), Proceedings of the Sixth International Language Resources and Evaluation (LREC 2008)*. Marrakech, Morocco."
+                        }
+                      ]
+                    }
+                  ],
+                  "form_provenance": "NOT_INDEPENDENTLY_ATTRIBUTED"
+                },
+                {
+                  "sense_rowid": 1441434,
+                  "entry_rowid": 854217,
+                  "form_rowid": 1602753,
+                  "synset_rowid": 50907,
+                  "language": "fr",
+                  "pos": "NOUN",
+                  "form": "Cataphractaire",
+                  "rank": 0,
+                  "synsets_evidence": [
+                    {
+                      "rowid": 50907,
+                      "code": "pwn",
+                      "version": "3.0",
+                      "original_id": "02862048-n",
+                      "resource_matches": [
+                        {
+                          "rowid": 66,
+                          "code": "pwn",
+                          "version": "3.0",
+                          "label": "Princeton WordNet",
+                          "url": "https://wordnet.princeton.edu/",
+                          "licence": "wordnet",
+                          "citation": "Christiane Fellbaum (Ed.) 1998 WordNet: An electronic lexical database. MIT Press."
+                        }
+                      ]
+                    }
+                  ],
+                  "entries_evidence": [
+                    {
+                      "rowid": 3130662,
+                      "code": "omw-fr",
+                      "version": "2.0",
+                      "original_id": "omw-fr-cataphractaire-n",
+                      "resource_matches": [
+                        {
+                          "rowid": 20,
+                          "code": "omw-fr",
+                          "version": "2.0",
+                          "label": "WOLF (Wordnet Libre du Français)",
+                          "url": "http://pauillac.inria.fr/~sagot/index.html#wolf",
+                          "licence": "http://www.cecill.info/licenses/Licence_CeCILL-C_V1-en.html",
+                          "citation": "Benoit Sagot and Darla Fišer. 2008. Building a free French wordnet from multilingual resources, *E.L.R.A. (ELRA) (ed.), Proceedings of the Sixth International Language Resources and Evaluation (LREC 2008)*. Marrakech, Morocco."
+                        }
+                      ]
+                    }
+                  ],
+                  "senses_evidence": [
+                    {
+                      "rowid": 3221251,
+                      "code": "omw-fr",
+                      "version": "2.0",
+                      "original_id": "omw-fr-cataphractaire-02862048-n",
+                      "resource_matches": [
+                        {
+                          "rowid": 20,
+                          "code": "omw-fr",
+                          "version": "2.0",
+                          "label": "WOLF (Wordnet Libre du Français)",
+                          "url": "http://pauillac.inria.fr/~sagot/index.html#wolf",
+                          "licence": "http://www.cecill.info/licenses/Licence_CeCILL-C_V1-en.html",
+                          "citation": "Benoit Sagot and Darla Fišer. 2008. Building a free French wordnet from multilingual resources, *E.L.R.A. (ELRA) (ed.), Proceedings of the Sixth International Language Resources and Evaluation (LREC 2008)*. Marrakech, Morocco."
+                        }
+                      ]
+                    },
+                    {
+                      "rowid": 5453919,
+                      "code": "omw-fr",
+                      "version": "2.0",
+                      "original_id": "omw-fr-Cataphractaire-02862048-n",
+                      "resource_matches": [
+                        {
+                          "rowid": 20,
+                          "code": "omw-fr",
+                          "version": "2.0",
+                          "label": "WOLF (Wordnet Libre du Français)",
+                          "url": "http://pauillac.inria.fr/~sagot/index.html#wolf",
+                          "licence": "http://www.cecill.info/licenses/Licence_CeCILL-C_V1-en.html",
+                          "citation": "Benoit Sagot and Darla Fišer. 2008. Building a free French wordnet from multilingual resources, *E.L.R.A. (ELRA) (ed.), Proceedings of the Sixth International Language Resources and Evaluation (LREC 2008)*. Marrakech, Morocco."
+                        }
+                      ]
+                    }
+                  ],
+                  "form_provenance": "NOT_INDEPENDENTLY_ATTRIBUTED"
+                },
+                {
+                  "sense_rowid": 1441435,
+                  "entry_rowid": 854218,
+                  "form_rowid": 880984,
+                  "synset_rowid": 50907,
+                  "language": "fr",
+                  "pos": "NOUN",
+                  "form": "cataphractaires",
+                  "rank": 0,
+                  "synsets_evidence": [
+                    {
+                      "rowid": 50907,
+                      "code": "pwn",
+                      "version": "3.0",
+                      "original_id": "02862048-n",
+                      "resource_matches": [
+                        {
+                          "rowid": 66,
+                          "code": "pwn",
+                          "version": "3.0",
+                          "label": "Princeton WordNet",
+                          "url": "https://wordnet.princeton.edu/",
+                          "licence": "wordnet",
+                          "citation": "Christiane Fellbaum (Ed.) 1998 WordNet: An electronic lexical database. MIT Press."
+                        }
+                      ]
+                    }
+                  ],
+                  "entries_evidence": [
+                    {
+                      "rowid": 3130663,
+                      "code": "omw-fr",
+                      "version": "2.0",
+                      "original_id": "omw-fr-cataphractaires-n",
+                      "resource_matches": [
+                        {
+                          "rowid": 20,
+                          "code": "omw-fr",
+                          "version": "2.0",
+                          "label": "WOLF (Wordnet Libre du Français)",
+                          "url": "http://pauillac.inria.fr/~sagot/index.html#wolf",
+                          "licence": "http://www.cecill.info/licenses/Licence_CeCILL-C_V1-en.html",
+                          "citation": "Benoit Sagot and Darla Fišer. 2008. Building a free French wordnet from multilingual resources, *E.L.R.A. (ELRA) (ed.), Proceedings of the Sixth International Language Resources and Evaluation (LREC 2008)*. Marrakech, Morocco."
+                        }
+                      ]
+                    }
+                  ],
+                  "senses_evidence": [
+                    {
+                      "rowid": 3221252,
+                      "code": "omw-fr",
+                      "version": "2.0",
+                      "original_id": "omw-fr-cataphractaires-02862048-n",
+                      "resource_matches": [
+                        {
+                          "rowid": 20,
+                          "code": "omw-fr",
+                          "version": "2.0",
+                          "label": "WOLF (Wordnet Libre du Français)",
+                          "url": "http://pauillac.inria.fr/~sagot/index.html#wolf",
+                          "licence": "http://www.cecill.info/licenses/Licence_CeCILL-C_V1-en.html",
+                          "citation": "Benoit Sagot and Darla Fišer. 2008. Building a free French wordnet from multilingual resources, *E.L.R.A. (ELRA) (ed.), Proceedings of the Sixth International Language Resources and Evaluation (LREC 2008)*. Marrakech, Morocco."
+                        }
+                      ]
+                    }
+                  ],
+                  "form_provenance": "NOT_INDEPENDENTLY_ATTRIBUTED"
+                }
+              ],
+              "truncated": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "profile": "dik.local-federation/r1-candidate",
+      "publication_authorized": false,
+      "query": {
+        "qid": "Q1756525",
+        "ili": null,
+        "term": null,
+        "lang": "fr"
+      },
+      "sources": {
+        "oewn_cili_links": [
+          {
+            "qid": "Q1756525",
+            "ili": "i59983",
+            "oewn_synset": "04395830-n",
+            "path": "src/yaml/noun.artifact.yaml",
+            "blob_sha256": "f5ab605c82277c1cd685c95b91af80cd06d0a8ca040ff2c78eccdc73ebfa3b2b",
+            "status": "BLOCKED_FOR_REVIEW",
+            "issues": [
+              "NON_SCALAR_WIKIDATA"
+            ],
+            "publication_authorized": false,
+            "wikidata_identity_state": "IDENTITY_NOT_FOUND"
+          }
+        ],
+        "v6": {
+          "status": "OBSERVED",
+          "result": {
+            "namespace_id": "wikidata",
+            "external_id": "Q1756525",
+            "source_sha1": "c5bfd59f16c6cdf906ead1190d99729108e961be",
+            "identity_state": "IDENTITY_NOT_FOUND",
+            "requested_locale": "fr",
+            "requested_code_state": "COMPILED",
+            "effective_locale": null,
+            "term": null,
+            "italic": false,
+            "source_kind": "WIKIDATA_V6_MIRROR",
+            "publication_authorized": false,
+            "rights_status": "NOT_REVIEWED_FOR_PUBLICATION",
+            "status": "IDENTITY_NOT_FOUND"
+          }
+        },
+        "compact": {
+          "status": "OBSERVED",
+          "result": {
+            "state": "NOT_FOUND",
+            "rows": [],
+            "aggregated_edges": {},
+            "dump_file": "wikidata-20260922-all.json.bz2",
+            "indexed_languages": "fr,en,mul",
+            "statement_original": false
+          }
+        },
+        "wikipedia": {
+          "status": "OBSERVED",
+          "result": {
+            "pages": [],
+            "truncated": false,
+            "language": "en",
+            "context_only": true,
+            "direct_source_signature": {
+              "bytes": 117840843481,
+              "hash_scope": "FIRST_AND_LAST_MIB_ONLY",
+              "head_tail_sha256": "d71fcab73b89088add217119b779cdb789c71a7b2f39565ef26f760d1442e639",
+              "mtime_ns": 1794255872149882800,
+              "path": "D:\\EncyKlopedia\\30_working\\wikipedia_en_uncompressed\\enwiki-latest-pages-articles-multistream.xml"
+            },
+            "offsets_only": true
+          }
+        },
+        "cygnet": {
+          "status": "OBSERVED",
+          "result": [
+            {
+              "profile": "dik.cygnet-bridge/0.1-candidate",
+              "release": "2026.05.12",
+              "ili": "i59983",
+              "status": "CANDIDATE_ONLY",
+              "publication_authorized": false,
+              "rights_status": "NOT_REVIEWED",
+              "concept_rowids": [
+                59983
+              ],
+              "observations": [
+                {
+                  "sense_rowid": 1443275,
+                  "entry_rowid": 855278,
+                  "form_rowid": 882044,
+                  "synset_rowid": 59983,
+                  "language": "fr",
+                  "pos": "NOUN",
+                  "form": "réservoir",
+                  "rank": 0,
+                  "synsets_evidence": [
+                    {
+                      "rowid": 59983,
+                      "code": "pwn",
+                      "version": "3.0",
+                      "original_id": "04388743-n",
+                      "resource_matches": [
+                        {
+                          "rowid": 66,
+                          "code": "pwn",
+                          "version": "3.0",
+                          "label": "Princeton WordNet",
+                          "url": "https://wordnet.princeton.edu/",
+                          "licence": "wordnet",
+                          "citation": "Christiane Fellbaum (Ed.) 1998 WordNet: An electronic lexical database. MIT Press."
+                        }
+                      ]
+                    }
+                  ],
+                  "entries_evidence": [
+                    {
+                      "rowid": 3131723,
+                      "code": "omw-fr",
+                      "version": "2.0",
+                      "original_id": "omw-fr-réservoir-n",
+                      "resource_matches": [
+                        {
+                          "rowid": 20,
+                          "code": "omw-fr",
+                          "version": "2.0",
+                          "label": "WOLF (Wordnet Libre du Français)",
+                          "url": "http://pauillac.inria.fr/~sagot/index.html#wolf",
+                          "licence": "http://www.cecill.info/licenses/Licence_CeCILL-C_V1-en.html",
+                          "citation": "Benoit Sagot and Darla Fišer. 2008. Building a free French wordnet from multilingual resources, *E.L.R.A. (ELRA) (ed.), Proceedings of the Sixth International Language Resources and Evaluation (LREC 2008)*. Marrakech, Morocco."
+                        }
+                      ]
+                    }
+                  ],
+                  "senses_evidence": [
+                    {
+                      "rowid": 3223092,
+                      "code": "omw-fr",
+                      "version": "2.0",
+                      "original_id": "omw-fr-réservoir-04388743-n",
+                      "resource_matches": [
+                        {
+                          "rowid": 20,
+                          "code": "omw-fr",
+                          "version": "2.0",
+                          "label": "WOLF (Wordnet Libre du Français)",
+                          "url": "http://pauillac.inria.fr/~sagot/index.html#wolf",
+                          "licence": "http://www.cecill.info/licenses/Licence_CeCILL-C_V1-en.html",
+                          "citation": "Benoit Sagot and Darla Fišer. 2008. Building a free French wordnet from multilingual resources, *E.L.R.A. (ELRA) (ed.), Proceedings of the Sixth International Language Resources and Evaluation (LREC 2008)*. Marrakech, Morocco."
+                        }
+                      ]
+                    }
+                  ],
+                  "form_provenance": "NOT_INDEPENDENTLY_ATTRIBUTED"
+                },
+                {
+                  "sense_rowid": 1443280,
+                  "entry_rowid": 855279,
+                  "form_rowid": 882045,
+                  "synset_rowid": 59983,
+                  "language": "fr",
+                  "pos": "NOUN",
+                  "form": "citerne",
+                  "rank": 0,
+                  "synsets_evidence": [
+                    {
+                      "rowid": 59983,
+                      "code": "pwn",
+                      "version": "3.0",
+                      "original_id": "04388743-n",
+                      "resource_matches": [
+                        {
+                          "rowid": 66,
+                          "code": "pwn",
+                          "version": "3.0",
+                          "label": "Princeton WordNet",
+                          "url": "https://wordnet.princeton.edu/",
+                          "licence": "wordnet",
+                          "citation": "Christiane Fellbaum (Ed.) 1998 WordNet: An electronic lexical database. MIT Press."
+                        }
+                      ]
+                    }
+                  ],
+                  "entries_evidence": [
+                    {
+                      "rowid": 3131724,
+                      "code": "omw-fr",
+                      "version": "2.0",
+                      "original_id": "omw-fr-citerne-n",
+                      "resource_matches": [
+                        {
+                          "rowid": 20,
+                          "code": "omw-fr",
+                          "version": "2.0",
+                          "label": "WOLF (Wordnet Libre du Français)",
+                          "url": "http://pauillac.inria.fr/~sagot/index.html#wolf",
+                          "licence": "http://www.cecill.info/licenses/Licence_CeCILL-C_V1-en.html",
+                          "citation": "Benoit Sagot and Darla Fišer. 2008. Building a free French wordnet from multilingual resources, *E.L.R.A. (ELRA) (ed.), Proceedings of the Sixth International Language Resources and Evaluation (LREC 2008)*. Marrakech, Morocco."
+                        }
+                      ]
+                    }
+                  ],
+                  "senses_evidence": [
+                    {
+                      "rowid": 3223097,
+                      "code": "omw-fr",
+                      "version": "2.0",
+                      "original_id": "omw-fr-citerne-04388743-n",
+                      "resource_matches": [
+                        {
+                          "rowid": 20,
+                          "code": "omw-fr",
+                          "version": "2.0",
+                          "label": "WOLF (Wordnet Libre du Français)",
+                          "url": "http://pauillac.inria.fr/~sagot/index.html#wolf",
+                          "licence": "http://www.cecill.info/licenses/Licence_CeCILL-C_V1-en.html",
+                          "citation": "Benoit Sagot and Darla Fišer. 2008. Building a free French wordnet from multilingual resources, *E.L.R.A. (ELRA) (ed.), Proceedings of the Sixth International Language Resources and Evaluation (LREC 2008)*. Marrakech, Morocco."
+                        }
+                      ]
+                    }
+                  ],
+                  "form_provenance": "NOT_INDEPENDENTLY_ATTRIBUTED"
+                },
+                {
+                  "sense_rowid": 1443889,
+                  "entry_rowid": 855635,
+                  "form_rowid": 882401,
+                  "synset_rowid": 59983,
+                  "language": "fr",
+                  "pos": "NOUN",
+                  "form": "tank",
+                  "rank": 0,
+                  "synsets_evidence": [
+                    {
+                      "rowid": 59983,
+                      "code": "pwn",
+                      "version": "3.0",
+                      "original_id": "04388743-n",
+                      "resource_matches": [
+                        {
+                          "rowid": 66,
+                          "code": "pwn",
+                          "version": "3.0",
+                          "label": "Princeton WordNet",
+                          "url": "https://wordnet.princeton.edu/",
+                          "licence": "wordnet",
+                          "citation": "Christiane Fellbaum (Ed.) 1998 WordNet: An electronic lexical database. MIT Press."
+                        }
+                      ]
+                    }
+                  ],
+                  "entries_evidence": [
+                    {
+                      "rowid": 3132080,
+                      "code": "omw-fr",
+                      "version": "2.0",
+                      "original_id": "omw-fr-tank-n",
+                      "resource_matches": [
+                        {
+                          "rowid": 20,
+                          "code": "omw-fr",
+                          "version": "2.0",
+                          "label": "WOLF (Wordnet Libre du Français)",
+                          "url": "http://pauillac.inria.fr/~sagot/index.html#wolf",
+                          "licence": "http://www.cecill.info/licenses/Licence_CeCILL-C_V1-en.html",
+                          "citation": "Benoit Sagot and Darla Fišer. 2008. Building a free French wordnet from multilingual resources, *E.L.R.A. (ELRA) (ed.), Proceedings of the Sixth International Language Resources and Evaluation (LREC 2008)*. Marrakech, Morocco."
+                        }
+                      ]
+                    }
+                  ],
+                  "senses_evidence": [
+                    {
+                      "rowid": 3223706,
+                      "code": "omw-fr",
+                      "version": "2.0",
+                      "original_id": "omw-fr-tank-04388743-n",
+                      "resource_matches": [
+                        {
+                          "rowid": 20,
+                          "code": "omw-fr",
+                          "version": "2.0",
+                          "label": "WOLF (Wordnet Libre du Français)",
+                          "url": "http://pauillac.inria.fr/~sagot/index.html#wolf",
+                          "licence": "http://www.cecill.info/licenses/Licence_CeCILL-C_V1-en.html",
+                          "citation": "Benoit Sagot and Darla Fišer. 2008. Building a free French wordnet from multilingual resources, *E.L.R.A. (ELRA) (ed.), Proceedings of the Sixth International Language Resources and Evaluation (LREC 2008)*. Marrakech, Morocco."
+                        }
+                      ]
+                    }
+                  ],
+                  "form_provenance": "NOT_INDEPENDENTLY_ATTRIBUTED"
+                },
+                {
+                  "sense_rowid": 1443894,
+                  "entry_rowid": 855636,
+                  "form_rowid": 882402,
+                  "synset_rowid": 59983,
+                  "language": "fr",
+                  "pos": "NOUN",
+                  "form": "char de combat",
+                  "rank": 0,
+                  "synsets_evidence": [
+                    {
+                      "rowid": 59983,
+                      "code": "pwn",
+                      "version": "3.0",
+                      "original_id": "04388743-n",
+                      "resource_matches": [
+                        {
+                          "rowid": 66,
+                          "code": "pwn",
+                          "version": "3.0",
+                          "label": "Princeton WordNet",
+                          "url": "https://wordnet.princeton.edu/",
+                          "licence": "wordnet",
+                          "citation": "Christiane Fellbaum (Ed.) 1998 WordNet: An electronic lexical database. MIT Press."
+                        }
+                      ]
+                    }
+                  ],
+                  "entries_evidence": [
+                    {
+                      "rowid": 3132081,
+                      "code": "omw-fr",
+                      "version": "2.0",
+                      "original_id": "omw-fr-char_de_combat-n",
+                      "resource_matches": [
+                        {
+                          "rowid": 20,
+                          "code": "omw-fr",
+                          "version": "2.0",
+                          "label": "WOLF (Wordnet Libre du Français)",
+                          "url": "http://pauillac.inria.fr/~sagot/index.html#wolf",
+                          "licence": "http://www.cecill.info/licenses/Licence_CeCILL-C_V1-en.html",
+                          "citation": "Benoit Sagot and Darla Fišer. 2008. Building a free French wordnet from multilingual resources, *E.L.R.A. (ELRA) (ed.), Proceedings of the Sixth International Language Resources and Evaluation (LREC 2008)*. Marrakech, Morocco."
+                        }
+                      ]
+                    }
+                  ],
+                  "senses_evidence": [
+                    {
+                      "rowid": 3223711,
+                      "code": "omw-fr",
+                      "version": "2.0",
+                      "original_id": "omw-fr-char_de_combat-04388743-n",
+                      "resource_matches": [
+                        {
+                          "rowid": 20,
+                          "code": "omw-fr",
+                          "version": "2.0",
+                          "label": "WOLF (Wordnet Libre du Français)",
+                          "url": "http://pauillac.inria.fr/~sagot/index.html#wolf",
+                          "licence": "http://www.cecill.info/licenses/Licence_CeCILL-C_V1-en.html",
+                          "citation": "Benoit Sagot and Darla Fišer. 2008. Building a free French wordnet from multilingual resources, *E.L.R.A. (ELRA) (ed.), Proceedings of the Sixth International Language Resources and Evaluation (LREC 2008)*. Marrakech, Morocco."
+                        }
+                      ]
+                    }
+                  ],
+                  "form_provenance": "NOT_INDEPENDENTLY_ATTRIBUTED"
+                }
+              ],
+              "truncated": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "profile": "dik.local-federation/r1-candidate",
+      "publication_authorized": false,
+      "query": {
+        "qid": "Q67183571",
+        "ili": null,
+        "term": null,
+        "lang": "fr"
+      },
+      "sources": {
+        "oewn_cili_links": [
+          {
+            "qid": "Q67183571",
+            "ili": "i60131",
+            "oewn_synset": "04420036-n",
+            "path": "src/yaml/noun.artifact.yaml",
+            "blob_sha256": "f5ab605c82277c1cd685c95b91af80cd06d0a8ca040ff2c78eccdc73ebfa3b2b",
+            "status": "BLOCKED_FOR_REVIEW",
+            "issues": [
+              "NON_SCALAR_WIKIDATA"
+            ],
+            "publication_authorized": false,
+            "wikidata_identity_state": "IDENTITY_NOT_FOUND"
+          }
+        ],
+        "v6": {
+          "status": "OBSERVED",
+          "result": {
+            "namespace_id": "wikidata",
+            "external_id": "Q67183571",
+            "source_sha1": "c5bfd59f16c6cdf906ead1190d99729108e961be",
+            "identity_state": "IDENTITY_NOT_FOUND",
+            "requested_locale": "fr",
+            "requested_code_state": "COMPILED",
+            "effective_locale": null,
+            "term": null,
+            "italic": false,
+            "source_kind": "WIKIDATA_V6_MIRROR",
+            "publication_authorized": false,
+            "rights_status": "NOT_REVIEWED_FOR_PUBLICATION",
+            "status": "IDENTITY_NOT_FOUND"
+          }
+        },
+        "compact": {
+          "status": "OBSERVED",
+          "result": {
+            "state": "NOT_FOUND",
+            "rows": [],
+            "aggregated_edges": {},
+            "dump_file": "wikidata-20260922-all.json.bz2",
+            "indexed_languages": "fr,en,mul",
+            "statement_original": false
+          }
+        },
+        "wikipedia": {
+          "status": "OBSERVED",
+          "result": {
+            "pages": [],
+            "truncated": false,
+            "language": "en",
+            "context_only": true,
+            "direct_source_signature": {
+              "bytes": 117840843481,
+              "hash_scope": "FIRST_AND_LAST_MIB_ONLY",
+              "head_tail_sha256": "d71fcab73b89088add217119b779cdb789c71a7b2f39565ef26f760d1442e639",
+              "mtime_ns": 1794255872149882800,
+              "path": "D:\\EncyKlopedia\\30_working\\wikipedia_en_uncompressed\\enwiki-latest-pages-articles-multistream.xml"
+            },
+            "offsets_only": true
+          }
+        },
+        "cygnet": {
+          "status": "OBSERVED",
+          "result": [
+            {
+              "profile": "dik.cygnet-bridge/0.1-candidate",
+              "release": "2026.05.12",
+              "ili": "i60131",
+              "status": "CANDIDATE_ONLY",
+              "publication_authorized": false,
+              "rights_status": "NOT_REVIEWED",
+              "concept_rowids": [
+                60131
+              ],
+              "observations": [
+                {
+                  "sense_rowid": 1406585,
+                  "entry_rowid": 836202,
+                  "form_rowid": 862968,
+                  "synset_rowid": 60131,
+                  "language": "fr",
+                  "pos": "NOUN",
+                  "form": "dépôt",
+                  "rank": 0,
+                  "synsets_evidence": [
+                    {
+                      "rowid": 60131,
+                      "code": "pwn",
+                      "version": "3.0",
+                      "original_id": "04412901-n",
+                      "resource_matches": [
+                        {
+                          "rowid": 66,
+                          "code": "pwn",
+                          "version": "3.0",
+                          "label": "Princeton WordNet",
+                          "url": "https://wordnet.princeton.edu/",
+                          "licence": "wordnet",
+                          "citation": "Christiane Fellbaum (Ed.) 1998 WordNet: An electronic lexical database. MIT Press."
+                        }
+                      ]
+                    }
+                  ],
+                  "entries_evidence": [
+                    {
+                      "rowid": 3112647,
+                      "code": "omw-fr",
+                      "version": "2.0",
+                      "original_id": "omw-fr-dépôt-n",
+                      "resource_matches": [
+                        {
+                          "rowid": 20,
+                          "code": "omw-fr",
+                          "version": "2.0",
+                          "label": "WOLF (Wordnet Libre du Français)",
+                          "url": "http://pauillac.inria.fr/~sagot/index.html#wolf",
+                          "licence": "http://www.cecill.info/licenses/Licence_CeCILL-C_V1-en.html",
+                          "citation": "Benoit Sagot and Darla Fišer. 2008. Building a free French wordnet from multilingual resources, *E.L.R.A. (ELRA) (ed.), Proceedings of the Sixth International Language Resources and Evaluation (LREC 2008)*. Marrakech, Morocco."
+                        }
+                      ]
+                    }
+                  ],
+                  "senses_evidence": [
+                    {
+                      "rowid": 3186402,
+                      "code": "omw-fr",
+                      "version": "2.0",
+                      "original_id": "omw-fr-dépôt-04412901-n",
+                      "resource_matches": [
+                        {
+                          "rowid": 20,
+                          "code": "omw-fr",
+                          "version": "2.0",
+                          "label": "WOLF (Wordnet Libre du Français)",
+                          "url": "http://pauillac.inria.fr/~sagot/index.html#wolf",
+                          "licence": "http://www.cecill.info/licenses/Licence_CeCILL-C_V1-en.html",
+                          "citation": "Benoit Sagot and Darla Fišer. 2008. Building a free French wordnet from multilingual resources, *E.L.R.A. (ELRA) (ed.), Proceedings of the Sixth International Language Resources and Evaluation (LREC 2008)*. Marrakech, Morocco."
+                        }
+                      ]
+                    }
+                  ],
+                  "form_provenance": "NOT_INDEPENDENTLY_ATTRIBUTED"
+                },
+                {
+                  "sense_rowid": 1449927,
+                  "entry_rowid": 859025,
+                  "form_rowid": 885791,
+                  "synset_rowid": 60131,
+                  "language": "fr",
+                  "pos": "NOUN",
+                  "form": "terminal",
+                  "rank": 0,
+                  "synsets_evidence": [
+                    {
+                      "rowid": 60131,
+                      "code": "pwn",
+                      "version": "3.0",
+                      "original_id": "04412901-n",
+                      "resource_matches": [
+                        {
+                          "rowid": 66,
+                          "code": "pwn",
+                          "version": "3.0",
+                          "label": "Princeton WordNet",
+                          "url": "https://wordnet.princeton.edu/",
+                          "licence": "wordnet",
+                          "citation": "Christiane Fellbaum (Ed.) 1998 WordNet: An electronic lexical database. MIT Press."
+                        }
+                      ]
+                    }
+                  ],
+                  "entries_evidence": [
+                    {
+                      "rowid": 3135470,
+                      "code": "omw-fr",
+                      "version": "2.0",
+                      "original_id": "omw-fr-terminal-n",
+                      "resource_matches": [
+                        {
+                          "rowid": 20,
+                          "code": "omw-fr",
+                          "version": "2.0",
+                          "label": "WOLF (Wordnet Libre du Français)",
+                          "url": "http://pauillac.inria.fr/~sagot/index.html#wolf",
+                          "licence": "http://www.cecill.info/licenses/Licence_CeCILL-C_V1-en.html",
+                          "citation": "Benoit Sagot and Darla Fišer. 2008. Building a free French wordnet from multilingual resources, *E.L.R.A. (ELRA) (ed.), Proceedings of the Sixth International Language Resources and Evaluation (LREC 2008)*. Marrakech, Morocco."
+                        }
+                      ]
+                    }
+                  ],
+                  "senses_evidence": [
+                    {
+                      "rowid": 3229744,
+                      "code": "omw-fr",
+                      "version": "2.0",
+                      "original_id": "omw-fr-terminal-04412901-n",
+                      "resource_matches": [
+                        {
+                          "rowid": 20,
+                          "code": "omw-fr",
+                          "version": "2.0",
+                          "label": "WOLF (Wordnet Libre du Français)",
+                          "url": "http://pauillac.inria.fr/~sagot/index.html#wolf",
+                          "licence": "http://www.cecill.info/licenses/Licence_CeCILL-C_V1-en.html",
+                          "citation": "Benoit Sagot and Darla Fišer. 2008. Building a free French wordnet from multilingual resources, *E.L.R.A. (ELRA) (ed.), Proceedings of the Sixth International Language Resources and Evaluation (LREC 2008)*. Marrakech, Morocco."
+                        }
+                      ]
+                    }
+                  ],
+                  "form_provenance": "NOT_INDEPENDENTLY_ATTRIBUTED"
+                },
+                {
+                  "sense_rowid": 1449930,
+                  "entry_rowid": 859026,
+                  "form_rowid": 885792,
+                  "synset_rowid": 60131,
+                  "language": "fr",
+                  "pos": "NOUN",
+                  "form": "terminus",
+                  "rank": 0,
+                  "synsets_evidence": [
+                    {
+                      "rowid": 60131,
+                      "code": "pwn",
+                      "version": "3.0",
+                      "original_id": "04412901-n",
+                      "resource_matches": [
+                        {
+                          "rowid": 66,
+                          "code": "pwn",
+                          "version": "3.0",
+                          "label": "Princeton WordNet",
+                          "url": "https://wordnet.princeton.edu/",
+                          "licence": "wordnet",
+                          "citation": "Christiane Fellbaum (Ed.) 1998 WordNet: An electronic lexical database. MIT Press."
+                        }
+                      ]
+                    }
+                  ],
+                  "entries_evidence": [
+                    {
+                      "rowid": 3135471,
+                      "code": "omw-fr",
+                      "version": "2.0",
+                      "original_id": "omw-fr-terminus-n",
+                      "resource_matches": [
+                        {
+                          "rowid": 20,
+                          "code": "omw-fr",
+                          "version": "2.0",
+                          "label": "WOLF (Wordnet Libre du Français)",
+                          "url": "http://pauillac.inria.fr/~sagot/index.html#wolf",
+                          "licence": "http://www.cecill.info/licenses/Licence_CeCILL-C_V1-en.html",
+                          "citation": "Benoit Sagot and Darla Fišer. 2008. Building a free French wordnet from multilingual resources, *E.L.R.A. (ELRA) (ed.), Proceedings of the Sixth International Language Resources and Evaluation (LREC 2008)*. Marrakech, Morocco."
+                        }
+                      ]
+                    }
+                  ],
+                  "senses_evidence": [
+                    {
+                      "rowid": 3229747,
+                      "code": "omw-fr",
+                      "version": "2.0",
+                      "original_id": "omw-fr-terminus-04412901-n",
+                      "resource_matches": [
+                        {
+                          "rowid": 20,
+                          "code": "omw-fr",
+                          "version": "2.0",
+                          "label": "WOLF (Wordnet Libre du Français)",
+                          "url": "http://pauillac.inria.fr/~sagot/index.html#wolf",
+                          "licence": "http://www.cecill.info/licenses/Licence_CeCILL-C_V1-en.html",
+                          "citation": "Benoit Sagot and Darla Fišer. 2008. Building a free French wordnet from multilingual resources, *E.L.R.A. (ELRA) (ed.), Proceedings of the Sixth International Language Resources and Evaluation (LREC 2008)*. Marrakech, Morocco."
+                        }
+                      ]
+                    }
+                  ],
+                  "form_provenance": "NOT_INDEPENDENTLY_ATTRIBUTED"
+                }
+              ],
+              "truncated": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "profile": "dik.local-federation/r1-candidate",
+      "publication_authorized": false,
+      "query": {
+        "qid": "Q17087190",
+        "ili": null,
+        "term": null,
+        "lang": "fr"
+      },
+      "sources": {
+        "oewn_cili_links": [
+          {
+            "qid": "Q17087190",
+            "ili": "i60918",
+            "oewn_synset": "04552265-n",
+            "path": "src/yaml/noun.artifact.yaml",
+            "blob_sha256": "f5ab605c82277c1cd685c95b91af80cd06d0a8ca040ff2c78eccdc73ebfa3b2b",
+            "status": "BLOCKED_FOR_REVIEW",
+            "issues": [
+              "NON_SCALAR_WIKIDATA"
+            ],
+            "publication_authorized": false,
+            "wikidata_identity_state": "IDENTITY_NOT_FOUND"
+          }
+        ],
+        "v6": {
+          "status": "OBSERVED",
+          "result": {
+            "namespace_id": "wikidata",
+            "external_id": "Q17087190",
+            "source_sha1": "c5bfd59f16c6cdf906ead1190d99729108e961be",
+            "identity_state": "IDENTITY_NOT_FOUND",
+            "requested_locale": "fr",
+            "requested_code_state": "COMPILED",
+            "effective_locale": null,
+            "term": null,
+            "italic": false,
+            "source_kind": "WIKIDATA_V6_MIRROR",
+            "publication_authorized": false,
+            "rights_status": "NOT_REVIEWED_FOR_PUBLICATION",
+            "status": "IDENTITY_NOT_FOUND"
+          }
+        },
+        "compact": {
+          "status": "OBSERVED",
+          "result": {
+            "state": "NOT_FOUND",
+            "rows": [],
+            "aggregated_edges": {},
+            "dump_file": "wikidata-20260922-all.json.bz2",
+            "indexed_languages": "fr,en,mul",
+            "statement_original": false
+          }
+        },
+        "wikipedia": {
+          "status": "OBSERVED",
+          "result": {
+            "pages": [],
+            "truncated": false,
+            "language": "en",
+            "context_only": true,
+            "direct_source_signature": {
+              "bytes": 117840843481,
+              "hash_scope": "FIRST_AND_LAST_MIB_ONLY",
+              "head_tail_sha256": "d71fcab73b89088add217119b779cdb789c71a7b2f39565ef26f760d1442e639",
+              "mtime_ns": 1794255872149882800,
+              "path": "D:\\EncyKlopedia\\30_working\\wikipedia_en_uncompressed\\enwiki-latest-pages-articles-multistream.xml"
+            },
+            "offsets_only": true
+          }
+        },
+        "cygnet": {
+          "status": "OBSERVED",
+          "result": [
+            {
+              "profile": "dik.cygnet-bridge/0.1-candidate",
+              "release": "2026.05.12",
+              "ili": "i60918",
+              "status": "CANDIDATE_ONLY",
+              "publication_authorized": false,
+              "rights_status": "NOT_REVIEWED",
+              "concept_rowids": [
+                60918
+              ],
+              "observations": [],
+              "truncated": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "profile": "dik.local-federation/r1-candidate",
+      "publication_authorized": false,
+      "query": {
+        "qid": "Q2398560",
+        "ili": null,
+        "term": null,
+        "lang": "fr"
+      },
+      "sources": {
+        "oewn_cili_links": [
+          {
+            "qid": "Q2398560",
+            "ili": "i69587",
+            "oewn_synset": "06311048-n",
+            "path": "src/yaml/noun.communication.yaml",
+            "blob_sha256": "0bb5b4e3322d979d64c32d4545b7b7f81ad44bfeee67e4c0c067bfbfc0501ca6",
+            "status": "BLOCKED_FOR_REVIEW",
+            "issues": [
+              "NON_SCALAR_WIKIDATA"
+            ],
+            "publication_authorized": false,
+            "wikidata_identity_state": "IDENTITY_NOT_FOUND"
+          }
+        ],
+        "v6": {
+          "status": "OBSERVED",
+          "result": {
+            "namespace_id": "wikidata",
+            "external_id": "Q2398560",
+            "source_sha1": "c5bfd59f16c6cdf906ead1190d99729108e961be",
+            "identity_state": "IDENTITY_NOT_FOUND",
+            "requested_locale": "fr",
+            "requested_code_state": "COMPILED",
+            "effective_locale": null,
+            "term": null,
+            "italic": false,
+            "source_kind": "WIKIDATA_V6_MIRROR",
+            "publication_authorized": false,
+            "rights_status": "NOT_REVIEWED_FOR_PUBLICATION",
+            "status": "IDENTITY_NOT_FOUND"
+          }
+        },
+        "compact": {
+          "status": "OBSERVED",
+          "result": {
+            "state": "NOT_FOUND",
+            "rows": [],
+            "aggregated_edges": {},
+            "dump_file": "wikidata-20260922-all.json.bz2",
+            "indexed_languages": "fr,en,mul",
+            "statement_original": false
+          }
+        },
+        "wikipedia": {
+          "status": "OBSERVED",
+          "result": {
+            "pages": [],
+            "truncated": false,
+            "language": "en",
+            "context_only": true,
+            "direct_source_signature": {
+              "bytes": 117840843481,
+              "hash_scope": "FIRST_AND_LAST_MIB_ONLY",
+              "head_tail_sha256": "d71fcab73b89088add217119b779cdb789c71a7b2f39565ef26f760d1442e639",
+              "mtime_ns": 1794255872149882800,
+              "path": "D:\\EncyKlopedia\\30_working\\wikipedia_en_uncompressed\\enwiki-latest-pages-articles-multistream.xml"
+            },
+            "offsets_only": true
+          }
+        },
+        "cygnet": {
+          "status": "OBSERVED",
+          "result": [
+            {
+              "profile": "dik.cygnet-bridge/0.1-candidate",
+              "release": "2026.05.12",
+              "ili": "i69587",
+              "status": "CANDIDATE_ONLY",
+              "publication_authorized": false,
+              "rights_status": "NOT_REVIEWED",
+              "concept_rowids": [
+                69587
+              ],
+              "observations": [],
+              "truncated": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "profile": "dik.local-federation/r1-candidate",
+      "publication_authorized": false,
+      "query": {
+        "qid": "Q3234422",
+        "ili": null,
+        "term": null,
+        "lang": "fr"
+      },
+      "sources": {
+        "oewn_cili_links": [
+          {
+            "qid": "Q3234422",
+            "ili": "i72008",
+            "oewn_synset": "06771295-n",
+            "path": "src/yaml/noun.communication.yaml",
+            "blob_sha256": "0bb5b4e3322d979d64c32d4545b7b7f81ad44bfeee67e4c0c067bfbfc0501ca6",
+            "status": "BLOCKED_FOR_REVIEW",
+            "issues": [
+              "NON_SCALAR_WIKIDATA"
+            ],
+            "publication_authorized": false,
+            "wikidata_identity_state": "IDENTITY_NOT_FOUND"
+          }
+        ],
+        "v6": {
+          "status": "OBSERVED",
+          "result": {
+            "namespace_id": "wikidata",
+            "external_id": "Q3234422",
+            "source_sha1": "c5bfd59f16c6cdf906ead1190d99729108e961be",
+            "identity_state": "IDENTITY_NOT_FOUND",
+            "requested_locale": "fr",
+            "requested_code_state": "COMPILED",
+            "effective_locale": null,
+            "term": null,
+            "italic": false,
+            "source_kind": "WIKIDATA_V6_MIRROR",
+            "publication_authorized": false,
+            "rights_status": "NOT_REVIEWED_FOR_PUBLICATION",
+            "status": "IDENTITY_NOT_FOUND"
+          }
+        },
+        "compact": {
+          "status": "OBSERVED",
+          "result": {
+            "state": "NOT_FOUND",
+            "rows": [],
+            "aggregated_edges": {},
+            "dump_file": "wikidata-20260922-all.json.bz2",
+            "indexed_languages": "fr,en,mul",
+            "statement_original": false
+          }
+        },
+        "wikipedia": {
+          "status": "OBSERVED",
+          "result": {
+            "pages": [],
+            "truncated": false,
+            "language": "en",
+            "context_only": true,
+            "direct_source_signature": {
+              "bytes": 117840843481,
+              "hash_scope": "FIRST_AND_LAST_MIB_ONLY",
+              "head_tail_sha256": "d71fcab73b89088add217119b779cdb789c71a7b2f39565ef26f760d1442e639",
+              "mtime_ns": 1794255872149882800,
+              "path": "D:\\EncyKlopedia\\30_working\\wikipedia_en_uncompressed\\enwiki-latest-pages-articles-multistream.xml"
+            },
+            "offsets_only": true
+          }
+        },
+        "cygnet": {
+          "status": "OBSERVED",
+          "result": [
+            {
+              "profile": "dik.cygnet-bridge/0.1-candidate",
+              "release": "2026.05.12",
+              "ili": "i72008",
+              "status": "CANDIDATE_ONLY",
+              "publication_authorized": false,
+              "rights_status": "NOT_REVIEWED",
+              "concept_rowids": [
+                72008
+              ],
+              "observations": [],
+              "truncated": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "profile": "dik.local-federation/r1-candidate",
+      "publication_authorized": false,
+      "query": {
+        "qid": "Q57982892",
+        "ili": null,
+        "term": null,
+        "lang": "fr"
+      },
+      "sources": {
+        "oewn_cili_links": [
+          {
+            "qid": "Q57982892",
+            "ili": "i72903",
+            "oewn_synset": "06931708-n",
+            "path": "src/yaml/noun.communication.yaml",
+            "blob_sha256": "0bb5b4e3322d979d64c32d4545b7b7f81ad44bfeee67e4c0c067bfbfc0501ca6",
+            "status": "BLOCKED_FOR_REVIEW",
+            "issues": [
+              "NON_SCALAR_WIKIDATA"
+            ],
+            "publication_authorized": false,
+            "wikidata_identity_state": "IDENTITY_NOT_FOUND"
+          }
+        ],
+        "v6": {
+          "status": "OBSERVED",
+          "result": {
+            "namespace_id": "wikidata",
+            "external_id": "Q57982892",
+            "source_sha1": "c5bfd59f16c6cdf906ead1190d99729108e961be",
+            "identity_state": "IDENTITY_NOT_FOUND",
+            "requested_locale": "fr",
+            "requested_code_state": "COMPILED",
+            "effective_locale": null,
+            "term": null,
+            "italic": false,
+            "source_kind": "WIKIDATA_V6_MIRROR",
+            "publication_authorized": false,
+            "rights_status": "NOT_REVIEWED_FOR_PUBLICATION",
+            "status": "IDENTITY_NOT_FOUND"
+          }
+        },
+        "compact": {
+          "status": "OBSERVED",
+          "result": {
+            "state": "NOT_FOUND",
+            "rows": [],
+            "aggregated_edges": {},
+            "dump_file": "wikidata-20260922-all.json.bz2",
+            "indexed_languages": "fr,en,mul",
+            "statement_original": false
+          }
+        },
+        "wikipedia": {
+          "status": "OBSERVED",
+          "result": {
+            "pages": [],
+            "truncated": false,
+            "language": "en",
+            "context_only": true,
+            "direct_source_signature": {
+              "bytes": 117840843481,
+              "hash_scope": "FIRST_AND_LAST_MIB_ONLY",
+              "head_tail_sha256": "d71fcab73b89088add217119b779cdb789c71a7b2f39565ef26f760d1442e639",
+              "mtime_ns": 1794255872149882800,
+              "path": "D:\\EncyKlopedia\\30_working\\wikipedia_en_uncompressed\\enwiki-latest-pages-articles-multistream.xml"
+            },
+            "offsets_only": true
+          }
+        },
+        "cygnet": {
+          "status": "OBSERVED",
+          "result": [
+            {
+              "profile": "dik.cygnet-bridge/0.1-candidate",
+              "release": "2026.05.12",
+              "ili": "i72903",
+              "status": "CANDIDATE_ONLY",
+              "publication_authorized": false,
+              "rights_status": "NOT_REVIEWED",
+              "concept_rowids": [
+                72903
+              ],
+              "observations": [],
+              "truncated": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "profile": "dik.local-federation/r1-candidate",
+      "publication_authorized": false,
+      "query": {
+        "qid": "Q2101433",
+        "ili": null,
+        "term": null,
+        "lang": "fr"
+      },
+      "sources": {
+        "oewn_cili_links": [
+          {
+            "qid": "Q2101433",
+            "ili": "i88294",
+            "oewn_synset": "09828217-n",
+            "path": "src/yaml/noun.person.yaml",
+            "blob_sha256": "14daccfaae22a72e2cb85d2fbbedf5d9671e8694c9b2f93bb65f7ccbb4291fdf",
+            "status": "BLOCKED_FOR_REVIEW",
+            "issues": [
+              "NON_SCALAR_WIKIDATA"
+            ],
+            "publication_authorized": false,
+            "wikidata_identity_state": "IDENTITY_NOT_FOUND"
+          }
+        ],
+        "v6": {
+          "status": "OBSERVED",
+          "result": {
+            "namespace_id": "wikidata",
+            "external_id": "Q2101433",
+            "source_sha1": "c5bfd59f16c6cdf906ead1190d99729108e961be",
+            "identity_state": "IDENTITY_NOT_FOUND",
+            "requested_locale": "fr",
+            "requested_code_state": "COMPILED",
+            "effective_locale": null,
+            "term": null,
+            "italic": false,
+            "source_kind": "WIKIDATA_V6_MIRROR",
+            "publication_authorized": false,
+            "rights_status": "NOT_REVIEWED_FOR_PUBLICATION",
+            "status": "IDENTITY_NOT_FOUND"
+          }
+        },
+        "compact": {
+          "status": "OBSERVED",
+          "result": {
+            "state": "NOT_FOUND",
+            "rows": [],
+            "aggregated_edges": {},
+            "dump_file": "wikidata-20260922-all.json.bz2",
+            "indexed_languages": "fr,en,mul",
+            "statement_original": false
+          }
+        },
+        "wikipedia": {
+          "status": "OBSERVED",
+          "result": {
+            "pages": [],
+            "truncated": false,
+            "language": "en",
+            "context_only": true,
+            "direct_source_signature": {
+              "bytes": 117840843481,
+              "hash_scope": "FIRST_AND_LAST_MIB_ONLY",
+              "head_tail_sha256": "d71fcab73b89088add217119b779cdb789c71a7b2f39565ef26f760d1442e639",
+              "mtime_ns": 1794255872149882800,
+              "path": "D:\\EncyKlopedia\\30_working\\wikipedia_en_uncompressed\\enwiki-latest-pages-articles-multistream.xml"
+            },
+            "offsets_only": true
+          }
+        },
+        "cygnet": {
+          "status": "OBSERVED",
+          "result": [
+            {
+              "profile": "dik.cygnet-bridge/0.1-candidate",
+              "release": "2026.05.12",
+              "ili": "i88294",
+              "status": "CANDIDATE_ONLY",
+              "publication_authorized": false,
+              "rights_status": "NOT_REVIEWED",
+              "concept_rowids": [
+                88294
+              ],
+              "observations": [],
+              "truncated": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "profile": "dik.local-federation/r1-candidate",
+      "publication_authorized": false,
+      "query": {
+        "qid": "Q10384150",
+        "ili": null,
+        "term": null,
+        "lang": "fr"
+      },
+      "sources": {
+        "oewn_cili_links": [
+          {
+            "qid": "Q10384150",
+            "ili": "i93755",
+            "oewn_synset": "10745683-n",
+            "path": "src/yaml/noun.person.yaml",
+            "blob_sha256": "14daccfaae22a72e2cb85d2fbbedf5d9671e8694c9b2f93bb65f7ccbb4291fdf",
+            "status": "BLOCKED_FOR_REVIEW",
+            "issues": [
+              "NON_SCALAR_WIKIDATA"
+            ],
+            "publication_authorized": false,
+            "wikidata_identity_state": "IDENTITY_NOT_FOUND"
+          }
+        ],
+        "v6": {
+          "status": "OBSERVED",
+          "result": {
+            "namespace_id": "wikidata",
+            "external_id": "Q10384150",
+            "source_sha1": "c5bfd59f16c6cdf906ead1190d99729108e961be",
+            "identity_state": "IDENTITY_NOT_FOUND",
+            "requested_locale": "fr",
+            "requested_code_state": "COMPILED",
+            "effective_locale": null,
+            "term": null,
+            "italic": false,
+            "source_kind": "WIKIDATA_V6_MIRROR",
+            "publication_authorized": false,
+            "rights_status": "NOT_REVIEWED_FOR_PUBLICATION",
+            "status": "IDENTITY_NOT_FOUND"
+          }
+        },
+        "compact": {
+          "status": "OBSERVED",
+          "result": {
+            "state": "NOT_FOUND",
+            "rows": [],
+            "aggregated_edges": {},
+            "dump_file": "wikidata-20260922-all.json.bz2",
+            "indexed_languages": "fr,en,mul",
+            "statement_original": false
+          }
+        },
+        "wikipedia": {
+          "status": "OBSERVED",
+          "result": {
+            "pages": [],
+            "truncated": false,
+            "language": "en",
+            "context_only": true,
+            "direct_source_signature": {
+              "bytes": 117840843481,
+              "hash_scope": "FIRST_AND_LAST_MIB_ONLY",
+              "head_tail_sha256": "d71fcab73b89088add217119b779cdb789c71a7b2f39565ef26f760d1442e639",
+              "mtime_ns": 1794255872149882800,
+              "path": "D:\\EncyKlopedia\\30_working\\wikipedia_en_uncompressed\\enwiki-latest-pages-articles-multistream.xml"
+            },
+            "offsets_only": true
+          }
+        },
+        "cygnet": {
+          "status": "OBSERVED",
+          "result": [
+            {
+              "profile": "dik.cygnet-bridge/0.1-candidate",
+              "release": "2026.05.12",
+              "ili": "i93755",
+              "status": "CANDIDATE_ONLY",
+              "publication_authorized": false,
+              "rights_status": "NOT_REVIEWED",
+              "concept_rowids": [
+                93755
+              ],
+              "observations": [
+                {
+                  "sense_rowid": 1474350,
+                  "entry_rowid": 876034,
+                  "form_rowid": 902800,
+                  "synset_rowid": 93755,
+                  "language": "fr",
+                  "pos": "NOUN",
+                  "form": "travesti",
+                  "rank": 0,
+                  "synsets_evidence": [
+                    {
+                      "rowid": 93755,
+                      "code": "pwn",
+                      "version": "3.0",
+                      "original_id": "10726031-n",
+                      "resource_matches": [
+                        {
+                          "rowid": 66,
+                          "code": "pwn",
+                          "version": "3.0",
+                          "label": "Princeton WordNet",
+                          "url": "https://wordnet.princeton.edu/",
+                          "licence": "wordnet",
+                          "citation": "Christiane Fellbaum (Ed.) 1998 WordNet: An electronic lexical database. MIT Press."
+                        }
+                      ]
+                    }
+                  ],
+                  "entries_evidence": [
+                    {
+                      "rowid": 3152479,
+                      "code": "omw-fr",
+                      "version": "2.0",
+                      "original_id": "omw-fr-travesti-n",
+                      "resource_matches": [
+                        {
+                          "rowid": 20,
+                          "code": "omw-fr",
+                          "version": "2.0",
+                          "label": "WOLF (Wordnet Libre du Français)",
+                          "url": "http://pauillac.inria.fr/~sagot/index.html#wolf",
+                          "licence": "http://www.cecill.info/licenses/Licence_CeCILL-C_V1-en.html",
+                          "citation": "Benoit Sagot and Darla Fišer. 2008. Building a free French wordnet from multilingual resources, *E.L.R.A. (ELRA) (ed.), Proceedings of the Sixth International Language Resources and Evaluation (LREC 2008)*. Marrakech, Morocco."
+                        }
+                      ]
+                    }
+                  ],
+                  "senses_evidence": [
+                    {
+                      "rowid": 3254167,
+                      "code": "omw-fr",
+                      "version": "2.0",
+                      "original_id": "omw-fr-travesti-10726031-n",
+                      "resource_matches": [
+                        {
+                          "rowid": 20,
+                          "code": "omw-fr",
+                          "version": "2.0",
+                          "label": "WOLF (Wordnet Libre du Français)",
+                          "url": "http://pauillac.inria.fr/~sagot/index.html#wolf",
+                          "licence": "http://www.cecill.info/licenses/Licence_CeCILL-C_V1-en.html",
+                          "citation": "Benoit Sagot and Darla Fišer. 2008. Building a free French wordnet from multilingual resources, *E.L.R.A. (ELRA) (ed.), Proceedings of the Sixth International Language Resources and Evaluation (LREC 2008)*. Marrakech, Morocco."
+                        }
+                      ]
+                    }
+                  ],
+                  "form_provenance": "NOT_INDEPENDENTLY_ATTRIBUTED"
+                }
+              ],
+              "truncated": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "profile": "dik.local-federation/r1-candidate",
+      "publication_authorized": false,
+      "query": {
+        "qid": "Q6901506",
+        "ili": null,
+        "term": null,
+        "lang": "fr"
+      },
+      "sources": {
+        "oewn_cili_links": [
+          {
+            "qid": "Q6901506",
+            "ili": "i111775",
+            "oewn_synset": "14268208-n",
+            "path": "src/yaml/noun.state.yaml",
+            "blob_sha256": "3f71a4ebe4b55a1b8cc4059f6e829baba0fdeb8661103cc49d7e8cefeb7772da",
+            "status": "BLOCKED_FOR_REVIEW",
+            "issues": [
+              "NON_SCALAR_WIKIDATA"
+            ],
+            "publication_authorized": false,
+            "wikidata_identity_state": "IDENTITY_NOT_FOUND"
+          }
+        ],
+        "v6": {
+          "status": "OBSERVED",
+          "result": {
+            "namespace_id": "wikidata",
+            "external_id": "Q6901506",
+            "source_sha1": "c5bfd59f16c6cdf906ead1190d99729108e961be",
+            "identity_state": "IDENTITY_NOT_FOUND",
+            "requested_locale": "fr",
+            "requested_code_state": "COMPILED",
+            "effective_locale": null,
+            "term": null,
+            "italic": false,
+            "source_kind": "WIKIDATA_V6_MIRROR",
+            "publication_authorized": false,
+            "rights_status": "NOT_REVIEWED_FOR_PUBLICATION",
+            "status": "IDENTITY_NOT_FOUND"
+          }
+        },
+        "compact": {
+          "status": "OBSERVED",
+          "result": {
+            "state": "NOT_FOUND",
+            "rows": [],
+            "aggregated_edges": {},
+            "dump_file": "wikidata-20260922-all.json.bz2",
+            "indexed_languages": "fr,en,mul",
+            "statement_original": false
+          }
+        },
+        "wikipedia": {
+          "status": "OBSERVED",
+          "result": {
+            "pages": [],
+            "truncated": false,
+            "language": "en",
+            "context_only": true,
+            "direct_source_signature": {
+              "bytes": 117840843481,
+              "hash_scope": "FIRST_AND_LAST_MIB_ONLY",
+              "head_tail_sha256": "d71fcab73b89088add217119b779cdb789c71a7b2f39565ef26f760d1442e639",
+              "mtime_ns": 1794255872149882800,
+              "path": "D:\\EncyKlopedia\\30_working\\wikipedia_en_uncompressed\\enwiki-latest-pages-articles-multistream.xml"
+            },
+            "offsets_only": true
+          }
+        },
+        "cygnet": {
+          "status": "OBSERVED",
+          "result": [
+            {
+              "profile": "dik.cygnet-bridge/0.1-candidate",
+              "release": "2026.05.12",
+              "ili": "i111775",
+              "status": "CANDIDATE_ONLY",
+              "publication_authorized": false,
+              "rights_status": "NOT_REVIEWED",
+              "concept_rowids": [
+                111775
+              ],
+              "observations": [],
+              "truncated": false
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "sources": {
+    "original_local": {
+      "status": "UNAVAILABLE_OR_INCOMPATIBLE",
+      "error": "ValueError: Lecteur original indisponible; voir full-worker-log.json"
+    },
+    "live_redirects": {
+      "status": "OBSERVED",
+      "result": {
+        "evidence": {
+          "url": "https://www.wikidata.org/w/api.php?action=query&redirects=1&titles=Q4210000%7CQ2775569%7CQ12547146%7CQ2909080%7CQ40658797%7CQ116910164%7CQ50414774%7CQ1756525%7CQ67183571%7CQ17087190%7CQ2398560%7CQ3234422%7CQ57982892%7CQ2101433%7CQ10384150%7CQ6901506&format=json&formatversion=2&maxlag=5",
+          "observed_at_utc": "2026-12-02T00:25:31.790707+00:00",
+          "file": "api-redirects.json",
+          "sha256": "0aeedc7716f12f71a14a11ba047b3c752307dda895a3cbb634ce43fec1a364da",
+          "bytes": 1362,
+          "not_snapshot": true,
+          "publication_authorized": false
+        },
+        "observations": [
+          {
+            "requested": "Q4210000",
+            "terminal": "Q2417827",
+            "state": "REDIRECT_OBSERVED",
+            "approval": "REVIEW_REQUIRED",
+            "api_page_state": "PAGE_RETURNED",
+            "v6": {
+              "status": "OBSERVED",
+              "result": "FOUND"
+            },
+            "compact": {
+              "status": "OBSERVED",
+              "result": {
+                "state": "FOUND",
+                "rows": [
+                  {
+                    "id": 2417827,
+                    "wid": "Q2417827",
+                    "kind": "item",
+                    "label_fr": "portillon",
+                    "label_en": "wicket gate",
+                    "label_mul": null,
+                    "description_fr": "élément d'architecture de fortification",
+                    "description_en": "pedestrian door or gate, particularly one built into a larger door or into a wall or fence"
+                  }
+                ],
+                "aggregated_edges": {
+                  "P31": {
+                    "rows": [],
+                    "truncated": false
+                  },
+                  "P279": {
+                    "rows": [
+                      {
+                        "target_id": 36794,
+                        "statement_count": 1,
+                        "best_rank": 1
+                      },
+                      {
+                        "target_id": 19603939,
+                        "statement_count": 1,
+                        "best_rank": 1
+                      }
+                    ],
+                    "truncated": false
+                  },
+                  "P361": {
+                    "rows": [
+                      {
+                        "target_id": 57821,
+                        "statement_count": 1,
+                        "best_rank": 1
+                      }
+                    ],
+                    "truncated": false
+                  },
+                  "P921": {
+                    "rows": [],
+                    "truncated": false
+                  }
+                },
+                "dump_file": "wikidata-20260922-all.json.bz2",
+                "indexed_languages": "fr,en,mul",
+                "statement_original": false
+              }
+            }
+          },
+          {
+            "requested": "Q2775569",
+            "terminal": "Q1373245",
+            "state": "REDIRECT_OBSERVED",
+            "approval": "REVIEW_REQUIRED",
+            "api_page_state": "PAGE_RETURNED",
+            "v6": {
+              "status": "OBSERVED",
+              "result": "FOUND"
+            },
+            "compact": {
+              "status": "OBSERVED",
+              "result": {
+                "state": "FOUND",
+                "rows": [
+                  {
+                    "id": 1373245,
+                    "wid": "Q1373245",
+                    "kind": "item",
+                    "label_fr": "conducteur de train",
+                    "label_en": "train driver",
+                    "label_mul": null,
+                    "description_fr": "agent assurant la conduite d'un train",
+                    "description_en": "person who operates a train on a railroad or railway"
+                  }
+                ],
+                "aggregated_edges": {
+                  "P31": {
+                    "rows": [
+                      {
+                        "target_id": 28640,
+                        "statement_count": 1,
+                        "best_rank": 1
+                      }
+                    ],
+                    "truncated": false
+                  },
+                  "P279": {
+                    "rows": [
+                      {
+                        "target_id": 7063944,
+                        "statement_count": 1,
+                        "best_rank": 1
+                      },
+                      {
+                        "target_id": 23640580,
+                        "statement_count": 1,
+                        "best_rank": 1
+                      },
+                      {
+                        "target_id": 48961201,
+                        "statement_count": 1,
+                        "best_rank": 1
+                      }
+                    ],
+                    "truncated": false
+                  },
+                  "P361": {
+                    "rows": [],
+                    "truncated": false
+                  },
+                  "P921": {
+                    "rows": [],
+                    "truncated": false
+                  }
+                },
+                "dump_file": "wikidata-20260922-all.json.bz2",
+                "indexed_languages": "fr,en,mul",
+                "statement_original": false
+              }
+            }
+          },
+          {
+            "requested": "Q12547146",
+            "terminal": "Q12364462",
+            "state": "REDIRECT_OBSERVED",
+            "approval": "REVIEW_REQUIRED",
+            "api_page_state": "PAGE_RETURNED",
+            "v6": {
+              "status": "OBSERVED",
+              "result": "FOUND"
+            },
+            "compact": {
+              "status": "OBSERVED",
+              "result": {
+                "state": "FOUND",
+                "rows": [
+                  {
+                    "id": 12364462,
+                    "wid": "Q12364462",
+                    "kind": "item",
+                    "label_fr": "immigrant",
+                    "label_en": "immigrant",
+                    "label_mul": null,
+                    "description_fr": "personne qui a quitté son pays d'origine pour s'installer dans un autre pays",
+                    "description_en": "refugee or foreigner seeking or has gained citizenship in the current land of residency"
+                  }
+                ],
+                "aggregated_edges": {
+                  "P31": {
+                    "rows": [],
+                    "truncated": false
+                  },
+                  "P279": {
+                    "rows": [
+                      {
+                        "target_id": 1932461,
+                        "statement_count": 1,
+                        "best_rank": 1
+                      }
+                    ],
+                    "truncated": false
+                  },
+                  "P361": {
+                    "rows": [],
+                    "truncated": false
+                  },
+                  "P921": {
+                    "rows": [],
+                    "truncated": false
+                  }
+                },
+                "dump_file": "wikidata-20260922-all.json.bz2",
+                "indexed_languages": "fr,en,mul",
+                "statement_original": false
+              }
+            }
+          },
+          {
+            "requested": "Q2909080",
+            "terminal": "Q1413705",
+            "state": "REDIRECT_OBSERVED",
+            "approval": "REVIEW_REQUIRED",
+            "api_page_state": "PAGE_RETURNED",
+            "v6": {
+              "status": "OBSERVED",
+              "result": "FOUND"
+            },
+            "compact": {
+              "status": "OBSERVED",
+              "result": {
+                "state": "FOUND",
+                "rows": [
+                  {
+                    "id": 1413705,
+                    "wid": "Q1413705",
+                    "kind": "item",
+                    "label_fr": "chronoxyle",
+                    "label_en": "dead wood",
+                    "label_mul": null,
+                    "description_fr": "bois ne comportant plus de cellule vivante",
+                    "description_en": "collective term for dead trees or their parts"
+                  }
+                ],
+                "aggregated_edges": {
+                  "P31": {
+                    "rows": [
+                      {
+                        "target_id": 52105,
+                        "statement_count": 1,
+                        "best_rank": 0
+                      },
+                      {
+                        "target_id": 112731293,
+                        "statement_count": 1,
+                        "best_rank": 1
+                      }
+                    ],
+                    "truncated": false
+                  },
+                  "P279": {
+                    "rows": [
+                      {
+                        "target_id": 289472,
+                        "statement_count": 1,
+                        "best_rank": 1
+                      },
+                      {
+                        "target_id": 637703,
+                        "statement_count": 1,
+                        "best_rank": 1
+                      },
+                      {
+                        "target_id": 11770757,
+                        "statement_count": 1,
+                        "best_rank": 1
+                      },
+                      {
+                        "target_id": 111360535,
+                        "statement_count": 1,
+                        "best_rank": 1
+                      }
+                    ],
+                    "truncated": false
+                  },
+                  "P361": {
+                    "rows": [],
+                    "truncated": false
+                  },
+                  "P921": {
+                    "rows": [],
+                    "truncated": false
+                  }
+                },
+                "dump_file": "wikidata-20260922-all.json.bz2",
+                "indexed_languages": "fr,en,mul",
+                "statement_original": false
+              }
+            }
+          },
+          {
+            "requested": "Q40658797",
+            "terminal": "Q1315689",
+            "state": "REDIRECT_OBSERVED",
+            "approval": "REVIEW_REQUIRED",
+            "api_page_state": "PAGE_RETURNED",
+            "v6": {
+              "status": "OBSERVED",
+              "result": "FOUND"
+            },
+            "compact": {
+              "status": "OBSERVED",
+              "result": {
+                "state": "FOUND",
+                "rows": [
+                  {
+                    "id": 1315689,
+                    "wid": "Q1315689",
+                    "kind": "item",
+                    "label_fr": "Saxicola torquatus",
+                    "label_en": "African Stonechat",
+                    "label_mul": "Saxicola torquatus",
+                    "description_fr": "espèce d'oiseaux",
+                    "description_en": "species of bird"
+                  }
+                ],
+                "aggregated_edges": {
+                  "P31": {
+                    "rows": [
+                      {
+                        "target_id": 16521,
+                        "statement_count": 1,
+                        "best_rank": 1
+                      }
+                    ],
+                    "truncated": false
+                  },
+                  "P279": {
+                    "rows": [],
+                    "truncated": false
+                  },
+                  "P361": {
+                    "rows": [],
+                    "truncated": false
+                  },
+                  "P921": {
+                    "rows": [],
+                    "truncated": false
+                  }
+                },
+                "dump_file": "wikidata-20260922-all.json.bz2",
+                "indexed_languages": "fr,en,mul",
+                "statement_original": false
+              }
+            }
+          },
+          {
+            "requested": "Q116910164",
+            "terminal": "Q27179",
+            "state": "REDIRECT_OBSERVED",
+            "approval": "REVIEW_REQUIRED",
+            "api_page_state": "PAGE_RETURNED",
+            "v6": {
+              "status": "OBSERVED",
+              "result": "FOUND"
+            },
+            "compact": {
+              "status": "OBSERVED",
+              "result": {
+                "state": "FOUND",
+                "rows": [
+                  {
+                    "id": 27179,
+                    "wid": "Q27179",
+                    "kind": "item",
+                    "label_fr": "Neogale vison",
+                    "label_en": "American mink",
+                    "label_mul": "Neogale vison",
+                    "description_fr": "espèce de mammifères",
+                    "description_en": "semiaquatic species of mustelid"
+                  }
+                ],
+                "aggregated_edges": {
+                  "P31": {
+                    "rows": [
+                      {
+                        "target_id": 16521,
+                        "statement_count": 1,
+                        "best_rank": 1
+                      }
+                    ],
+                    "truncated": false
+                  },
+                  "P279": {
+                    "rows": [],
+                    "truncated": false
+                  },
+                  "P361": {
+                    "rows": [],
+                    "truncated": false
+                  },
+                  "P921": {
+                    "rows": [],
+                    "truncated": false
+                  }
+                },
+                "dump_file": "wikidata-20260922-all.json.bz2",
+                "indexed_languages": "fr,en,mul",
+                "statement_original": false
+              }
+            }
+          },
+          {
+            "requested": "Q50414774",
+            "terminal": "Q485027",
+            "state": "REDIRECT_OBSERVED",
+            "approval": "REVIEW_REQUIRED",
+            "api_page_state": "PAGE_RETURNED",
+            "v6": {
+              "status": "OBSERVED",
+              "result": "FOUND"
+            },
+            "compact": {
+              "status": "OBSERVED",
+              "result": {
+                "state": "FOUND",
+                "rows": [
+                  {
+                    "id": 485027,
+                    "wid": "Q485027",
+                    "kind": "item",
+                    "label_fr": "armure",
+                    "label_en": "body armor",
+                    "label_mul": null,
+                    "description_fr": "vêtement de protection conçu pour protéger le corps d'un combattant des coups de l'ennemi",
+                    "description_en": "protective clothing; armor worn on the body"
+                  }
+                ],
+                "aggregated_edges": {
+                  "P31": {
+                    "rows": [],
+                    "truncated": false
+                  },
+                  "P279": {
+                    "rows": [
+                      {
+                        "target_id": 1333024,
+                        "statement_count": 1,
+                        "best_rank": 1
+                      },
+                      {
+                        "target_id": 11886611,
+                        "statement_count": 1,
+                        "best_rank": 1
+                      },
+                      {
+                        "target_id": 14524031,
+                        "statement_count": 1,
+                        "best_rank": 1
+                      }
+                    ],
+                    "truncated": false
+                  },
+                  "P361": {
+                    "rows": [],
+                    "truncated": false
+                  },
+                  "P921": {
+                    "rows": [],
+                    "truncated": false
+                  }
+                },
+                "dump_file": "wikidata-20260922-all.json.bz2",
+                "indexed_languages": "fr,en,mul",
+                "statement_original": false
+              }
+            }
+          },
+          {
+            "requested": "Q1756525",
+            "terminal": "Q1047832",
+            "state": "REDIRECT_OBSERVED",
+            "approval": "REVIEW_REQUIRED",
+            "api_page_state": "PAGE_RETURNED",
+            "v6": {
+              "status": "OBSERVED",
+              "result": "FOUND"
+            },
+            "compact": {
+              "status": "OBSERVED",
+              "result": {
+                "state": "FOUND",
+                "rows": [
+                  {
+                    "id": 1047832,
+                    "wid": "Q1047832",
+                    "kind": "item",
+                    "label_fr": "réservoir",
+                    "label_en": "reservoir",
+                    "label_mul": null,
+                    "description_fr": null,
+                    "description_en": "storage container for fluids such as water, fuels, or gases"
+                  }
+                ],
+                "aggregated_edges": {
+                  "P31": {
+                    "rows": [],
+                    "truncated": false
+                  },
+                  "P279": {
+                    "rows": [
+                      {
+                        "target_id": 987767,
+                        "statement_count": 1,
+                        "best_rank": 1
+                      },
+                      {
+                        "target_id": 111366677,
+                        "statement_count": 1,
+                        "best_rank": 1
+                      },
+                      {
+                        "target_id": 111398534,
+                        "statement_count": 1,
+                        "best_rank": 1
+                      }
+                    ],
+                    "truncated": false
+                  },
+                  "P361": {
+                    "rows": [],
+                    "truncated": false
+                  },
+                  "P921": {
+                    "rows": [],
+                    "truncated": false
+                  }
+                },
+                "dump_file": "wikidata-20260922-all.json.bz2",
+                "indexed_languages": "fr,en,mul",
+                "statement_original": false
+              }
+            }
+          },
+          {
+            "requested": "Q67183571",
+            "terminal": "Q25635419",
+            "state": "REDIRECT_OBSERVED",
+            "approval": "REVIEW_REQUIRED",
+            "api_page_state": "PAGE_RETURNED",
+            "v6": {
+              "status": "OBSERVED",
+              "result": "FOUND"
+            },
+            "compact": {
+              "status": "OBSERVED",
+              "result": {
+                "state": "FOUND",
+                "rows": [
+                  {
+                    "id": 25635419,
+                    "wid": "Q25635419",
+                    "kind": "item",
+                    "label_fr": "terminal",
+                    "label_en": "terminal",
+                    "label_mul": null,
+                    "description_fr": null,
+                    "description_en": "transportation building, or station, which is usually built to act as a terminal point for airlines, a railway, a bus service, or another type of transportation"
+                  }
+                ],
+                "aggregated_edges": {
+                  "P31": {
+                    "rows": [],
+                    "truncated": false
+                  },
+                  "P279": {
+                    "rows": [
+                      {
+                        "target_id": 41176,
+                        "statement_count": 1,
+                        "best_rank": 1
+                      },
+                      {
+                        "target_id": 141162639,
+                        "statement_count": 1,
+                        "best_rank": 1
+                      }
+                    ],
+                    "truncated": false
+                  },
+                  "P361": {
+                    "rows": [
+                      {
+                        "target_id": 12819564,
+                        "statement_count": 1,
+                        "best_rank": 1
+                      }
+                    ],
+                    "truncated": false
+                  },
+                  "P921": {
+                    "rows": [],
+                    "truncated": false
+                  }
+                },
+                "dump_file": "wikidata-20260922-all.json.bz2",
+                "indexed_languages": "fr,en,mul",
+                "statement_original": false
+              }
+            }
+          },
+          {
+            "requested": "Q17087190",
+            "terminal": "Q3771516",
+            "state": "REDIRECT_OBSERVED",
+            "approval": "REVIEW_REQUIRED",
+            "api_page_state": "PAGE_RETURNED",
+            "v6": {
+              "status": "OBSERVED",
+              "result": "FOUND"
+            },
+            "compact": {
+              "status": "OBSERVED",
+              "result": {
+                "state": "FOUND",
+                "rows": [
+                  {
+                    "id": 3771516,
+                    "wid": "Q3771516",
+                    "kind": "item",
+                    "label_fr": "passerelle",
+                    "label_en": "walkway",
+                    "label_mul": null,
+                    "description_fr": "pont petit et simple, généralement réservé aux piétons",
+                    "description_en": "engineered surface or structure supporting pedestrian traffic"
+                  }
+                ],
+                "aggregated_edges": {
+                  "P31": {
+                    "rows": [],
+                    "truncated": false
+                  },
+                  "P279": {
+                    "rows": [
+                      {
+                        "target_id": 628179,
+                        "statement_count": 1,
+                        "best_rank": 1
+                      },
+                      {
+                        "target_id": 811979,
+                        "statement_count": 1,
+                        "best_rank": 1
+                      },
+                      {
+                        "target_id": 1068842,
+                        "statement_count": 1,
+                        "best_rank": 1
+                      },
+                      {
+                        "target_id": 3352369,
+                        "statement_count": 1,
+                        "best_rank": 1
+                      }
+                    ],
+                    "truncated": false
+                  },
+                  "P361": {
+                    "rows": [],
+                    "truncated": false
+                  },
+                  "P921": {
+                    "rows": [],
+                    "truncated": false
+                  }
+                },
+                "dump_file": "wikidata-20260922-all.json.bz2",
+                "indexed_languages": "fr,en,mul",
+                "statement_original": false
+              }
+            }
+          },
+          {
+            "requested": "Q2398560",
+            "terminal": "Q1511109",
+            "state": "REDIRECT_OBSERVED",
+            "approval": "REVIEW_REQUIRED",
+            "api_page_state": "PAGE_RETURNED",
+            "v6": {
+              "status": "OBSERVED",
+              "result": "FOUND"
+            },
+            "compact": {
+              "status": "OBSERVED",
+              "result": {
+                "state": "FOUND",
+                "rows": [
+                  {
+                    "id": 1511109,
+                    "wid": "Q1511109",
+                    "kind": "item",
+                    "label_fr": "mot fantôme",
+                    "label_en": "ghost word",
+                    "label_mul": null,
+                    "description_fr": "mot découlant d’une erreur lexicographique",
+                    "description_en": "word created by error in a dictionary or other authoritative work"
+                  }
+                ],
+                "aggregated_edges": {
+                  "P31": {
+                    "rows": [],
+                    "truncated": false
+                  },
+                  "P279": {
+                    "rows": [
+                      {
+                        "target_id": 8171,
+                        "statement_count": 1,
+                        "best_rank": 0
+                      },
+                      {
+                        "target_id": 184754,
+                        "statement_count": 1,
+                        "best_rank": 1
+                      },
+                      {
+                        "target_id": 6537711,
+                        "statement_count": 1,
+                        "best_rank": 1
+                      }
+                    ],
+                    "truncated": false
+                  },
+                  "P361": {
+                    "rows": [],
+                    "truncated": false
+                  },
+                  "P921": {
+                    "rows": [],
+                    "truncated": false
+                  }
+                },
+                "dump_file": "wikidata-20260922-all.json.bz2",
+                "indexed_languages": "fr,en,mul",
+                "statement_original": false
+              }
+            }
+          },
+          {
+            "requested": "Q3234422",
+            "terminal": "Q2104404",
+            "state": "REDIRECT_OBSERVED",
+            "approval": "REVIEW_REQUIRED",
+            "api_page_state": "PAGE_RETURNED",
+            "v6": {
+              "status": "OBSERVED",
+              "result": "FOUND"
+            },
+            "compact": {
+              "status": "OBSERVED",
+              "result": {
+                "state": "FOUND",
+                "rows": [
+                  {
+                    "id": 2104404,
+                    "wid": "Q2104404",
+                    "kind": "item",
+                    "label_fr": null,
+                    "label_en": "half-truth",
+                    "label_mul": null,
+                    "description_fr": null,
+                    "description_en": "deceptive statement that is only partly true"
+                  }
+                ],
+                "aggregated_edges": {
+                  "P31": {
+                    "rows": [],
+                    "truncated": false
+                  },
+                  "P279": {
+                    "rows": [
+                      {
+                        "target_id": 4925193,
+                        "statement_count": 1,
+                        "best_rank": 1
+                      }
+                    ],
+                    "truncated": false
+                  },
+                  "P361": {
+                    "rows": [],
+                    "truncated": false
+                  },
+                  "P921": {
+                    "rows": [],
+                    "truncated": false
+                  }
+                },
+                "dump_file": "wikidata-20260922-all.json.bz2",
+                "indexed_languages": "fr,en,mul",
+                "statement_original": false
+              }
+            }
+          },
+          {
+            "requested": "Q57982892",
+            "terminal": "Q19877481",
+            "state": "REDIRECT_OBSERVED",
+            "approval": "REVIEW_REQUIRED",
+            "api_page_state": "PAGE_RETURNED",
+            "v6": {
+              "status": "OBSERVED",
+              "result": "FOUND"
+            },
+            "compact": {
+              "status": "OBSERVED",
+              "result": {
+                "state": "FOUND",
+                "rows": [
+                  {
+                    "id": 19877481,
+                    "wid": "Q19877481",
+                    "kind": "item",
+                    "label_fr": "langues cahitiques",
+                    "label_en": "Cahitan",
+                    "label_mul": null,
+                    "description_fr": "famille de langues",
+                    "description_en": "Uto-Aztecan language branch of Mexico"
+                  }
+                ],
+                "aggregated_edges": {
+                  "P31": {
+                    "rows": [
+                      {
+                        "target_id": 25295,
+                        "statement_count": 1,
+                        "best_rank": 1
+                      },
+                      {
+                        "target_id": 34770,
+                        "statement_count": 1,
+                        "best_rank": 1
+                      }
+                    ],
+                    "truncated": false
+                  },
+                  "P279": {
+                    "rows": [
+                      {
+                        "target_id": 34073,
+                        "statement_count": 1,
+                        "best_rank": 1
+                      },
+                      {
+                        "target_id": 4245032,
+                        "statement_count": 1,
+                        "best_rank": 1
+                      }
+                    ],
+                    "truncated": false
+                  },
+                  "P361": {
+                    "rows": [],
+                    "truncated": false
+                  },
+                  "P921": {
+                    "rows": [],
+                    "truncated": false
+                  }
+                },
+                "dump_file": "wikidata-20260922-all.json.bz2",
+                "indexed_languages": "fr,en,mul",
+                "statement_original": false
+              }
+            }
+          },
+          {
+            "requested": "Q2101433",
+            "terminal": "Q1685165",
+            "state": "REDIRECT_OBSERVED",
+            "approval": "REVIEW_REQUIRED",
+            "api_page_state": "PAGE_RETURNED",
+            "v6": {
+              "status": "OBSERVED",
+              "result": "FOUND"
+            },
+            "compact": {
+              "status": "OBSERVED",
+              "result": {
+                "state": "FOUND",
+                "rows": [
+                  {
+                    "id": 1685165,
+                    "wid": "Q1685165",
+                    "kind": "item",
+                    "label_fr": "batteur d'armure",
+                    "label_en": "armourer",
+                    "label_mul": null,
+                    "description_fr": "personne qui fabrique des armures",
+                    "description_en": "person who makes personal armour, especially plate armour"
+                  }
+                ],
+                "aggregated_edges": {
+                  "P31": {
+                    "rows": [
+                      {
+                        "target_id": 28640,
+                        "statement_count": 1,
+                        "best_rank": 1
+                      },
+                      {
+                        "target_id": 12737077,
+                        "statement_count": 1,
+                        "best_rank": 1
+                      }
+                    ],
+                    "truncated": false
+                  },
+                  "P279": {
+                    "rows": [
+                      {
+                        "target_id": 1371796,
+                        "statement_count": 1,
+                        "best_rank": 1
+                      }
+                    ],
+                    "truncated": false
+                  },
+                  "P361": {
+                    "rows": [],
+                    "truncated": false
+                  },
+                  "P921": {
+                    "rows": [],
+                    "truncated": false
+                  }
+                },
+                "dump_file": "wikidata-20260922-all.json.bz2",
+                "indexed_languages": "fr,en,mul",
+                "statement_original": false
+              }
+            }
+          },
+          {
+            "requested": "Q10384150",
+            "terminal": "Q9304839",
+            "state": "REDIRECT_OBSERVED",
+            "approval": "REVIEW_REQUIRED",
+            "api_page_state": "PAGE_RETURNED",
+            "v6": {
+              "status": "OBSERVED",
+              "result": "FOUND"
+            },
+            "compact": {
+              "status": "OBSERVED",
+              "result": {
+                "state": "FOUND",
+                "rows": [
+                  {
+                    "id": 9304839,
+                    "wid": "Q9304839",
+                    "kind": "item",
+                    "label_fr": "transformiste",
+                    "label_en": "cross-dresser",
+                    "label_mul": null,
+                    "description_fr": "artiste qui pratique le transformisme",
+                    "description_en": "performance artist occupation"
+                  }
+                ],
+                "aggregated_edges": {
+                  "P31": {
+                    "rows": [
+                      {
+                        "target_id": 12737077,
+                        "statement_count": 1,
+                        "best_rank": 1
+                      }
+                    ],
+                    "truncated": false
+                  },
+                  "P279": {
+                    "rows": [
+                      {
+                        "target_id": 10774753,
+                        "statement_count": 1,
+                        "best_rank": 1
+                      }
+                    ],
+                    "truncated": false
+                  },
+                  "P361": {
+                    "rows": [],
+                    "truncated": false
+                  },
+                  "P921": {
+                    "rows": [],
+                    "truncated": false
+                  }
+                },
+                "dump_file": "wikidata-20260922-all.json.bz2",
+                "indexed_languages": "fr,en,mul",
+                "statement_original": false
+              }
+            }
+          },
+          {
+            "requested": "Q6901506",
+            "terminal": "Q1313618",
+            "state": "REDIRECT_OBSERVED",
+            "approval": "REVIEW_REQUIRED",
+            "api_page_state": "PAGE_RETURNED",
+            "v6": {
+              "status": "OBSERVED",
+              "result": "FOUND"
+            },
+            "compact": {
+              "status": "OBSERVED",
+              "result": {
+                "state": "FOUND",
+                "rows": [
+                  {
+                    "id": 1313618,
+                    "wid": "Q1313618",
+                    "kind": "item",
+                    "label_fr": "leucémie monocytaire",
+                    "label_en": "monocytic leukemia",
+                    "label_mul": null,
+                    "description_fr": null,
+                    "description_en": "type of myeloid leukemia characterized by a dominance of monocytes in the marrow"
+                  }
+                ],
+                "aggregated_edges": {
+                  "P31": {
+                    "rows": [
+                      {
+                        "target_id": 112193867,
+                        "statement_count": 1,
+                        "best_rank": 1
+                      }
+                    ],
+                    "truncated": false
+                  },
+                  "P279": {
+                    "rows": [
+                      {
+                        "target_id": 11688946,
+                        "statement_count": 1,
+                        "best_rank": 1
+                      }
+                    ],
+                    "truncated": false
+                  },
+                  "P361": {
+                    "rows": [],
+                    "truncated": false
+                  },
+                  "P921": {
+                    "rows": [],
+                    "truncated": false
+                  }
+                },
+                "dump_file": "wikidata-20260922-all.json.bz2",
+                "indexed_languages": "fr,en,mul",
+                "statement_original": false
+              }
+            }
+          }
+        ],
+        "publication_authorized": false
+      }
+    }
+  },
+  "status": "OBSERVATIONS_ONLY"
+}

@@ -44,7 +44,8 @@ def _check_handoff(data: dict, source: str) -> None:
 
 
 def _preindexed_layers(project, catalog: dict, registered: set[str],
-                       locales: set[str] | None = None) -> tuple[dict, list[dict]]:
+                       locales: set[str] | None = None, *,
+                       record_reader=dictionaries.layer_records) -> tuple[dict, list[dict]]:
     """Batched equivalent of Framework dictionaries.resolve() for audited layers.
 
     Same highest-priority rule, same requested-locale-first fallback order.
@@ -61,7 +62,7 @@ def _preindexed_layers(project, catalog: dict, registered: set[str],
         for layer in language['layers']:
             path = dictionaries.safe_file(root, layer['path'])
             count = 0
-            for record, _ in dictionaries.layer_records(path, layer['kind']):
+            for record, _ in record_reader(path, layer['kind']):
                 count += 1
                 kid = record['semantic_id']
                 if kid not in registered:

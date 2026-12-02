@@ -74,7 +74,7 @@ def load_authoring_project(root: str | Path) -> Project:
     return Project(manifest=manifest, **paths)
 
 
-def inspect(project: Project) -> dict:
+def inspect(project: Project, *, record_reader=ref.layer_records) -> dict:
     """Validate full semantic references, dictionary layers, and crosswalk integrity."""
     graph = ref.read_json(project.graph)
     registry = ref.read_json(project.registry)
@@ -82,7 +82,7 @@ def inspect(project: Project) -> dict:
     catalog = ref.read_json(project.catalog)
     refs = cov._references(graph, registry)
     ref.check_schema(crosswalk, 'kristal-external-crosswalk.schema.json')
-    audit = ref.audit(project.catalog, project.crosswalk, project.registry)
+    audit = ref.audit(project.catalog, project.crosswalk, project.registry, record_reader=record_reader)
     # Do not treat a stale or cross-namespace mapping as belonging to this project.
     known = {x['id']: x['kind'] for x in registry['identities']}
     for m in crosswalk['mappings']:

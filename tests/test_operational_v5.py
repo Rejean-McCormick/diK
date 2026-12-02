@@ -52,6 +52,27 @@ class OperationalV5(unittest.TestCase):
             self.assertEqual(r.batch()['counts']['de']['DISPLAY_ONLY_ENGLISH_FALLBACK'],1)
             with self.assertRaises(sqlite3.OperationalError): source.db.execute('DELETE FROM identity')
 
+    def test_list_provenance_all_evidence_and_conservative_restrictions(self):
+        cases = [
+            ([{'review_status':'provisional','display_only':False}, {'review_status':'provisional','evidence':'KS2'}], False, 'provisional'),
+            ([{'display_only':False,'review_status':'verified'}, {'display_only':True,'review_status':'provisional'}], True, None),
+            ([{'display_only':False}, {'kind':'historical_english_key_display'}], True, None),
+            ([{'display_only':False}, {'source':'english_gloss_v5221'}], True, None),
+            (['legacy evidence', {'review_status':'verified'}], True, None),
+            ([], True, None),
+        ]
+        for evidence, display, review in cases:
+            with self.subTest(evidence=evidence):
+                with contextlib.closing(sqlite3.connect(self.path)) as c:
+                    c.execute('UPDATE preferred SET provenance=? WHERE ns=? AND sid=? AND lang=?', (json.dumps(evidence), NS, 'KQ1001','de')); c.commit()
+                with OperationalDictionary(self.path) as source:
+                    r = ProjectResolver(self.project,None,['de'],semantic_ids=['KQ1001'],operational=source).resolve('KQ1001','de')
+                    self.assertEqual(r['provenance'], evidence)
+                    self.assertEqual(r['display_only'], display)
+                    self.assertEqual(r['review_status'], review)
+                    self.assertEqual(r['status'], 'DISPLAY_ONLY_LABEL' if display else 'OBSERVED_LABEL')
+                    self.assertFalse(r['publication_authorized'])
+
     def test_structured_and_mapping(self):
         with contextlib.closing(sqlite3.connect(self.path)) as c:
             c.execute('INSERT INTO structured_value_v5222 VALUES (?,?,?,?,?)',(NS,'KQ1002','number','quantity','{}'))

@@ -171,7 +171,15 @@ class ProjectResolver:
     def __init__(self, project, collection, locales, *, semantic_ids=None, allow_mul=False, operational=None):
         from .operations import inspect, DiKError
         from .scan14 import _preindexed_layers
-        self.checked = inspect(project)
+        from .legacy_lexical_reader import LegacyWikidataReader
+        reader = LegacyWikidataReader()
+        self.checked = inspect(project, record_reader=reader)
+        self.legacy_aliases_omitted = reader.missing_aliases
+        self.excluded_structured_fields = reader.excluded
+        self.excluded_by_id = {}
+        for observation in self.excluded_structured_fields:
+            observation['path'] = Path(observation['path']).relative_to(project.catalog.resolve().parent).as_posix()
+            self.excluded_by_id.setdefault(observation['record']['semantic_id'], []).append(observation)
         self.collection = collection
         self.allow_mul = allow_mul
         self.namespace = self.checked['namespace_id']
@@ -195,7 +203,8 @@ class ProjectResolver:
         self.codes = {locale: _ordered_codes(locale, variants.get(locale, ()),
                       allow_mul or 'mul' in variants.get(locale, ())) for locale in self.locales}
         needed = {code for codes in self.codes.values() for code in codes}
-        self.by_locale, _ = _preindexed_layers(project, cat, self.id_set, locales=needed)
+        self.by_locale, _ = _preindexed_layers(project, cat, self.id_set, locales=needed,
+                                                record_reader=reader.resolution_records)
         self.identity_cache = {}
         self.operational = operational
         self.hint_cache = {}
@@ -219,6 +228,8 @@ class ProjectResolver:
                 'mapping_review': mapping['review'] if mapping else None,
                 'effective_locale': None, 'term': None, 'italic': False,
                 'publication_authorized': False, 'observations': {}}
+        if semantic_id in self.excluded_by_id:
+            base['unreviewed_structured_field_excluded'] = True
         identity_state = ('NO_ACCEPTED_WIKIDATA_MAPPING' if not external else
                           'RESOURCE_NOT_CONFIGURED' if collection is None else 'NOT_QUERIED')
         base['mirror_identity_state'] = identity_state
@@ -290,6 +301,9 @@ class ProjectResolver:
                 'catalog_sha256': self.checked['catalog_sha256'], 'identities': len(self.ids),
                 'locales': self.locales, 'coverage_scope': ('KRISTAL_CATALOG_AND_OPERATIONAL_V5_AND_OPTIONAL_ALPHA7' if self.operational
                                    else 'KRISTAL_CATALOG_AND_OPTIONAL_ALPHA7_ONLY'),
+                'legacy_wikidata_aliases_omitted': self.legacy_aliases_omitted,
+                'legacy_unreviewed_structured_fields_excluded': self.excluded_structured_fields,
+                'catalog_review_status': ('PARTIAL_UNREVIEWED_FIELDS_EXCLUDED' if self.excluded_structured_fields else 'NO_SUCH_EXCLUSIONS'),
                 'mirror_configured': self.collection is not None,
                 'operational_v5_included': self.operational is not None,
                 'operational_v5_version': self.operational.version if self.operational else None,
