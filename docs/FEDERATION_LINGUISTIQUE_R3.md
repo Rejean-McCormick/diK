@@ -41,3 +41,8 @@ Chaque exécution crée un nouveau dossier `reports/federation-r3/<run>` et, sur
 ## Validation de développement
 
 Tests ciblés sous Linux (65 réussis avant emballage), dont fixtures de L/S/F et Harvester, et régression R1/R2/pivot. Tests complémentaires sur les vrais snapshots CILI/OMW/GF : i89760 / PWN30 10057714-n / PWN31 10077522-n ; trois observations WOLF en français, deux fonctions GF abstraites. Une linéarisation française « ingénieur » est marquée `unchecked`. Ce constat ne valide ni traduction ni équivalence. L'exécution réelle Windows et les données locales complètes restent à vérifier.
+
+
+## État constaté — 2 décembre 2026
+
+Rapport réel reçu : sept sections OBSERVED, 1 244 Q contextualisés, 730 fiches OEWN. UniMorph accessible via Harvester mais aucune ligne pour pomme. Le lexème natif L15282 et P5137 vers Q89 sont observés. 117 ILI toujours non résolus; pas d’exécution GF. Voir [synthèse R1–R5](FEDERATION_LINGUISTIQUE_R1_R5.md) et [bilan courant](ETAT_OPERATIONNEL_2026-12-02.md).

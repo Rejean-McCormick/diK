@@ -87,3 +87,8 @@ la distinction entre preuve source et décision sémantique. Lire ce document
 avec `docs/ai/START_HERE.md`, `docs/CAPITALISATION_LINGUISTIQUE_R4.md` et
 `docs/FEDERATION_LINGUISTIQUE_R3.md`. START_HERE non remplacé pour éviter un
 conflit avec le chantier de production en parallèle.
+
+
+## État constaté — 2 décembre 2026
+
+Installation (4 fichiers) et construction Windows terminées selon console. Index `%LOCALAPPDATA%/Kristal/diK/federation-r5/r5-d1334fa30486429299d5375b`, rapport `DIK_QUALIFICATION_R5_20261202_165546_7ba99586_RAPPORT.zip` non encore transmis. Les statistiques exactes et l’intégrité finale ne sont pas contrôlées indépendamment. Consulter par QID ou lots; R6 reste à développer. Voir [synthèse R1–R5](FEDERATION_LINGUISTIQUE_R1_R5.md) et [bilan courant](ETAT_OPERATIONNEL_2026-12-02.md).

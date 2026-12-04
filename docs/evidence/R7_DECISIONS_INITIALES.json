@@ -1,0 +1,291 @@
+{
+  "generation": {
+    "source_sha1": "c5bfd59f16c6cdf906ead1190d99729108e961be",
+    "r4_index_sha256": "d1334fa30486429299d5375b63c0039ce5363a0e784353af9856d9b1bc994c81",
+    "r5_index_sha256": "d1ec1c50383dbfbdbb72c726e753b196478e49fbaeaebf50d558d55504833fdc",
+    "index_sha256": "3ea0461a6b02f98e1f05b449503120d5c674f9d946f361c08a6bde9b3f42a7ff"
+  },
+  "source_evidence": {
+    "r3_report_sha256": "af5230602ac00e14adbd7ead454d7393bb25a50f19dd660f46c30b52247db890",
+    "v6": {
+      "status": "OBSERVED",
+      "result": {
+        "namespace_id": "wikidata",
+        "external_id": "Q1373245",
+        "source_sha1": "c5bfd59f16c6cdf906ead1190d99729108e961be",
+        "identity_state": "FOUND",
+        "requested_locale": "fr",
+        "requested_code_state": "COMPILED",
+        "effective_locale": "fr",
+        "term": "conducteur de train",
+        "italic": false,
+        "source_kind": "WIKIDATA_V6_MIRROR",
+        "publication_authorized": false,
+        "rights_status": "NOT_REVIEWED_FOR_PUBLICATION",
+        "status": "OBSERVED_LABEL",
+        "revision": 2548194102,
+        "datatype": null,
+        "observations": {
+          "fr": {
+            "label": "conducteur de train",
+            "aliases": [],
+            "description": "agent assurant la conduite d'un train",
+            "state": "LABEL_FOUND"
+          }
+        },
+        "mode": "EXACT"
+      }
+    },
+    "compact": {
+      "status": "OBSERVED",
+      "result": {
+        "state": "FOUND",
+        "rows": [
+          {
+            "id": 1373245,
+            "wid": "Q1373245",
+            "kind": "item",
+            "label_fr": "conducteur de train",
+            "label_en": "train driver",
+            "label_mul": null,
+            "description_fr": "agent assurant la conduite d'un train",
+            "description_en": "person who operates a train on a railroad or railway"
+          }
+        ],
+        "aggregated_edges": {
+          "P31": {
+            "rows": [
+              {
+                "target_id": 28640,
+                "statement_count": 1,
+                "best_rank": 1
+              }
+            ],
+            "truncated": false
+          },
+          "P279": {
+            "rows": [
+              {
+                "target_id": 7063944,
+                "statement_count": 1,
+                "best_rank": 1
+              },
+              {
+                "target_id": 23640580,
+                "statement_count": 1,
+                "best_rank": 1
+              },
+              {
+                "target_id": 48961201,
+                "statement_count": 1,
+                "best_rank": 1
+              }
+            ],
+            "truncated": false
+          },
+          "P361": {
+            "rows": [],
+            "truncated": false
+          },
+          "P921": {
+            "rows": [],
+            "truncated": false
+          }
+        },
+        "dump_file": "wikidata-20260922-all.json.bz2",
+        "indexed_languages": "fr,en,mul",
+        "statement_original": false
+      }
+    },
+    "oewn_cili_links": [
+      {
+        "ili": "i89760",
+        "qid": "Q1373245",
+        "status": "REVIEW_REQUIRED",
+        "issues": [],
+        "semantic_equivalence_approved": false,
+        "publication_authorized": false,
+        "evidence": [
+          {
+            "source_row_index": 7142,
+            "source_generation": "CYGNET",
+            "original": {
+              "qid": "Q2775569",
+              "ili": "i89760",
+              "oewn_synset": "10077522-n",
+              "path": "src/yaml/noun.person.yaml",
+              "blob_sha256": "14daccfaae22a72e2cb85d2fbbedf5d9671e8694c9b2f93bb65f7ccbb4291fdf",
+              "cygnet_rowids": [
+                89760
+              ],
+              "wikidata_identity_state": "IDENTITY_NOT_FOUND",
+              "status": "BLOCKED_FOR_REVIEW",
+              "issues": [
+                "IDENTITY_NOT_FOUND"
+              ],
+              "publication_authorized": false,
+              "pwn_offsets": {
+                "30": [
+                  "10057714-n"
+                ],
+                "31": [
+                  "10077522-n"
+                ]
+              }
+            },
+            "identity_correction": {
+              "old_qid": "Q2775569",
+              "canonical_qid": "Q1373245",
+              "basis": "WIKIDATA_ACTION_API_REDIRECT",
+              "api_sha256": "0aeedc7716f12f71a14a11ba047b3c752307dda895a3cbb634ce43fec1a364da",
+              "observed_at_utc": "2026-12-02T00:25:31.790707+00:00"
+            }
+          }
+        ]
+      }
+    ],
+    "omw": {
+      "language": "fr",
+      "omw_export_commit": "406bf83b3c507a3d1f26e88252d5d66893fd36bf",
+      "packages": [
+        {
+          "package": "omw-fr",
+          "state": "OBSERVED",
+          "source": "wns/fra/wn-data-fra.tab",
+          "sha256": "6effab15723bbb482f2922d42eb1db37c8586984ce7735ebfe0a096000b69f86",
+          "license_declaration": "http://www.cecill.info/licenses/Licence_CeCILL-C_V1-en.html",
+          "citation": "Benoit Sagot and Darla Fišer. 2008. Building a free French wordnet from multilingual resources, *E.L.R.A. (ELRA) (ed.), Proceedings of the Sixth International Language Resources and Evaluation (LREC 2008)*. Marrakech, Morocco.",
+          "match_count": 3,
+          "rows": [
+            {
+              "pwn30": "10057714-n",
+              "ili_candidates": [
+                "i89760"
+              ],
+              "field": "fra:lemma",
+              "values": [
+                "Conducteur de train"
+              ],
+              "line": 78143,
+              "publication_authorized": false,
+              "semantic_equivalence_approved": false,
+              "rights_status": "NOT_REVIEWED"
+            },
+            {
+              "pwn30": "10057714-n",
+              "ili_candidates": [
+                "i89760"
+              ],
+              "field": "fra:lemma",
+              "values": [
+                "conducteur de train"
+              ],
+              "line": 78144,
+              "publication_authorized": false,
+              "semantic_equivalence_approved": false,
+              "rights_status": "NOT_REVIEWED"
+            },
+            {
+              "pwn30": "10057714-n",
+              "ili_candidates": [
+                "i89760"
+              ],
+              "field": "fra:lemma",
+              "values": [
+                "ingénieur"
+              ],
+              "line": 78145,
+              "publication_authorized": false,
+              "semantic_equivalence_approved": false,
+              "rights_status": "NOT_REVIEWED"
+            }
+          ],
+          "truncated": false
+        }
+      ],
+      "scope": "PWN30_VERSIONED_OMW_PACKAGES_ONLY",
+      "publication_authorized": false,
+      "semantic_equivalence_approved": false,
+      "rights_status": "NOT_REVIEWED"
+    },
+    "gf": {
+      "abstract_sha256": "a94dc242ddbb133bb078825a5d74843b8dfcc1be4083e600357777d3d37956fd",
+      "version_evidence_sha256": "68d355663a7bb486659e24794295f2480337a5968d79b2cde628204462e25855",
+      "abstract_matches": [
+        {
+          "function": "engine_driver_N",
+          "gf_category": "N",
+          "pwn31": "10077522-n",
+          "ili_candidates": [
+            "i89760"
+          ],
+          "line": 33293,
+          "declaration": "fun engine_driver_N : N ;          -- 10077522-n\t[transport] the operator of a railway locomotive",
+          "publication_authorized": false,
+          "semantic_equivalence_approved": false,
+          "rights_status": "NOT_REVIEWED"
+        },
+        {
+          "function": "engineer_2_N",
+          "gf_category": "N",
+          "pwn31": "10077522-n",
+          "ili_candidates": [
+            "i89760"
+          ],
+          "line": 33296,
+          "declaration": "fun engineer_2_N : N ;             -- 10077522-n\t[transport] the operator of a railway locomotive",
+          "publication_authorized": false,
+          "semantic_equivalence_approved": false,
+          "rights_status": "NOT_REVIEWED"
+        }
+      ],
+      "match_count": 2,
+      "truncated": false,
+      "concrete": {
+        "file": "WordNetFre.gf",
+        "sha256": "26cfcfad736c7696ed65fdb71b3588541fc8c1be15ca563f96b18445b55b1882",
+        "lines": [
+          {
+            "function": "engine_driver_N",
+            "line": 33317,
+            "first_line_only": "lin engine_driver_N = mkN \"ingénieur\" \"ingénieurs\" masculine ; --unchecked",
+            "complete_linearization": false,
+            "unchecked_marker": true
+          },
+          {
+            "function": "engineer_2_N",
+            "line": 33320,
+            "first_line_only": "lin engineer_2_N = mkN \"ingénieur\" \"ingénieurs\" masculine ;",
+            "complete_linearization": false,
+            "unchecked_marker": false
+          }
+        ],
+        "state": "SOURCE_DECLARATIONS_ONLY"
+      },
+      "language": "fr",
+      "scope": "GF_SOURCE_NOT_EXECUTED",
+      "publication_authorized": false,
+      "semantic_equivalence_approved": false,
+      "rights_status": "NOT_REVIEWED"
+    }
+  },
+  "decisions": [
+    {
+      "qid": "Q1373245",
+      "locale": "fr",
+      "value": "conducteur de train",
+      "ili": "i89760",
+      "decision": "APPROVE",
+      "reason": "Le libellé français V6 et la description correspondent précisément à la conduite d’un train; les preuves OEWN et OMW concordent. Admission terminologique interne pour ce concept seulement."
+    },
+    {
+      "qid": "Q1373245",
+      "locale": "fr",
+      "value": "ingénieur",
+      "ili": "i89760",
+      "decision": "REJECT",
+      "reason": "Le terme français ingénieur ne désigne pas normalement la profession de conducteur de train. La polysémie de l’anglais engineer ne justifie pas cette équivalence. Rejet de cette proposition externe pour ce QID, sans invalider le sens ailleurs."
+    }
+  ],
+  "oewn_commit": "9b6aca775ae10ad3d2dc9956e8ad42a4ce1e076b"
+}

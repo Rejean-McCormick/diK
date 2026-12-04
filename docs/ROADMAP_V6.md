@@ -1,19 +1,18 @@
-# diK V6 — Feuille de route courante (1 décembre 2026)
+# diK V6 — Feuille de route courante (2 décembre 2026)
 
 | Priorité | État | Travail / critère de sortie |
 |---|---|---|
-| P0 | Terminé par rapport | Extraction Q/P, réserve toutes langues, profil 80; ne pas répéter |
-| P0 | Outil installé, résultat attendu | `proteger_alpha7.py --mode both` : copie vérifiée réserve et catalogues, audit 83 SQLite; recevoir rapport, traiter anomalies sans toucher aux originaux |
-| P0 | Code présent, qualification locale ouverte | Exercer `world v6-lookup`, `dictionaries resolve` et `resolve-batch` avec V6 + V5.24 réels; échantillons Q/P, namespace, replis, absence vs erreur, structured/display-only, provenance. Ne pas redévelopper les lecteurs |
-| P1 | À faire | Consultation commune en lecture seule réutilisant ces résolveurs, tests consommateurs et droits |
-| P1 | À faire | Cygnet/CILI/OMW : lire sources en place, gérer orphelins et droits; qualifier English WordNet et ses mappings versionnés Wikidata; aucun exactMatch sur le mot |
-| P1 | À faire | Fédérer V5.7/V5.8 et EncyKlopedia en observations sourcées; réutiliser adaptateurs natifs |
-| P1 | À faire | Tester restauration sur volume distinct; copie indépendante supplémentaire pour la réserve si possible |
-| P2 | À faire | Wikidata L/S/F, GF et UniMorph, avec transferts existants et RuntimeSets qualifiés; pas de substitution de Q/P aux lexèmes |
-| P2 | À qualifier | Acquisition PanLex/UKC/Permutans seulement après inventaire ciblé et droits; pas de relance des extracteurs Kaikki/UniMorph déjà acquis |
-| P2 | À mesurer | Réduire coût SQLite (schéma/index/compression, débit de requête), mesurer sur une langue en copie; pas de nouveau parcours du dump |
-| P3 | À faire | Enrichir les lacunes et ambiguïtés réelles via ChatGPT, revue propriétaire, jamais publication automatique |
+| P0 | Terminé par rapport | Q/P alpha7, réserve 637 codes, profil 80; ne pas répéter |
+| P0 | Outil installé, reçu attendu | Protection alpha7 : copie réserve/catalogues, audit physique 83 SQLite; restauration sur volume distinct à tester |
+| P0 | Lecteurs exercés, rapport PARTIAL | Sondages V6/V5.24 OK; corriger/reprendre les parcours Lexical14 seulement dans le chantier production; dernières preuves Windows attendues |
+| P0 | R1–R3 validés dans leur périmètre | Fédération locale, pivot API, alignement R2 et consultation linguistique; lecteur original Q/P indisponible lors du test; UniMorph sans résultat pour pomme |
+| P0 | R4/R5 construits selon console | Récupérer reçu R5 contenant R4; contrôler compteurs, tailles, SHA et états, sans reconstruire |
+| P1 | R6 à développer | Consolider à la demande les offres V6, V5.24, V5.7/V5.8, R4/R5, Cygnet, OMW, Harvester, UniMorph, GF; distinguer formes/sens/libellés/replis et preuve, absence et erreur; regrouper sans perdre provenance |
+| P1 | À qualifier | 613 groupes CILI multiples dont contexte taxonomique; 117 ILI absents; droits par source; preuves natives P5137 ≠ traduction approuvée; pas de fusion automatique |
+| P1 | À réaliser | Contrat d'admission et consommation explicite des enrichissements avec tests consommateurs; réutiliser les contrats propriétaires, coordonner la production des Kristals |
+| P2 | À réaliser | Mesurer les vraies lacunes par demandes et profils, compléter par ChatGPT avec preuve et revue, sans écraser les sources |
+| P2 | Vue R4 disponible, non qualifiée Windows | Unifier l'interface par intentions, progression non bloquante, pas de fenêtres console clignotantes; ne pas créer une UI par script |
+| P2 | À qualifier seulement si besoin réel | PanLex/UKC/Permutans, versions GF et licences; ne pas relancer les acquisitions existantes |
+| P3 | À mesurer | Optimiser stockage, index et débit sur mesures; ajout des 555 codes depuis réserve si besoin |
 
-Les 555 codes non matérialisés restent disponibles; ne pas les compiler par défaut. Pour une nouvelle version Wikidata, concevoir un diff/version isolée et qualifier l'acquisition avant remplacement. C0 est l'autorité des applications DocServer, pas la liste des références linguistiques; déclarer le compilateur hors Git via le mécanisme officiel C0, ne pas inventer de liste parallèle. Les exports de reprise doivent contenir les documents courants et preuves compactes, pas les grandes bases.
-
-Les priorités ci-dessus organisent le travail; ne constituent pas des décisions d'admission ou de publication. Voir [registre technique](CODE_A_METTRE_A_JOUR_MULTILINGUE.md) et [contrats](../AGENTS.md).
+R6 doit livrer des résultats utilisables, pas seulement de nouveaux diagnostics. Pas de nouvelle compilation par défaut. R1–R5 sont des jalons candidats, distincts de la reprise Lexical14 et de la protection alpha7. Voir [état actuel](ETAT_OPERATIONNEL_2026-12-02.md), [synthèse](FEDERATION_LINGUISTIQUE_R1_R5.md), [contrats](../AGENTS.md). Pour une nouvelle génération Wikidata, diff/version isolée et qualification avant remplacement. C0 reste l'autorité du périmètre DocServer. Aucune admission ou publication automatique.

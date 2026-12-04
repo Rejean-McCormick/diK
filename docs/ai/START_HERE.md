@@ -1,48 +1,37 @@
 # diK — START HERE / Reprise courante
 
-**État au 1 décembre 2026**, basé sur `znapshot_diK_12011403.zip`, le rapport final alpha7 et le rapport d'installation R2. Cette page est la porte d'entrée unique du contexte courant, non un nouveau contrat normatif. Les règles propriétaires, Framework pins et locks prévalent.
+**État au 2 décembre 2026 (snapshot `znapshot_diK_12021747.zip`, 17 h 47 locale).** Point d'entrée unique, non normatif. Les contrats propriétaires, Framework pins et locks prévalent. Distribution Python `1.0.0a16`; données `6.0-alpha7`; R1–R5 sont des jalons de fédération linguistique, non de nouvelles versions de distribution.
 
-## Situation à retenir avant toute intervention
+## Situation à retenir
 
-- diK est un dictionnaire sémantique universel local, indépendant des Kristals et des langues. Wikidata Q/P est son socle lexical; les KQ/KP des graphes restent namespacés et autorisés. Le numéro peut correspondre dans l'espace réservé; aucune fusion ni réécriture d'identités historiques. L/S/F distincts.
-- Alpha7 a terminé : 121 780 373 Q/P, 637 codes en réserve, 80 langues + `nb` et `mul` compilées, 83 fichiers avec registre. Réserve 29,74 Go, SQLite 163,84 Go (décimal). 3,81 milliards de lignes entité/langue en réserve, pas de mots uniques. Aucune relance du dump pour ajouter une langue de cette génération.
-- Les profils sont 6, 14, 80, Toutes et sélection libre; pas de nom d'application. Une base par code, registre commun, réserve permanente. Les 555 codes non compilés sont disponibles. La langue demandée est première, `no` peut utiliser `nb`, `nn` distinct, `mul` si applicable, anglais en italique en repli (jamais une traduction locale). Les valeurs structurées et display-only sont distinguées.
-- Le package Python est `1.0.0a16` dans ce snapshot; génération de données `6.0-alpha7`. Les lecteurs `wikidata_v6.py`, `operational_v5.py` et le résolveur collectif existent. Les tests documentés sont ciblés; la qualification sur les bases réelles Windows reste ouverte.
-- Protection R2 installée (8 fichiers). Aucun rapport d'exécution backup/audit reçu. Fermer le compilateur avant protection. Ne pas annoncer sauvegarde ou intégrité globale sans reçu. C: atelier transactionnel, W: réserve et fichiers fermés, D: sources et destination de sauvegarde (déconnexions historiques).
-- Cygnet acquis et audité (50 codes); ses références de provenance orphelines et droits individuels doivent être traités. English WordNet cloné; mappings à vérifier sur la révision locale. Pas de nouvelle extraction ou téléchargement massif si une ressource existe déjà.
+- Socle Wikidata Q/P du 22 septembre 2026 : 121 780 373 identités, 637 codes en réserve, 80 langues + `nb` et `mul` compilées, 83 SQLite avec registre. 29,74 Go de flux de réserve, 163,84 Go SQLite (décimal). Ne pas relire le dump pour ajouter une langue; 555 codes restent matérialisables à partir de la réserve.
+- Les KQ/KP sont namespacés; Q/P référence externe, L/S/F, CILI, WordNet et GF gardent leur identité native. Alignement canonique externe ≠ fusion KQ/KP. Priorités linguistiques et modes de repli du résolveur restent inchangés.
+- Lecteurs V6/V5.24 exercés sur Windows : sondages V6 et V5 OK; rapport global du 1er décembre `PARTIAL` (deux parcours historiques en erreur). Les correctifs Lexical14 existent, leur dernière campagne Windows n'est pas attestée dans ce dossier. Ne pas confondre le R2 de reprise Lexical14, le lot de protection alpha7 et l'alignement canonique R2.
+- R1 : 49 ressources présentes (métadonnées), fédération locale. Pivot : consultation locale et API Wikidata explicite. R2 : 13 875 couples CILI–QID candidats vérifiés, 13 887 preuves, 16 corrections, 12 doublons regroupés, zéro divergence des index. R3 : accès aux lexèmes natifs L/S/F, OMW, GF et Harvester; 613 groupes multiples et 117 ILI absents restent à qualifier.
+- R4 et R5 construits avec succès apparent sur Windows (journaux console). R4 indexe les lexèmes, formes, sens, P5137 et observations Cygnet; R5 classe les attestations natives et les conflits. Les compteurs exacts des deux générations et leurs reçus ne sont pas encore transmis. Aucune admission sémantique ou éditoriale automatique, ni modification des sources ni raccordement implicite au résolveur de production.
+- Protection alpha7 : outil installé, rapport de sauvegarde/audit physique non reçu. Ne pas affirmer que la sauvegarde est terminée. Le lecteur du dump original Q/P compressé reste indisponible lors du test pivot; ne pas relancer une décompression massive pour le contourner.
 
 ## Ordre de lecture
 
-1. [AGENTS](../../AGENTS.md), [contrats propriétaires](../../spec/diK-1.0/AGENTS.md), [FRAMEWORK-PIN](../../FRAMEWORK-PIN.md) : impératifs, namespace, preuves et autorité.
-2. [État opérationnel](../ETAT_OPERATIONNEL_2026-12-01.md) et [rapport détaillé](../evidence/alpha7-20261201-summary.json) : chiffres et fichiers réellement déclarés.
-3. [Architecture cible](../ARCHITECTURE_CIBLE_V6.md) et [architecture multilingue](../MULTILINGUE_ARCHITECTURE.md) : vision et frontières.
-4. [Patrimoine courant](../inventory/PATRIMOINE_LOCAL_DIK_2026-12-01.md) et [étude des références](REFERENCES_EXTERNES_2026-11-30.md) : chemins, versions, droits, provenance, limites.
-5. [Lecteurs V6 et V5.24](../LECTURE_ALPHA7_DIK.md), [registre de travaux](../CODE_A_METTRE_A_JOUR_MULTILINGUE.md), [roadmap courante](../ROADMAP_V6.md) : reprendre le code existant.
+1. [AGENTS](../../AGENTS.md), [contrats propriétaires](../../spec/diK-1.0/AGENTS.md), [FRAMEWORK-PIN](../../FRAMEWORK-PIN.md).
+2. [Bilan courant du 2 décembre](../ETAT_OPERATIONNEL_2026-12-02.md), [synthèse R1–R5](../FEDERATION_LINGUISTIQUE_R1_R5.md), [synthèse des preuves de reprise](../evidence/etat-r1-r5-20261202.json) (synthèse de rapports réels et journaux, pas un test synthétique).
+3. [Architecture cible](../ARCHITECTURE_CIBLE_V6.md), [architecture multilingue](../MULTILINGUE_ARCHITECTURE.md), [patrimoine historique alpha7](../inventory/PATRIMOINE_LOCAL_DIK_2026-12-01.md), [références externes](REFERENCES_EXTERNES_2026-11-30.md).
+4. [Roadmap courante](../ROADMAP_V6.md), [registre des travaux](../CODE_A_METTRE_A_JOUR_MULTILINGUE.md), [lecteurs](../LECTURE_ALPHA7_DIK.md), [reprise Lexical14](../QUALIFICATION_COMPAT_LEXICAL14_R2_2026-12-01.md).
 
-## Première intervention utile
+## Première intervention utile : exploiter R5, pas reconstruire
 
-Si aucun rapport de protection n'est disponible, lancer après fermeture du compilateur (une seule instance) :
-
-```powershell
-py -3 -B "C:\mycode\diK\Compilateur_Wikidata_V6\proteger_alpha7.py" --mode both
-```
-
-Puis qualifier la lecture réelle, sans modifier les bases :
+Les index sont déjà construits. Récupérer `Downloads\DIK_QUALIFICATION_R5_20261202_165546_7ba99586_RAPPORT.zip` pour lire les statistiques R4/R5. Si ce rapport est perdu, lire les reçus `report.json` locaux, ou exécuter explicitement `--verify --export` (relecture complète des SHA-256, pas reconstruction).
 
 ```powershell
-$env:PYTHONPATH = 'C:\mycode\diK\diK\src'
-$V6 = 'W:\diK\wikidata-base-v6-alpha7\sha1-c5bfd59f16c6cdf906ead1190d99729108e961be'
-py -3 -m dik world v6-lookup --collection $V6 --id Q5 Q2 P31 --locale fr en es it fi de
+py -3 -B "C:\mycode\diK\diK\scripts\qualifier_dik_r5.py" --qid Q89 Q1373245 --lang fr --export
+py -3 -B "C:\mycode\diK\diK\scripts\qualifier_dik_r5.py" --review-batch --lang fr --limit 100
+pyw -3 "C:\mycode\diK\diK\scripts\consulter_dik_r4.pyw"
 ```
 
-Pour les KQ/KP, utiliser les profils d'authoring ou manifests projet explicites et `dictionaries resolve-batch --v5-db ... --v6-collection ...` selon [la recette native](../LECTURE_ALPHA7_DIK.md). Ne jamais traiter un Q/P externe comme KQ/KP sans contrat/mapping accepté.
+La fenêtre R4 est une vue locale de l'index, non une interface définitive ni une preuve de fonctionnement Windows. Les acquisitions Wikidata restent explicites dans le pivot; aucun réseau implicite. Le prochain chantier est R6 : consolider les offres multisources pour les demandes réelles, qualifier droits/sens/formes et isoler les véritables lacunes. Réutiliser R5 et les lecteurs existants avant d'ajouter une couche ou une base.
 
-## Continuité
+## Continuité et frontières
 
-Mettre à jour l'état opérationnel, les preuves et la roadmap après chaque jalon; faire pointer START_HERE et AGENTS vers le dernier état. Les ADR, specs, preuves, anciens plans et locks sont historiques ou normatifs selon leur statut; ne pas les réécrire pour faire disparaître un écart. Les anciens points d'entrée sont des redirections; leurs copies exactes sont dans `archive/2026-12-01/`. DocServer lit C0 et exporte les dépôts déclarés; les projets tiers sont des références, pas des applications kOA. Ne pas transmettre de secrets ou données privées.
+Le chantier production des 127 Kristals et Lexical14 est distinct. Garder ses profils, catalogues et résultats existants; ne pas annoncer 127 productions achevées, ni modifier les résolveurs ou les contrats propriétaires sans coordination. R1–R5 sont des couches privées candidates; pas d'activation automatique des correspondances, de publication, de LLM local ou de fusion de KQ/KP. Distinguer données observées, décisions de revue, droits, replis et réalisation grammaticale. C0 définit le périmètre des applications DocServer; références externes hors catalogue applicatif. Les grandes bases restent locales; transmettre rapports compacts et snapshots filtrés.
 
-Aucune opération réseau implicite, aucun LLM local, aucune publication automatique. Distinguer rapport utilisateur, code observé, tests synthétiques et qualification réelle. Livrer des overlays vérifiés avec sauvegardes, commande PS7 et limites explicites.
-
-## Qualification des lecteurs sur Windows
-
-Le protocole [QUALIFICATION_LECTEURS_V6](../QUALIFICATION_LECTEURS_V6.md) et `scripts/qualifier_lecteurs_v6.py` exercent les lecteurs existants sans mutation ni reconstruction. Rapport d'exécution réelle attendu; ne pas assimiler cette qualification par sondage à l'audit physique ni annoncer une couverture exhaustive des langues. Les agrégats de trois parcours sur des Kristals permettent de mesurer l'apport V6 et V5.24 avant toute interface de consommation ou extension fédérée.
+Les anciens guides datés et ADR conservent leur portée historique/normative. Le présent point d'entrée supersède leur ordre de travail, pas leurs preuves. Enregistrer les résultats après chaque jalon; éviter diagnostics et reconstructions redondants. Pour la protection physique, consulter le [bilan alpha7](../ETAT_OPERATIONNEL_2026-12-01.md) et n'exécuter l'outil qu'en l'absence de reçu et sur sources stables.

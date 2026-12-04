@@ -1,6 +1,8 @@
 # diK — Guide maître : identités, sources locales, 14 langues
 
-> **État de référence — 1 décembre 2026 :** [reprise courante](ai/START_HERE.md). Réserve alpha7 complète (637 codes), profil 80 compilé (83 fichiers avec registre). Ne pas relancer le dump. Protection physique à confirmer; lecteurs V6 et V5.24 implémentés, qualification Windows à poursuivre. Les contrats propriétaires et preuves historiques restent inchangés.
+> **État de référence — 2 décembre 2026 :** [reprise courante](ai/START_HERE.md). Alpha7 (637 codes en réserve, profil 80 compilé) et fédération R1–R5 en place. R4/R5 construits sur Windows; totaux définitifs à recevoir. Ne pas recompiler. Les observations candidates ne sont pas des admissions; protection physique et intégration production restent des gates distincts.
+
+> **Fédération R1–R5 :** [synthèse opérationnelle](FEDERATION_LINGUISTIQUE_R1_R5.md) · [bilan courant](ETAT_OPERATIONNEL_2026-12-02.md). Les états datés ci-dessous restent historiques; R4/R5 sont des index candidats construits, pas une nouvelle release ni une activation du canon.
 
 
 **Historique consolidé du pack V4.1 (23 novembre 2026) :** le registre de références locales et la résolution via catalogues v11 audités sont implémentés. Les chapitres **44–47** décrivent le code et sa revue actuelle ; les chapitres 34–43 conservent aussi les étapes historiques et la cible non encore réalisée.

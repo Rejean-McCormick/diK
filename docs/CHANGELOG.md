@@ -1,3 +1,9 @@
+## 2026-12-02 — Consolidation documentaire V6 / R1–R5
+
+- Point d’entrée, bilan, roadmap, guides et registre des travaux mis à jour; [synthèse R1–R5](FEDERATION_LINGUISTIQUE_R1_R5.md).
+- R2/R3 documentés sur rapports réels; construction R4/R5 attestée par journaux, totaux à recevoir. Qualification des lecteurs PARTIAL conservée.
+- Aucun changement du code, des bases, des contrats normatifs, des pins, des locks ni des statuts d’admission. R6 proposé, non livré.
+
 # Journal des changements documentaires
 
 ## DIK-DOCS-LOCAL-1 — 2026-11-22 (documentation uniquement)

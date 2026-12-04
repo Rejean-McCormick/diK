@@ -1,0 +1,190 @@
+{
+  "scope": "documentary_summary_not_new_runtime_validation",
+  "date": "2026-12-02",
+  "snapshot": {
+    "name": "znapshot_diK_12021747.zip",
+    "sha256": "7bfabba029edc2c7e2e1c020f5673a550bee17d8b7cafc4517dea976fe7e5ff2"
+  },
+  "sources": {
+    "DIK_FEDERATION_R1_20261201_234055_174dfbbd_RAPPORT.zip": "aefa4266301be9e6a6cec7bf0919229d6ff281ec59d845d27d78ff24d6695697",
+    "DIK_ALIGNEMENT_R2_20261202_004835_27206466_RAPPORT.zip": "0e2b4fb217d71e414e79948875f3767eda001dccc32c267f3bfe856d2edbfc5f",
+    "DIK_QUALIFICATION_LECTEURS_20261201_143353_775764_RAPPORT.zip": "c6e0415ecb3c56d95087d06866fc13ef65197a0e01655e9436df5d2001028b31",
+    "Pasted text(20261202-133145).txt": "af5230602ac00e14adbd7ead454d7393bb25a50f19dd660f46c30b52247db890"
+  },
+  "readers": {
+    "status": "PARTIAL",
+    "v6_status": "OK",
+    "languages_ok": 82,
+    "samples": 984,
+    "v5_status": "OK",
+    "namespace_probes": 77,
+    "projects": [
+      {
+        "project": "Kristal-Agriculture",
+        "status": "ERROR",
+        "error": "AttributeError: 'list' object has no attribute 'get'",
+        "runs": {
+          "catalogue": {
+            "status": "OK",
+            "identities": 205,
+            "cells": 2870,
+            "statuses": {
+              "NO_ACCEPTED_WIKIDATA_MAPPING": 2843,
+              "resolved": 27
+            }
+          },
+          "catalogue_v6": {
+            "status": "OK",
+            "identities": 205,
+            "cells": 2870,
+            "statuses": {
+              "NO_ACCEPTED_WIKIDATA_MAPPING": 2843,
+              "resolved": 26,
+              "OBSERVED_LABEL": 1
+            }
+          }
+        }
+      },
+      {
+        "project": "Kristal-Aerospace",
+        "status": "OK",
+        "error": null,
+        "runs": {
+          "catalogue": {
+            "status": "OK",
+            "identities": 332,
+            "cells": 4648,
+            "statuses": {
+              "NO_ACCEPTED_WIKIDATA_MAPPING": 4373,
+              "resolved": 262,
+              "RESOURCE_NOT_CONFIGURED": 13
+            }
+          },
+          "catalogue_v6": {
+            "status": "OK",
+            "identities": 332,
+            "cells": 4648,
+            "statuses": {
+              "NO_ACCEPTED_WIKIDATA_MAPPING": 4373,
+              "resolved": 262,
+              "OBSERVED_LABEL": 13
+            }
+          },
+          "catalogue_v6_v5": {
+            "status": "OK",
+            "identities": 332,
+            "cells": 4648,
+            "statuses": {
+              "OBSERVED_LABEL": 4204,
+              "resolved": 262,
+              "DISPLAY_ONLY_LABEL": 182
+            }
+          }
+        }
+      },
+      {
+        "project": "Kristal-AI",
+        "status": "ERROR",
+        "error": "AttributeError: 'list' object has no attribute 'get'",
+        "runs": {
+          "catalogue": {
+            "status": "OK",
+            "identities": 296,
+            "cells": 4144,
+            "statuses": {
+              "NO_ACCEPTED_WIKIDATA_MAPPING": 4075,
+              "resolved": 69
+            }
+          },
+          "catalogue_v6": {
+            "status": "OK",
+            "identities": 296,
+            "cells": 4144,
+            "statuses": {
+              "NO_ACCEPTED_WIKIDATA_MAPPING": 4075,
+              "resolved": 69
+            }
+          }
+        }
+      }
+    ]
+  },
+  "r1": {
+    "inventory": {
+      "PRESENT_METADATA_ONLY": 49
+    },
+    "reference_links": 12620,
+    "exceptions": 741,
+    "additional_candidates": 1267
+  },
+  "r2": {
+    "counts": {
+      "source_observations": 13887,
+      "corrected_observations": 16,
+      "canonical_pairs": 13875,
+      "duplicate_pair_groups": 12,
+      "redundant_pair_observations": 12,
+      "unique_canonical_qids": 13875,
+      "missing_ili_records": 117,
+      "approved_equivalences": 0
+    },
+    "local_checks": {
+      "checked_qids": 13875,
+      "historical_qids_checked": 16,
+      "discrepancies": [],
+      "status": "VERIFIED"
+    },
+    "manifest_files_verified": {
+      "api-redirects.json": true,
+      "generation.json": true,
+      "redirect-events.jsonl": true,
+      "report.json": true
+    },
+    "distinct_ili": 13244,
+    "generation_sha256": "90f7a3653fdbc78f5890c68e50a984e477ecb15608a6e50ac5443d5c2297194e"
+  },
+  "r3": {
+    "source_statuses": {
+      "review_context": "OBSERVED",
+      "oewn_context": "OBSERVED",
+      "pivot": "OBSERVED",
+      "omw": "OBSERVED",
+      "gf": "OBSERVED",
+      "harvester": "OBSERVED",
+      "lexemes": "OBSERVED"
+    },
+    "review_counts": {
+      "multiple_qids": 613,
+      "multiple_ilis": 0,
+      "missing_ili": 117,
+      "recovered_ili": 0
+    },
+    "qid_contexts": 1244,
+    "taxon_context_qids": 994,
+    "oewn_contexts": 730,
+    "unimorph_sample_rows": 0
+  },
+  "r4": {
+    "evidence": "user_console_only",
+    "status": "construction_completed_as_logged",
+    "progress_lower_bounds": {
+      "lexemes": 1670000,
+      "cygnet_forms": 250000,
+      "qid_locale_pairs": 450000
+    },
+    "report": "DIK_CAPITALISATION_R4_20261202_143813_82ce65d2_RAPPORT.zip",
+    "exact_totals": null,
+    "independent_integrity_check": null
+  },
+  "r5": {
+    "evidence": "user_console_only",
+    "status": "construction_completed_as_logged",
+    "index_directory": "r5-d1334fa30486429299d5375b",
+    "report": "DIK_QUALIFICATION_R5_20261202_165546_7ba99586_RAPPORT.zip",
+    "exact_totals": null,
+    "independent_integrity_check": null
+  },
+  "physical_backup_verified": null,
+  "publication_authorized": false,
+  "semantic_admission_granted": false
+}

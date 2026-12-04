@@ -35,3 +35,8 @@ py -3 -B "C:\mycode\diK\diK\scripts\qualifier_lecteurs_v6.py" --project "C:\myco
 ## Suite
 
 Analyser le ZIP, mettre à jour les preuves et la roadmap sur la base des résultats réels. Puis décider des adaptations minimales des lecteurs et de l'interface, avant la fédération Cygnet. Ne pas recompiler Wikidata. Le script n'effectue pas la sauvegarde ni l'audit intégral R2; conserver leurs rapports séparément.
+
+
+## État constaté — 2 décembre 2026
+
+Rapport Windows du 1er décembre reçu : V6 OK (82 codes, 984 sondages), V5 OK (77 namespaces sondés), global PARTIAL : Agriculture et AI bloqués au troisième parcours, Aerospace OK. Voir le bilan du 2 décembre; correctifs Lexical14 ultérieurs séparés. Ne pas confondre avec un audit physique. Voir [synthèse R1–R5](FEDERATION_LINGUISTIQUE_R1_R5.md) et [bilan courant](ETAT_OPERATIONNEL_2026-12-02.md).

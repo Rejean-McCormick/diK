@@ -27,3 +27,8 @@ Ce nouveau point d'entrée utilise le même module pivot et le même moteur R1, 
 - Qualifier les équivalences, notamment les correspondances multiples, synonymes ambigus et taxons ; récupérer les ILI seulement via des mappings explicites versionnés.
 - Proposer la propagation aux consommateurs après examen de leurs crosswalks et autorisations ; aucun fichier aval n'est modifié par R2.
 - Raccorder L/S/F, OMW, GF, UniMorph sans reconstruire les sources ; interface graphique ultérieure. Référencer ce document depuis START_HERE lors de la prochaine consolidation commune (non modifié par cet overlay additif).
+
+
+## État constaté — 2 décembre 2026
+
+Génération R2 effectivement construite et reçue (`DIK_ALIGNEMENT_R2_20261202_004835_27206466_RAPPORT.zip`); quatre empreintes du manifeste concordantes, 13 875 destinations vérifiées, zéro divergence. Les 13 887 preuves demeurent conservées. Aucune admission sémantique ni migration aval. Voir [synthèse R1–R5](FEDERATION_LINGUISTIQUE_R1_R5.md) et [bilan courant](ETAT_OPERATIONNEL_2026-12-02.md).

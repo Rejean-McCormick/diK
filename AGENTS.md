@@ -4,7 +4,7 @@
 
 # Instructions impératives pour les agents IA — diK
 
-> **État de référence — 1 décembre 2026 :** [reprise courante](docs/ai/START_HERE.md). Réserve alpha7 complète (637 codes), profil 80 compilé (83 fichiers avec registre). Ne pas relancer le dump. Protection physique à confirmer; lecteurs V6 et V5.24 implémentés, qualification Windows à poursuivre. Les contrats propriétaires et preuves historiques restent inchangés.
+> **État de référence — 2 décembre 2026 :** [reprise courante](docs/ai/START_HERE.md). Alpha7 (637 codes en réserve, profil 80 compilé) et fédération R1–R5 en place. R4/R5 construits sur Windows; totaux définitifs à recevoir. Ne pas recompiler. Les observations candidates ne sont pas des admissions; protection physique et intégration production restent des gates distincts.
 
 **Reprise obligatoire :** lire le point d’entrée courant, réutiliser le code et les ressources existants. Ne pas répéter les extractions ni inventaires sans besoin. ZIP + commande PS7 vérifiée, tests et preuves; aucune publication automatique.
 

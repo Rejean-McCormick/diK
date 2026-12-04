@@ -1,5 +1,8 @@
 # diK V6 — État opérationnel du 1 décembre 2026
 
+> Bilan historique alpha7 du 1er décembre. Pour l’état courant R1–R5, voir [2 décembre](ETAT_OPERATIONNEL_2026-12-02.md). Les chiffres et preuves ci-dessous sont conservés.
+
+
 Ce bilan supplante les anciens plans d'extraction alpha5/6/7. Source : rapport `DIK_V600_ALPHA7_20261201_075315_704066_RAPPORT.zip`, `report.json`, statut `selection_complete`, `error: null`, `active: null`, aucun code demandé absent. Ne pas recommencer l'extraction pour compléter la même version de Wikidata.
 
 ## Résultat constaté dans le rapport

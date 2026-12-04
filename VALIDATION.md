@@ -1,3 +1,7 @@
+## 2026-12-02 — État de qualification R1–R5
+
+Voir [bilan](docs/ETAT_OPERATIONNEL_2026-12-02.md) et [synthèse des preuves](docs/evidence/etat-r1-r5-20261202.json). Cette livraison documentaire ne réexécute pas la suite logicielle et ne change pas le statut des tests historiques. Les 82 codes V6 sondés et les 77 namespaces V5 sondés sont OK; qualification globale PARTIAL. R2 : 4 fichiers vérifiés par SHA-256, zéro divergence des 13 875 destinations; R3 : consultations réelles bornées. R4/R5 : exécution console terminée; reçus détaillés non reçus. Ni audit intégral des bases, ni test Windows de l'UI R4, ni qualification grammaticale exhaustive, ni admission sémantique ou publication.
+
 ## Validation V5.7 — DIK-LEX-1 / EncyK local
 
 Commande : `PYTHONPATH=src python -m pytest -q`. Les tests de

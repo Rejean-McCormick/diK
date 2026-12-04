@@ -101,3 +101,8 @@ réimportés dans un second dictionnaire. R4 ne remplace ni la sauvegarde du soc
 ni l'audit physique intégral. La source entière L/S/F et les bases V6 Windows ne
 sont pas présentes dans l'environnement de développement ; les tests ciblés et
 les véritables extraits R2/R3/Cygnet ne constituent pas une validation massive.
+
+
+## État constaté — 2 décembre 2026
+
+Construction Windows terminée sans erreur affichée le 2 décembre (archive DIK_CAPITALISATION_R4_20261202_143813_82ce65d2_RAPPORT.zip). Seuils ≥1 670 000 lexèmes, ≥250 000 formes candidates Cygnet, ≥450 000 couples Q/langue; totaux non reçus. R5 a ensuite construit sa projection. Ne pas reconstruire R4. Voir [synthèse R1–R5](FEDERATION_LINGUISTIQUE_R1_R5.md) et [bilan courant](ETAT_OPERATIONNEL_2026-12-02.md).

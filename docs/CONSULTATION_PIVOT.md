@@ -26,3 +26,8 @@ Local par défaut. Q/P et ILI ne sont pas fusionnés. Recherche par nom sur `idx
 Sorties `reports/consultation-pivot/<session>/`. ZIP vers Downloads uniquement sur `--export` (peut inclure termes privés, extraits Wikipédia, fiches et chemins locaux : vérifier avant partage). Statut `OBSERVATIONS_ONLY` signifie que le rapport a été produit, pas que toutes les sources ont réussi ; consulter les statuts individuels. Les erreurs sont conservées. Pas d'interface graphique ou de serveur supplémentaire dans cette version. Les tests sont des fixtures locales et API simulée ; Windows, backend compressé et API réelle à qualifier. Ce lot ne développe pas les adaptateurs L/S/F, GF et UniMorph restants.
 
 Références : https://www.mediawiki.org/wiki/API:Query ; https://www.mediawiki.org/wiki/Wikibase/API ; https://www.mediawiki.org/wiki/API:Etiquette ; `FEDERATION_LOCALE_R1.md` ; `docs/23_EXTRACTION_REDIRECTIONS_MEDIAWIKI_v1-alpha6.md` (sous docs/docs/).
+
+
+## État constaté — 2 décembre 2026
+
+Le pivot a interrogé l’API réelle pour les 16 QID historiques et retrouvé les 16 destinations dans V6 et EncyK. L’accès au dump original compressé est resté indisponible lors de cet essai. Utiliser le QID canonique R2 en consultation courante. Voir [synthèse R1–R5](FEDERATION_LINGUISTIQUE_R1_R5.md) et [bilan courant](ETAT_OPERATIONNEL_2026-12-02.md).

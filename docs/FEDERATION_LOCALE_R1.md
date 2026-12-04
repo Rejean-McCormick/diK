@@ -34,3 +34,8 @@ Le programme réutilise `redirect_sources.extract_api_redirects`, conserve les o
 ## Limites et suites
 
 R1 fournit une couche candidate réutilisable et une CLI, pas un résolveur global de production ni une nouvelle UI graphique. L/S/F, OMW, GF, UniMorph, Kaikki bruts, V5.24, UNESCO et autres index sont localisés mais leurs adaptateurs de consultation spécialisés ne sont pas tous raccordés. Aucune fusion ou admission de licence/sens. Les fichiers d'inventaire déclarés n'ont pas été ouverts sur Windows par les tests Linux; tests synthétiques positifs/négatifs et relecture du rapport réel. La protection physique et la qualification de bout en bout restent à confirmer. Intégrer les résultats à `START_HERE.md` après exécution et synchronisation avec la production, sans écraser les modifications concurrentes.
+
+
+## État constaté — 2 décembre 2026
+
+Rapport R1 reçu : 49 ressources présentes (métadonnées), 741 exceptions détaillées, 1 267 nouvelles observations. R2 les a regroupées avec les 12 620 observations initiales. Ne pas relancer R1 par défaut. Voir [synthèse R1–R5](FEDERATION_LINGUISTIQUE_R1_R5.md) et [bilan courant](ETAT_OPERATIONNEL_2026-12-02.md).

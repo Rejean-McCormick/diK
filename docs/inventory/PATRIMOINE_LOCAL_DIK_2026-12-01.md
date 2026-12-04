@@ -1,5 +1,8 @@
 # Patrimoine diK — 1 décembre 2026
 
+> Inventaire daté; le snapshot courant et les chemins des générations R2–R5 figurent dans [la synthèse R1–R5](../FEDERATION_LINGUISTIQUE_R1_R5.md). Ne pas refaire un inventaire global.
+
+
 Référentiel courant des chemins et états. Les valeurs numériques de stockage sont des octets ou Go décimaux sauf mention Gio. Ne pas additionner des exports recouvrant les mêmes observations. Lire l'[inventaire historique](PATRIMOINE_LOCAL_DIK_2026-11-29.md) pour les détails antérieurs et incidents, sans relancer les diagnostics globalement.
 
 | Ressource | Emplacement / preuve | État |

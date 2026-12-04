@@ -1,14 +1,16 @@
-> **État de référence — 1 décembre 2026 :** [reprise courante](ai/START_HERE.md). Réserve alpha7 complète (637 codes), profil 80 compilé (83 fichiers avec registre). Ne pas relancer le dump. Protection physique à confirmer; lecteurs V6 et V5.24 implémentés, qualification Windows à poursuivre. Les contrats propriétaires et preuves historiques restent inchangés.
+> **État de référence — 2 décembre 2026 :** [reprise courante](ai/START_HERE.md). Alpha7 (637 codes en réserve, profil 80 compilé) et fédération R1–R5 en place. R4/R5 construits sur Windows; totaux définitifs à recevoir. Ne pas recompiler. Les observations candidates ne sont pas des admissions; protection physique et intégration production restent des gates distincts.
 
 # diK — code et intégrations à mettre à jour
 
-**Registre de développement séparé de l’architecture cible.** Source : export documentaire kOA du 30 novembre 2026 UTC (partiel). Aucun audit exhaustif des exécutables : les constats ci-dessous sont documentaires; les adaptations restent à confirmer par inspection du code et tests. Les chemins cités sont des documents d’entrée, pas des fichiers de code supposés défaillants.
+**Registre de développement séparé de l’architecture cible.** Source historique : export documentaire kOA du 30 novembre 2026 UTC (partiel); actualisation à partir du snapshot diK du 2 décembre et des rapports/journaux reçus. Aucun audit exhaustif des exécutables : les constats ci-dessous sont documentaires; les adaptations restent à confirmer par inspection du code et tests. Les chemins cités sont des documents d’entrée, pas des fichiers de code supposés défaillants.
 
 | ID | Priorité | État | Travail |
 |---|---|---|---|
-| ML-DIK-01 | P0 | Lecteur alpha7 candidat implémenté ; suite ouverte | Réserve alpha7 et 80 langues attestées par rapport final; lecteurs V6/V5.24 présents. Qualifier Windows, puis fédérer V5.7/V5.8/L/S/F et Cygnet; ne pas recréer le lecteur. |
+| ML-DIK-01 | P0 | Lecteurs exercés; R1–R5 en place | Alpha7 terminé; sondages V6/V5.24 OK, rapport global PARTIAL; R4/R5 construits. Exploiter et qualifier multisource en R6; ne pas recréer le lecteur. |
 | ML-DIK-02 | P1 | À vérifier | Cartographier les points de consommation linguistique et les champs de langue/ID/révision; réutiliser le contrat propriétaire et l’adaptateur diK là où il y a des concepts, sans dépendance diK artificielle. |
 | ML-DIK-03 | P1 | À qualifier | Tester ajout de langue sans dump, priorités de résolution, collisions namespaces, licence, cache révisionné, absence versus erreur I/O. |
+| ML-DIK-04 | P1 | R6 proposé | Comparer les ressources pour les demandes réelles; conserver preuves et droits, qualifier avant admission, pas de nouveau dictionnaire concurrent. |
+| ML-DIK-05 | P1 | R5 disponible | Consommation explicite et contractuelle; pas de branchement automatique au résolveur opérationnel. |
 
 ## Jalons historiques — 29 novembre
 
@@ -54,4 +56,4 @@ L/S/F et qualification grammaticale complète restent des travaux distincts.
 
 ## Priorités courantes
 
-Voir [ROADMAP](ROADMAP_V6.md). La protection R2 est installée; aucun rapport d’audit physique reçu.
+Voir [ROADMAP](ROADMAP_V6.md), [bilan](ETAT_OPERATIONNEL_2026-12-02.md) et [synthèse R1–R5](FEDERATION_LINGUISTIQUE_R1_R5.md). La protection alpha7 est installée; aucun rapport d’audit physique reçu. R4/R5 construits sur Windows, reçus détaillés à récupérer. Le chantier Lexical14 parallèle garde ses propres résultats.
