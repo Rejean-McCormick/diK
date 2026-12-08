@@ -90,18 +90,8 @@ def redirects(paths, ids, directory, ua, opener=None):
 def full_local(paths, ids, directory, python=None):
     ids=validate_ids(ids)
     if any(q.startswith('P') for q in ids): raise ValueError('Lecteur original EncyK actuellement Q seulement')
-    worker=r.safe(paths['encyk_repo']/'ecosystem/Kristal_UNESCO_Factory/wikidata_reader_worker.py')
-    if not worker.is_file(): raise ValueError('Lecteur EncyK introuvable')
-    request=directory/'full-request.json';out=directory/'full-entities.jsonl.gz'
-    write_json(request,{'qids':ids})
-    result=subprocess.run([python or sys.executable,'-B',str(worker),'--dump',str(r.safe(paths['dump'])),'--index',str(r.safe(paths['compact'])),'--request',str(request),'--out',str(out)],cwd=worker.parent,capture_output=True,text=True,encoding='utf-8',errors='replace',timeout=120,creationflags=getattr(subprocess,'CREATE_NO_WINDOW',0))
-    write_json(directory/'full-worker-log.json',{'exit_code':result.returncode,'stdout':result.stdout[-10000:],'stderr':result.stderr[-10000:]})
-    if result.returncode: raise ValueError('Lecteur original indisponible; voir full-worker-log.json')
-    meta=json.loads(out.with_suffix(out.suffix+'.reader.json').read_text(encoding='utf-8'))
-    if meta.get('scan_entire_dump') is not False or meta.get('source_modified') is not False: raise ValueError('Contrat lecteur original non conforme')
-    with out.open('rb') as f: digest=hashlib.file_digest(f,'sha256').hexdigest()
-    if digest!=meta.get('sha256'): raise ValueError('Empreinte extraction divergente')
-    return meta
+    from .encyk_reader import extract
+    return extract(paths,ids,directory,python=python)
 
 def live_entities(ids, directory, ua):
     obj,meta,_=acquire({'action':'wbgetentities','ids':'|'.join(ids),'props':'info|labels|descriptions|aliases|claims|sitelinks','redirects':'yes'},directory,'api-entities',ua)

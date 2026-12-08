@@ -31,3 +31,7 @@ Références : https://www.mediawiki.org/wiki/API:Query ; https://www.mediawiki.
 ## État constaté — 2 décembre 2026
 
 Le pivot a interrogé l’API réelle pour les 16 QID historiques et retrouvé les 16 destinations dans V6 et EncyK. L’accès au dump original compressé est resté indisponible lors de cet essai. Utiliser le QID canonique R2 en consultation courante. Voir [synthèse R1–R5](FEDERATION_LINGUISTIQUE_R1_R5.md) et [bilan courant](ETAT_OPERATIONNEL_2026-12-02.md).
+
+## KU4-A — Raccordement local au lecteur EncyK actuel (candidat)
+
+`--full` utilise désormais `encyk_v9/reader/wikidata_reader_worker.py` et le localisateur retourné par `fast_access_status`, jamais l'index compact SQLite comme localisateur. L'adaptateur isolé exige un index BZIP2 existant, vérifie les identités retournées et leur cardinalité, les empreintes et l'état des fichiers avant/après. L'index de compression est lu avec un désérialiseur limité aux mappings d'entiers (aucun objet global pickle). Pas de repli séquentiel ni création d'index. L'absence du localisateur pour un Q n'est pas une preuve d'absence du Q dans le dump. Les preuves complètes restent locales; aucun lien n'est admis ni publié. `--reader-python` reste utilisable pour choisir un CPython local doté de `indexed_bzip2`. La qualification KU4-A est bornée et ne certifie pas les sources intégrales.

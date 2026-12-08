@@ -1,4 +1,5 @@
 import json, sqlite3, tempfile, unittest
+from contextlib import closing
 from pathlib import Path
 from unittest.mock import patch
 from dik import consultation_pivot as p
@@ -20,7 +21,7 @@ class Pivot(unittest.TestCase):
             with self.assertRaises(ValueError):p.validate_ids([q])
     def test_local_search(self):
         f=self.d/'index.sqlite'
-        with sqlite3.connect(f) as db:
+        with closing(sqlite3.connect(f)) as db, db:
             db.executescript("CREATE TABLE meta(key,value); INSERT INTO meta VALUES('complete','1'),('schema_version','encyklopedia-wikidata-compact-index/v1'); CREATE TABLE name(norm,entity_id); CREATE INDEX idx_name_norm ON name(norm); CREATE TABLE entity(id INTEGER PRIMARY KEY,wid,kind,label_fr,label_en,label_mul,description_fr,description_en); INSERT INTO name VALUES('pomme',89),('pomme de terre',10998); INSERT INTO entity VALUES(89,'Q89','item','pomme','apple',NULL,NULL,NULL),(10998,'Q10998','item','pomme de terre','potato',NULL,NULL,NULL);")
         self.assertEqual([x['wid'] for x in p.find_local(f,'Pômme')],['Q89','Q10998'])
     def test_archive(self):
