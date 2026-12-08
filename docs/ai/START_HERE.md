@@ -1,3 +1,8 @@
+<!-- koa-c1-docs-20261207:begin -->
+> **Actualisation opérationnelle — 7 décembre 2026 :** V6/R7 consultables par le contrat lexical ML6 commun ; les observations externes privées restent distinctes de la résolution canonique.  
+> **Point d’entrée actuel :** [Guide d’utilisation pour les humains et les IA](USAGE_C1.md) — commandes, interfaces, choix du périmètre, preuves et limites. Lire ce guide avant de suivre une procédure ancienne. Les états datés, anciens bilans et consignes de reprise ci-dessous restent des archives lorsqu’ils décrivent une situation antérieure ; les contrats, pins, verrous et preuves propriétaires restent applicables. Cette actualisation ne confère aucune qualification indépendante ni autorisation de publication.
+<!-- koa-c1-docs-20261207:end -->
+
 # diK — START HERE / Reprise courante
 
 **État au 2 décembre 2026 (snapshot `znapshot_diK_12021747.zip`, 17 h 47 locale).** Point d'entrée unique, non normatif. Les contrats propriétaires, Framework pins et locks prévalent. Distribution Python `1.0.0a16`; données `6.0-alpha7`; R1–R5 sont des jalons de fédération linguistique, non de nouvelles versions de distribution.

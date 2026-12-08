@@ -1,3 +1,8 @@
+<!-- koa-c1-docs-20261207:begin -->
+> **Actualisation opérationnelle — 7 décembre 2026 :** V6/R7 consultables par le contrat lexical ML6 commun ; les observations externes privées restent distinctes de la résolution canonique.  
+> **Point d’entrée actuel :** [Guide d’utilisation pour les humains et les IA](ai/USAGE_C1.md) — commandes, interfaces, choix du périmètre, preuves et limites. Lire ce guide avant de suivre une procédure ancienne. Les états datés, anciens bilans et consignes de reprise ci-dessous restent des archives lorsqu’ils décrivent une situation antérieure ; les contrats, pins, verrous et preuves propriétaires restent applicables. Cette actualisation ne confère aucune qualification indépendante ni autorisation de publication.
+<!-- koa-c1-docs-20261207:end -->
+
 # diK — Guide maître : identités, sources locales, 14 langues
 
 > **État de référence — 2 décembre 2026 :** [reprise courante](ai/START_HERE.md). Alpha7 (637 codes en réserve, profil 80 compilé) et fédération R1–R5 en place. R4/R5 construits sur Windows; totaux définitifs à recevoir. Ne pas recompiler. Les observations candidates ne sont pas des admissions; protection physique et intégration production restent des gates distincts.

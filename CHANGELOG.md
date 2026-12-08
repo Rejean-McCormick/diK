@@ -1,3 +1,11 @@
+<!-- koa-c1-docs-20261207:begin -->
+## 2026-12-07 — Consolidation locale et documentation (sans changement de version)
+
+- V6/R7 consultables par le contrat lexical ML6 commun ; les observations externes privées restent distinctes de la résolution canonique.
+- [Mode d’emploi IA, preuves et limites](docs/ai/USAGE_C1.md).
+- Les qualifications indépendantes et autorisations de publication ne sont pas acquises.
+<!-- koa-c1-docs-20261207:end -->
+
 ## 2026-12-02 — Consolidation documentaire V6 / R1–R5
 
 - Point d’entrée, bilan, roadmap, guides et registre des travaux mis à jour; [synthèse R1–R5](docs/FEDERATION_LINGUISTIQUE_R1_R5.md).
