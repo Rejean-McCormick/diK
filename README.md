@@ -9,6 +9,11 @@
 
 # diK — Dictionaries and Semantic Identities for Kristal
 
+<!-- koa-knowledge-update-ku9-20261211:begin -->
+> **Reprise KU9 — 11 décembre 2026:** Consultation lexicale privée KU5-A consommée par KU9 ; observations, candidats et revue distincts, aucune admission automatique. [Lire la référence](docs/KU9_CAPITALISATION_LEXICALE_2026-12-11.md).
+<!-- koa-knowledge-update-ku9-20261211:end -->
+
+
 > **État de référence — 2 décembre 2026 :** [reprise courante](docs/ai/START_HERE.md). Alpha7 (637 codes en réserve, profil 80 compilé) et fédération R1–R5 en place. R4/R5 construits sur Windows; totaux définitifs à recevoir. Ne pas recompiler. Les observations candidates ne sont pas des admissions; protection physique et intégration production restent des gates distincts.
 
 > **Fédération R1–R5 :** [synthèse opérationnelle](docs/FEDERATION_LINGUISTIQUE_R1_R5.md) · [bilan courant](docs/ETAT_OPERATIONNEL_2026-12-02.md). Les états datés ci-dessous restent historiques; R4/R5 sont des index candidats construits, pas une nouvelle release ni une activation du canon.

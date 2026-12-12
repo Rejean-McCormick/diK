@@ -27,6 +27,13 @@
 
 # Changelog
 
+<!-- koa-knowledge-update-ku9-20261211:begin -->
+## 2026-12-11 — Documentation KU9 (qualification privée)
+
+- Consultation lexicale privée KU5-A consommée par KU9 ; observations, candidats et revue distincts, aucune admission automatique. Aucune nouvelle version publiée. [Reference](docs/KU9_CAPITALISATION_LEXICALE_2026-12-11.md).
+<!-- koa-knowledge-update-ku9-20261211:end -->
+
+
 ## 2026-11-23 — V5.4 / 1.0.0-alpha.12 : candidats locaux et assertions typés
 
 - Lecteurs basés sur les **noms de champs réellement profilés sous Windows V5.3** : `local_identity_candidate/1` et `local_wikidata_statement/1`. Aucune inférence depuis le nom du fichier ou les chaînes rencontrées dans les preuves.

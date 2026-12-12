@@ -5,6 +5,11 @@
 
 # Contexte IA — diK
 
+<!-- koa-knowledge-update-ku9-20261211:begin -->
+> **Reprise KU9 — 11 décembre 2026:** Consultation lexicale privée KU5-A consommée par KU9 ; observations, candidats et revue distincts, aucune admission automatique. [Lire la référence](../KU9_CAPITALISATION_LEXICALE_2026-12-11.md). Réutiliser les générations qualifiées ; ne pas recompiler ou publier automatiquement. Les contrats propriétaires restent prioritaires.
+<!-- koa-knowledge-update-ku9-20261211:end -->
+
+
 > **État de référence — 2 décembre 2026 :** [reprise courante](START_HERE.md). Alpha7 (637 codes en réserve, profil 80 compilé) et fédération R1–R5 en place. R4/R5 construits sur Windows; totaux définitifs à recevoir. Ne pas recompiler. Les observations candidates ne sont pas des admissions; protection physique et intégration production restent des gates distincts.
 
 Le point d’entrée actif est [START_HERE.md](START_HERE.md). Cette page ne maintient plus de feuille de route parallèle. Les contrats normatifs restent dans [AGENTS.md](../../AGENTS.md), [spec/diK-1.0/AGENTS.md](../../spec/diK-1.0/AGENTS.md) et [FRAMEWORK-PIN.md](../../FRAMEWORK-PIN.md).

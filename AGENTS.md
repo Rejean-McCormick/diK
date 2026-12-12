@@ -89,3 +89,7 @@ La source normative est `spec/diK-1.0/AGENTS.md`, puis `SPEC_LOCK.md`.
 ## Interface fédérée diK V5.9 — règle additive candidate
 
 Ne jamais traiter `dik.federated-semantic-registry/0.1-candidate` comme une source d’autorité canonique ou une permission de publier. Toute identité locale exige `namespace_id+KQ/KP`; un Q/P Wikidata n’est qu’un alignement externe revu. Le précontrôle vérifie uniquement l’intégrité. Consulter `docs/docs/68_REGISTRE_SEMANTIQUE_FEDERE_INTEROP_V5_9.md`. Les contraintes propriétaire existantes prévalent.
+
+<!-- koa-knowledge-update-ku9-20261211:begin -->
+> **Reprise KU9 — 11 décembre 2026:** Consultation lexicale privée KU5-A consommée par KU9 ; observations, candidats et revue distincts, aucune admission automatique. [Lire la référence](docs/KU9_CAPITALISATION_LEXICALE_2026-12-11.md). Réutiliser les générations qualifiées ; ne pas recompiler ou publier automatiquement. Les contrats propriétaires restent prioritaires.
+<!-- koa-knowledge-update-ku9-20261211:end -->

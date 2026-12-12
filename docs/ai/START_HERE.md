@@ -5,6 +5,11 @@
 
 # diK — START HERE / Reprise courante
 
+<!-- koa-knowledge-update-ku9-20261211:begin -->
+> **Reprise KU9 — 11 décembre 2026:** Consultation lexicale privée KU5-A consommée par KU9 ; observations, candidats et revue distincts, aucune admission automatique. [Lire la référence](../KU9_CAPITALISATION_LEXICALE_2026-12-11.md). Réutiliser les générations qualifiées ; ne pas recompiler ou publier automatiquement. Les contrats propriétaires restent prioritaires.
+<!-- koa-knowledge-update-ku9-20261211:end -->
+
+
 **État au 2 décembre 2026 (snapshot `znapshot_diK_12021747.zip`, 17 h 47 locale).** Point d'entrée unique, non normatif. Les contrats propriétaires, Framework pins et locks prévalent. Distribution Python `1.0.0a16`; données `6.0-alpha7`; R1–R5 sont des jalons de fédération linguistique, non de nouvelles versions de distribution.
 
 ## Situation à retenir
