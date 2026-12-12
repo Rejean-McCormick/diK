@@ -1,3 +1,4 @@
+from contextlib import closing
 import bz2, json, sqlite3, tempfile, unittest, hashlib, zlib
 from pathlib import Path
 from dik import capitalisation_r4 as f
@@ -39,7 +40,7 @@ class R4(unittest.TestCase):
     def test_approval_refused(self):self.assertRaises(ValueError,f.index_r2,self.db,{'links':[{'publication_authorized':True}]})
     def test_query_and_integrity(self):
         dbpath=self.d/'linguistic.sqlite';f.index_lexemes(self.db,self.dump([record()]),Collection(),{});self.db.executescript(f.INDEXES)
-        with sqlite3.connect(dbpath) as dst:self.db.backup(dst)
+        with closing(sqlite3.connect(dbpath)) as dst, dst:self.db.backup(dst)
         report={'profile':f.PROFILE,'status':'CANDIDATE_INDEX_COMPLETE','source_sha1':'sample','index_bytes':dbpath.stat().st_size,'index_sha256':f.a.sha(dbpath),**f.FLAGS};f.write_json(self.d/'report.json',report);f.write_json(self.d/'manifest.json',{'profile':f.PROFILE,'files':{'report.json':f.a.sha(self.d/'report.json'),'linguistic.sqlite':report['index_sha256']},**f.FLAGS});self.assertEqual(f.verify(self.d,full=True),report);q=f.query(self.d,lexeme='L15282-S1',native=True);self.assertEqual(q['native_record']['id'],'L15282');self.assertFalse(q['publication_authorized']);self.assertEqual(len(f.query(self.d,term='POMMES')['lexical_matches']['rows']),1);self.assertRaises(ValueError,f.query,self.d,qid='Q89',term='pomme')
         with dbpath.open('r+b') as h:h.seek(-1,2);b=h.read(1);h.seek(-1,2);h.write(bytes([b[0]^1]))
         self.assertRaises(ValueError,f.verify,self.d,True)

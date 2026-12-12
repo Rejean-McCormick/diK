@@ -1,3 +1,4 @@
+from contextlib import closing
 import copy, json, sqlite3, tempfile, unittest, zipfile
 from pathlib import Path
 from unittest.mock import patch
@@ -41,7 +42,7 @@ class Alignment(unittest.TestCase):
     def test_local_validation(self):
         with tempfile.TemporaryDirectory() as td:
             d=Path(td);db=d/'compact.db'
-            with sqlite3.connect(db) as con:con.executescript("CREATE TABLE meta(key,value); INSERT INTO meta VALUES('schema_version','encyklopedia-wikidata-compact-index/v1'),('complete','1'),('dump_file','wikidata-20260922-all.json.bz2'); CREATE TABLE entity(wid TEXT UNIQUE); INSERT INTO entity VALUES('Q2');")
+            with closing(sqlite3.connect(db)) as con, con:con.executescript("CREATE TABLE meta(key,value); INSERT INTO meta VALUES('schema_version','encyklopedia-wikidata-compact-index/v1'),('complete','1'),('dump_file','wikidata-20260922-all.json.bz2'); CREATE TABLE entity(wid TEXT UNIQUE); INSERT INTO entity VALUES('Q2');")
             class C:
                 source={'sha1':r.SHA1}
                 def __init__(self,*args):pass

@@ -1,3 +1,4 @@
+from contextlib import closing
 import hashlib,json,sqlite3,tempfile,unittest
 from pathlib import Path
 from dik import qualification_r5 as f,capitalisation_r4 as r4
@@ -23,7 +24,7 @@ class R5(unittest.TestCase):
         r=row(state='EXPLICIT_R2_CORRECTED_CANDIDATE');r['canonical_qid']='Q90';self.assertEqual(f.qualify_group([r])[0],('L1-S1',0,'Q90',f.OK))
     def fixture(self):
         t=tempfile.TemporaryDirectory();self.addCleanup(t.cleanup);root=Path(t.name);src=root/'r4';src.mkdir();p=src/'linguistic.sqlite'
-        with sqlite3.connect(p) as db:
+        with closing(sqlite3.connect(p)) as db, db:
             db.executescript(r4.SCHEMA)
             for lid in ('L1','L2'):
                 db.execute('INSERT INTO lexeme VALUES(?,?,?,?,?,?,?)',(lid,'Q150','Q1084',int(lid[1:]),'raw-sha',b'abc','PROJECTED'))

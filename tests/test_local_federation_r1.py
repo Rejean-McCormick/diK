@@ -1,3 +1,4 @@
+from contextlib import closing
 import json, tempfile, unittest, sqlite3, hashlib, subprocess
 from pathlib import Path
 from dik import local_federation_r1 as r
@@ -19,9 +20,12 @@ class R1(unittest.TestCase):
         db.execute('CREATE INDEX ix ON t(x)');db.execute('INSERT INTO t VALUES (1)');self.assertEqual(r.indexed(db,'SELECT x FROM t WHERE x=?',(1,)),[{'x':1}])
     def test_pinned_exceptions(self):
         repo=self.root/'repo';repo.mkdir();subprocess.run(['git','init','-q',str(repo)],check=True)
-        name='src/yaml/noun.test.yaml'; f=repo/name;f.parent.mkdir(parents=True);f.write_text('00000001-n:\n  wikidata: [Q5, Q6]\n  ili: i1\n00000002-n:\n  wikidata: Q7\n  ili: null\n')
+        (repo/'.gitattributes').write_bytes(b'*.yaml text eol=lf\n')
+        name='src/yaml/noun.test.yaml'; f=repo/name;f.parent.mkdir(parents=True);f.write_bytes(b'00000001-n:\r\n  wikidata: [Q5, Q6]\r\n  ili: i1\r\n00000002-n:\r\n  wikidata: Q7\r\n  ili: null\r\n')
         b.git(repo,'add','.');b.git(repo,'-c','user.name=T','-c','user.email=t@x.test','commit','-qm','fixture');commit=b.git(repo,'rev-parse','HEAD').decode().strip()
-        ref={'oewn_commit':commit,'source_files':{name:hashlib.sha256(f.read_bytes()).hexdigest()},'parse_issues':{'INVALID_OR_UNSUPPORTED_WIKIDATA_FIELD':1,'NO_VALID_ILI':1}}
+        blob=b.git(repo,'show',commit+':'+name)
+        self.assertNotEqual(f.read_bytes(),blob)  # CRLF worktree vs normalized Git blob
+        ref={'oewn_commit':commit,'source_files':{name:hashlib.sha256(blob).hexdigest()},'parse_issues':{'INVALID_OR_UNSUPPORTED_WIKIDATA_FIELD':1,'NO_VALID_ILI':1}}
         out=r.exceptions(repo,ref);self.assertEqual(len(out['rows']),2);self.assertEqual(len(out['additional_explicit_candidates']),2);self.assertFalse(out['additional_explicit_candidates'][0]['publication_authorized'])
         ref['source_files'][name]='0'*64
         with self.assertRaises(ValueError):r.exceptions(repo,ref)
@@ -43,11 +47,11 @@ class R1(unittest.TestCase):
         self.assertEqual(p['ref_cygnet'],self.root/'refs'/'cygnet')
     def test_compact_and_wiki(self):
         compact=self.root/'compact.sqlite'; wiki=self.root/'wiki.sqlite'; direct=self.root/'direct.sqlite'
-        with sqlite3.connect(compact) as db:
+        with closing(sqlite3.connect(compact)) as db, db:
             db.executescript("CREATE TABLE meta(key TEXT,value TEXT); INSERT INTO meta VALUES('schema_version','encyklopedia-wikidata-compact-index/v1'),('complete','1'); CREATE TABLE entity(id INTEGER PRIMARY KEY,wid TEXT UNIQUE,kind TEXT,label_fr TEXT,label_en TEXT,label_mul TEXT,description_fr TEXT,description_en TEXT); INSERT INTO entity VALUES(5,'Q5','item','humain','human',NULL,NULL,NULL); CREATE TABLE entity_edge(subject_id INTEGER,property_id INTEGER,target_id INTEGER,statement_count INTEGER,best_rank INTEGER); CREATE INDEX ixedge ON entity_edge(subject_id,property_id,target_id); INSERT INTO entity_edge VALUES(5,31,1,1,1);")
-        with sqlite3.connect(wiki) as db:
+        with closing(sqlite3.connect(wiki)) as db, db:
             db.executescript("CREATE TABLE wiki_qid(page_id INTEGER PRIMARY KEY,qid TEXT); CREATE INDEX ixqid ON wiki_qid(qid); INSERT INTO wiki_qid VALUES(12,'Q5'); CREATE TABLE wiki_pages(page_id INTEGER PRIMARY KEY,title TEXT,latest_revision INTEGER,redirect INTEGER,ns INTEGER); INSERT INTO wiki_pages VALUES(12,'Human',20,0,0);")
-        with sqlite3.connect(direct) as db:
+        with closing(sqlite3.connect(direct)) as db, db:
             db.executescript("CREATE TABLE v21_meta(name TEXT,value TEXT); INSERT INTO v21_meta VALUES('complete','true'); CREATE TABLE pages(page_id INTEGER PRIMARY KEY,byte_offset INTEGER,byte_length INTEGER,namespace INTEGER,title TEXT,revision_id TEXT,is_redirect INTEGER); INSERT INTO pages VALUES(12,100,400,0,'Human','20',0);")
         self.assertEqual(r.compact(compact,'Q5')['aggregated_edges']['P31']['rows'][0]['target_id'],1)
         self.assertEqual(r.compact(compact,'Q99')['state'],'NOT_FOUND')
