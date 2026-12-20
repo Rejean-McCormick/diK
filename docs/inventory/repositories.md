@@ -2,7 +2,7 @@
 
 Ce registre présente les dépôts **retenus dans le périmètre documentaire et d’intégration kOA**. Il ne constitue ni un historique, ni une liste de tous les clones du disque, ni une instruction GitSink.
 
-**Source structurée :** [`repositories.json`](repositories.json). **Entrées : 49**. Les identités et chemins reflètent le dernier inventaire communiqué; l'existence du dossier, la concordance du remote et la synchronisation doivent être revérifiées sur la machine cible.
+**Source structurée :** [`repositories.json`](repositories.json). **Entrées : 48**. Les identités et chemins reflètent le dernier inventaire communiqué; l'existence du dossier, la concordance du remote et la synchronisation doivent être revérifiées sur la machine cible.
 
 | Dépôt | État de vérification enregistré | Racine locale déclarée |
 | --- | --- | --- |
@@ -20,6 +20,7 @@ Ce registre présente les dépôts **retenus dans le périmètre documentaire et
 | [`Koali-Control-Panel`](https://github.com/Rejean-McCormick/Koali-Control-Panel) | `local_git_marker_seen` | `C:\mycode\kOA-Linux\Koali-Control-Panel` |
 | [`Koali-Scenario-Mosaic`](https://github.com/Rejean-McCormick/Koali-Scenario-Mosaic) | `local_git_marker_seen` | `C:\mycode\kOA-Linux\Koali_Scenario_Mosaic` |
 | [`Koali-Spaces`](https://github.com/Rejean-McCormick/Koali-Spaces) | `local_git_marker_seen` | `C:\mycode\kOA-Linux\koali-spaces` |
+| [`Klinik`](https://github.com/Rejean-McCormick/Klinik) | `snapshot_source_root_seen` | `C:\mycode\Klinik\Klinik` |
 | [`Kompiler`](https://github.com/Rejean-McCormick/Kompiler) | `local_git_marker_seen` | `C:\mycode\Kristal\Kompiler` |
 | [`Kompose`](https://github.com/Rejean-McCormick/Kompose) | `github_verified_local_remote_unverified` | `C:\mycode\Ekole\Kompose` |
 | [`Konductor`](https://github.com/Rejean-McCormick/Konductor) | `local_git_marker_seen` | `C:\mycode\Konductor\Konductor` |
@@ -44,8 +45,6 @@ Ce registre présente les dépôts **retenus dans le périmètre documentaire et
 | [`LevelUpDiag_SemantiK-Architect`](https://github.com/Rejean-McCormick/LevelUpDiag_SemantiK-Architect) | `local_git_marker_seen` | `C:\mycode\SemantiK_Architect\LevelUpDiag_SemantiK_Architect` |
 | [`Mediatheque`](https://github.com/Rejean-McCormick/Mediatheque) | `local_git_marker_seen` | `C:\mycode\kOA_Mediatheque\mediatheque` |
 | [`Mediatheque-blank`](https://github.com/Rejean-McCormick/Mediatheque-blank) | `local_git_marker_seen` | `C:\mycode\kOA_Mediatheque\mediatheque-blank` |
-| [`MediKristal`](https://github.com/Rejean-McCormick/MediKristal) | `local_git_marker_seen` | `C:\mycode\Kristal\MediKristal\MediKristal` |
-| [`MediKristal-LevelUpDiag-`](https://github.com/Rejean-McCormick/MediKristal-LevelUpDiag-) | `local_git_marker_seen` | `C:\mycode\Kristal\MediKristal\LevelUpDiag-MediKristal` |
 | [`Orgo`](https://github.com/Rejean-McCormick/Orgo) | `local_git_marker_seen` | `C:\mycode\Orgo\Orgo` |
 | [`Orgo-Worlds`](https://github.com/Rejean-McCormick/Orgo-Worlds) | `local_git_marker_seen` | `C:\mycode\Orgo\Orgo_Worlds` |
 | [`SemantiK-Architect`](https://github.com/Rejean-McCormick/SemantiK-Architect) | `local_git_marker_seen` | `C:\mycode\SemantiK_Architect\SemantiK_Architect` |

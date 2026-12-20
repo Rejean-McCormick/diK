@@ -2,7 +2,7 @@
 
 Ce dossier décrit **ce qui figure actuellement dans le périmètre kOA**, sans mélanger l'inventaire avec des archives de relevés, des clones tiers ou des projets personnels.
 
-- [`repositories.json`](repositories.json) — **source de référence machine**, 49 dépôts retenus.
+- [`repositories.json`](repositories.json) — **source de référence machine**, 48 dépôts retenus.
 - [`repositories.md`](repositories.md) — vue humaine générée du même périmètre.
 - [`GITHUB_DESCRIPTIONS.md`](GITHUB_DESCRIPTIONS.md) — descriptions proposées pour les applications concernées.
 - [`apps-skope-ekole.json`](apps-skope-ekole.json) — métadonnées applicatives Skope / Ékole.
