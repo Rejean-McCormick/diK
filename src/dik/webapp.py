@@ -294,7 +294,7 @@ def html_page(project:Project,index:Path|None,locale='fr',term='',kind='KQ',*,vi
               +hidden+'<label class="hint" style="max-width:135px">Langue '+_selector(catalog,locale)+'</label><button class="secondary">Changer</button></form>')
     return ('<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">'
       +'<title>diK — Atelier de dictionnaires</title><style>'+STYLE+'</style></head><body>'
-      +'<header><div class="head"><a class="brand" href="/">di<span>K</span></a><div><span class="hint">Kristal v11 · '+esc(__version__)+' · Local</span>'+selector+'</div></div></header>'
+      +'<header><div class="head"><div style="display:flex;align-items:center;gap:1rem"><a href="http://127.0.0.1:47653/" target="_blank" rel="noopener noreferrer" aria-label="Ouvrir Wormhole" title="Ouvrir Wormhole" class="brand">di<span>K</span></a><a href="/">Accueil</a></div><div><span class="hint">Kristal v11 · '+esc(__version__)+' · Local</span>'+selector+'</div></div></header>'
       +'<div class="layout">'+_nav(active,locale)+'<main id="content">'+body+'</main></div>'
       +'<footer>Source de vérité : graphe KQ/KP · Wikidata : correspondances externes · Révisions non destructives · Interface locale</footer>'
       +'</body></html>')

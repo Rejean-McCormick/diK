@@ -1,5 +1,7 @@
 # diK — Guide d’utilisation pour les humains et les IA
 
+> **20 décembre 2026 — note R6 consommateur.** Voir [consommation privée par Light R6](../DIK_CONSOMMATION_LIGHT_R6.md) pour les statuts de représentation, provenance et repli. Ce parcours n'est pas une nouvelle release de diK et ne réécrit aucune décision lexicale.
+
 **État opérationnel local au 7 décembre 2026.** 1.0.0-alpha.16 (distribution Python 1.0.0a16), données V6 alpha7.
 
 V6/R7 consultables par le contrat lexical ML6 commun ; les observations externes privées restent distinctes de la résolution canonique.
