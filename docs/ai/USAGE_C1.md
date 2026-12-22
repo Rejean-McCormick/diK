@@ -1,3 +1,7 @@
+<!-- koa-sentient-linguistic-20261221:begin -->
+> **Cap linguistique — 21 décembre 2026 (cible candidate).** Autorité lexicale; consultation et qualification des identités lexicales, formes, sens, preuves et correspondances. Pas un analyseur de phrases. Consulter [l’intégration et l’état réel](../SENTIENT_LINGUISTIC_INTEGRATION.md) et [les routes de navigation IA](SENTIENT_LINGUISTIC_NAVIGATION.md) avant toute nouvelle intervention sur ce sujet. Réutiliser les générations V6/R4–R7 existantes et leurs interfaces de lecture, sans compiler ni transformer automatiquement un Q/P en identité canonique.
+<!-- koa-sentient-linguistic-20261221:end -->
+
 # diK — Guide d’utilisation pour les humains et les IA
 
 > **20 décembre 2026 — note R6 consommateur.** Voir [consommation privée par Light R6](../DIK_CONSOMMATION_LIGHT_R6.md) pour les statuts de représentation, provenance et repli. Ce parcours n'est pas une nouvelle release de diK et ne réécrit aucune décision lexicale.

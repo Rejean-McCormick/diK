@@ -1,3 +1,7 @@
+<!-- koa-sentient-linguistic-20261221:begin -->
+> **Cap linguistique — 21 décembre 2026 (cible candidate).** Autorité lexicale; consultation et qualification des identités lexicales, formes, sens, preuves et correspondances. Pas un analyseur de phrases. Consulter [l’intégration et l’état réel](SENTIENT_LINGUISTIC_INTEGRATION.md) et [les routes de navigation IA](ai/SENTIENT_LINGUISTIC_NAVIGATION.md) avant toute nouvelle intervention sur ce sujet. Réutiliser les générations V6/R4–R7 existantes et leurs interfaces de lecture, sans compiler ni transformer automatiquement un Q/P en identité canonique.
+<!-- koa-sentient-linguistic-20261221:end -->
+
 # diK — Fédération linguistique R1 à R5
 
 **Synthèse opérationnelle — 2 décembre 2026.** Les guides détaillés et les preuves existantes restent les références de chaque contrat. Cette page ne crée aucune permission d'admission, d'activation ou de publication.

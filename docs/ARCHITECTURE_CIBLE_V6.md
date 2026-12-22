@@ -1,3 +1,7 @@
+<!-- koa-sentient-linguistic-20261221:begin -->
+> **Cap linguistique — 21 décembre 2026 (cible candidate).** Autorité lexicale; consultation et qualification des identités lexicales, formes, sens, preuves et correspondances. Pas un analyseur de phrases. Consulter [l’intégration et l’état réel](SENTIENT_LINGUISTIC_INTEGRATION.md) et [les routes de navigation IA](ai/SENTIENT_LINGUISTIC_NAVIGATION.md) avant toute nouvelle intervention sur ce sujet. Réutiliser les générations V6/R4–R7 existantes et leurs interfaces de lecture, sans compiler ni transformer automatiquement un Q/P en identité canonique.
+<!-- koa-sentient-linguistic-20261221:end -->
+
 > **État de référence — 2 décembre 2026 :** [reprise courante](ai/START_HERE.md). Alpha7 (637 codes en réserve, profil 80 compilé) et fédération R1–R5 en place. R4/R5 construits sur Windows; totaux définitifs à recevoir. Ne pas recompiler. Les observations candidates ne sont pas des admissions; protection physique et intégration production restent des gates distincts.
 
 > **Fédération R1–R5 :** [synthèse opérationnelle](FEDERATION_LINGUISTIQUE_R1_R5.md) · [bilan courant](ETAT_OPERATIONNEL_2026-12-02.md). Les états datés ci-dessous restent historiques; R4/R5 sont des index candidats construits, pas une nouvelle release ni une activation du canon.

@@ -1,3 +1,7 @@
+<!-- koa-sentient-linguistic-20261221:begin -->
+> **Cap linguistique — 21 décembre 2026 (cible candidate).** Autorité lexicale; consultation et qualification des identités lexicales, formes, sens, preuves et correspondances. Pas un analyseur de phrases. Consulter [l’intégration et l’état réel](../SENTIENT_LINGUISTIC_INTEGRATION.md) et [les routes de navigation IA](SENTIENT_LINGUISTIC_NAVIGATION.md) avant toute nouvelle intervention sur ce sujet. Réutiliser les générations V6/R4–R7 existantes et leurs interfaces de lecture, sans compiler ni transformer automatiquement un Q/P en identité canonique.
+<!-- koa-sentient-linguistic-20261221:end -->
+
 > **Étude historique du 30 novembre.** Les acquisitions Cygnet et English WordNet ont ensuite été confirmées. Lire [inventaire courant](../inventory/PATRIMOINE_LOCAL_DIK_2026-12-01.md) et [roadmap](../ROADMAP_V6.md). Alpha7 est terminé; ne pas relancer son extraction.
 
 # diK V6 — Qualification initiale des références externes
