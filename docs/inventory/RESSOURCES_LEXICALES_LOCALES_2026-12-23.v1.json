@@ -1,0 +1,1158 @@
+{
+  "format": "koa.dik.local-resource-observations.v1",
+  "as_of": "2026-12-23",
+  "status": "OBSERVATION_LEDGER_NOT_RUNTIME_CONFIG_NOT_C0_CATALOG",
+  "description": "Paths observed on Windows; override by explicit owner configuration only. Do not infer active version, license, performance or create files. No personal account name. Current C0 remains authority for repo roots.",
+  "evidence": [
+    {
+      "archive": "INVENTAIRE_INDEX_DIК.json",
+      "sha256": "b455ee312e240ed4a8a8580cdf92ee6555cad81fbba079f5e6a596788f2ac147",
+      "size_bytes": 212219
+    },
+    {
+      "archive": "REFERENCES_INDEX.txt",
+      "sha256": "8ca28bbeaae843a8a7da5a36533c2fbca1726c18e976360e8c39d1b0dcbfa996",
+      "size_bytes": 41720
+    },
+    {
+      "archive": "Compilateur_Wikidata_V6(1).zip",
+      "sha256": "88acf34f4bbbc3ab62be182b910c3a210d557ca7909ac65d467284ca83b7ead3",
+      "size_bytes": 66586
+    },
+    {
+      "archive": "DIK_V600_ALPHA7_20261201_075315_704066_RAPPORT.zip",
+      "sha256": "536b974944deadf34cc9aeb081b94cb8adf07a062b444e7580baa770f9697b0d",
+      "size_bytes": 14340
+    },
+    {
+      "archive": "DIK_CONSOLIDATION_R6_20261203_021739_e0abdf9e_RAPPORT.zip",
+      "sha256": "41813d048b9d5b9479adaa568073b7016791d2ffc477527de831de39dbf0bbbe",
+      "size_bytes": 57030
+    },
+    {
+      "archive": "DIK_DICTIONNAIRE_R7_20261207_005401_5198f029_RAPPORT.zip",
+      "sha256": "8961c0f9b63fba0b3526b019e44601db376b184f1925750cccf59a4fa9c11848",
+      "size_bytes": 1235159
+    },
+    {
+      "archive": "SenTient_Rapport_IA_Ressources_Linguistiques_2026-12-23(1).md",
+      "sha256": "9ac31e05db2505b4f7a90b78133b03755fd4cfeb2c1142df3c6543afb02e64cf",
+      "size_bytes": 65721
+    },
+    {
+      "archive": "kOA_SMARTDUMP_eae6d7b4-4c10-4691-b2a5-f0042776c2f7.zip",
+      "sha256": "5c2e6a15a07d2ff64d275d5380f2d047900884fcd14e51ce7f81112edea77aa6",
+      "size_bytes": 317820651
+    },
+    {
+      "archive": "kOA_CORPUS_TOTAL_35143fbe-9339-4a66-93f0-53d69e7eff7b.zip",
+      "sha256": "dc242ec0068e8bf2ec34adb76e144f6ebda7daf7ed74b98c1420ce3ac04d32bd",
+      "size_bytes": 341868647
+    },
+    {
+      "archive": "kOA_CORPUS_DATA_9a9ced1d-6d6b-4848-9544-e64fc068d7e1.zip",
+      "sha256": "df2d6b2743117798e8f2fca3d65a2853d28696d73394e0e5403630f97a9cb30d",
+      "size_bytes": 177804292
+    }
+  ],
+  "local_inventory": {
+    "files": 818,
+    "sqlite_files": 179,
+    "sqlite_schemas_read": 174,
+    "wal_deferred": 5,
+    "binary_files": 639,
+    "distinct_sqlite_schemas": 21,
+    "total_bytes": 392833838814
+  },
+  "resources": [
+    {
+      "id": "dik.v6.alpha7",
+      "owner": "diK",
+      "observed_paths": [
+        "W:\\diK\\wikidata-base-v6-alpha7\\sha1-c5bfd59f16c6cdf906ead1190d99729108e961be"
+      ],
+      "status": "REPORT_AND_SCHEMA",
+      "existing_access": [
+        "dik.wikidata_v6.Collection",
+        "dik world v6-lookup --collection <root> --id <Q/P> --locale <code>"
+      ],
+      "limits": "Direct id→label/aliases/description only. No persistent lexical reverse in inspected 82 DBs; not proof of absence elsewhere.",
+      "source_sha1": "c5bfd59f16c6cdf906ead1190d99729108e961be",
+      "manifest": "manifest.json",
+      "compiled_codes": [
+        "af",
+        "am",
+        "ar",
+        "az",
+        "bg",
+        "bn",
+        "bs",
+        "ca",
+        "cs",
+        "cy",
+        "da",
+        "de",
+        "el",
+        "en",
+        "eo",
+        "es",
+        "et",
+        "eu",
+        "fa",
+        "fi",
+        "fr",
+        "ga",
+        "gl",
+        "grc",
+        "gu",
+        "ha",
+        "he",
+        "hi",
+        "hr",
+        "hu",
+        "hy",
+        "id",
+        "ig",
+        "is",
+        "it",
+        "ja",
+        "ka",
+        "kk",
+        "km",
+        "kn",
+        "ko",
+        "la",
+        "lt",
+        "lv",
+        "mk",
+        "ml",
+        "mn",
+        "mr",
+        "ms",
+        "mul",
+        "my",
+        "nb",
+        "ne",
+        "nl",
+        "nn",
+        "no",
+        "pa",
+        "pl",
+        "pt",
+        "ro",
+        "ru",
+        "sa",
+        "sk",
+        "sl",
+        "so",
+        "sq",
+        "sr",
+        "sv",
+        "sw",
+        "ta",
+        "te",
+        "th",
+        "tl",
+        "tr",
+        "uk",
+        "ur",
+        "uz",
+        "vi",
+        "xh",
+        "yo",
+        "zh",
+        "zu"
+      ],
+      "compiled_sqlite_count": 83,
+      "available_reserve_codes": 637,
+      "entity_count": 121780373,
+      "q": 121766444,
+      "p": 13929,
+      "total_bytes": 163841671168,
+      "rows_by_code": {
+        "af": 9751352,
+        "am": 851617,
+        "ar": 62606582,
+        "az": 3692608,
+        "bg": 44479304,
+        "bn": 60540493,
+        "bs": 10086513,
+        "ca": 52933713,
+        "cs": 46625637,
+        "cy": 11309435,
+        "da": 44532453,
+        "de": 77191532,
+        "el": 40458513,
+        "en": 112084637,
+        "eo": 48515608,
+        "es": 70601538,
+        "et": 40490206,
+        "eu": 17934467,
+        "fa": 20072683,
+        "fi": 45616607,
+        "fr": 72991763,
+        "ga": 22662852,
+        "gl": 49689645,
+        "grc": 447885,
+        "gu": 9813206,
+        "ha": 856296,
+        "he": 46068057,
+        "hi": 11072901,
+        "hr": 10972535,
+        "hu": 39371320,
+        "hy": 35233920,
+        "id": 41157864,
+        "ig": 2533120,
+        "is": 3003757,
+        "it": 55468712,
+        "ja": 46114082,
+        "ka": 36056054,
+        "kk": 1546314,
+        "km": 907186,
+        "kn": 2538320,
+        "ko": 43430702,
+        "la": 13154126,
+        "lt": 17521833,
+        "lv": 11063498,
+        "mk": 11004009,
+        "ml": 11367889,
+        "mn": 6541174,
+        "mr": 8070555,
+        "ms": 9707466,
+        "mul": 20488487,
+        "my": 5764124,
+        "nb": 45955319,
+        "ne": 7565163,
+        "nl": 88523268,
+        "nn": 44775273,
+        "no": 234237,
+        "pa": 2155048,
+        "pl": 48999534,
+        "pt": 53454336,
+        "ro": 48809572,
+        "ru": 54631561,
+        "sa": 1077164,
+        "sk": 42253935,
+        "sl": 23813293,
+        "so": 672743,
+        "sq": 51926801,
+        "sr": 41299159,
+        "sv": 48960908,
+        "sw": 8793933,
+        "ta": 9186430,
+        "te": 4003848,
+        "th": 35207088,
+        "tl": 34182369,
+        "tr": 45679410,
+        "uk": 84229300,
+        "ur": 15394541,
+        "uz": 1857785,
+        "vi": 45466393,
+        "xh": 896950,
+        "yo": 9170150,
+        "zh": 52675606,
+        "zu": 1785886
+      },
+      "files": {
+        "@registry": {
+          "file": "identities.sqlite3",
+          "bytes": 2216411136,
+          "sha256": "2d42b664f08ee4fbf874ebdcc4726cd56f5878b21974a4d063ce4967dfd71406",
+          "rows": 121780373
+        },
+        "fr": {
+          "file": "languages\\fr.sqlite3",
+          "bytes": 4667527168,
+          "sha256": "09fdad69956b6389c8691e7fdbcac687624e7c1b36c66c4e6e4ed65b9821bb15",
+          "rows": 72991763
+        },
+        "en": {
+          "file": "languages\\en.sqlite3",
+          "bytes": 12942176256,
+          "sha256": "4bd46ff4dcbc9a64eb9807ee04bb1a7ae58ec97b7dbc5401687335d74acd73ed",
+          "rows": 112084637
+        },
+        "es": {
+          "file": "languages\\es.sqlite3",
+          "bytes": 4794957824,
+          "sha256": "1aa0f30e6f0b35ad85cda96db6e55eda0e4af2148fabd39952794d6efab523f3",
+          "rows": 70601538
+        },
+        "it": {
+          "file": "languages\\it.sqlite3",
+          "bytes": 3324051456,
+          "sha256": "7c4f6c6ccae0e1aeedb9a96a1648b1bd289afce3229fc883a85ee6f6b98b936f",
+          "rows": 55468712
+        },
+        "fi": {
+          "file": "languages\\fi.sqlite3",
+          "bytes": 2327527424,
+          "sha256": "67f35ed221acdc2fef8f0b914f2d49a3aea1a799089538cc9aab0a324d02c4f4",
+          "rows": 45616607
+        },
+        "de": {
+          "file": "languages\\de.sqlite3",
+          "bytes": 5332586496,
+          "sha256": "8a7a9d2c836d53b7a2a32e62fc463cec676855ca32d3c85c0f83b08b1984a1a3",
+          "rows": 77191532
+        },
+        "mul": {
+          "file": "languages\\mul.sqlite3",
+          "bytes": 1009315840,
+          "sha256": "d29b5167cae7da17af9cb20782539ba43883ae03d0ad4beb580de0bc76e52ef8",
+          "rows": 20488487
+        },
+        "nl": {
+          "file": "languages\\nl.sqlite3",
+          "bytes": 8582496256,
+          "sha256": "b8fa162151f804bd3142f2b829578bf956ebabc49ff91b53ce7db9683044b964",
+          "rows": 88523268
+        },
+        "sv": {
+          "file": "languages\\sv.sqlite3",
+          "bytes": 2761043968,
+          "sha256": "5dbe8644114be3cfccb592fc077eaf5688b0c0fe737ed63e9b1d0f36595ac7ad",
+          "rows": 48960908
+        },
+        "da": {
+          "file": "languages\\da.sqlite3",
+          "bytes": 2815811584,
+          "sha256": "e766cadbddf2b851ffee443278f994cc7a0b4ef69f750d1dcf9398b25c08a235",
+          "rows": 44532453
+        },
+        "no": {
+          "file": "languages\\no.sqlite3",
+          "bytes": 13787136,
+          "sha256": "292edaea0d520b508973ced8ce04b3d3502215cb8e36f120ca1bab1aa9476799",
+          "rows": 234237
+        },
+        "nn": {
+          "file": "languages\\nn.sqlite3",
+          "bytes": 2211704832,
+          "sha256": "d9d6412b3f31964913671449dbf400d68ca08f7548ee7ead99971e13a0e393be",
+          "rows": 44775273
+        },
+        "et": {
+          "file": "languages\\et.sqlite3",
+          "bytes": 1962041344,
+          "sha256": "09713a629a20899d0311d850e9815e5cc9fff8d0a844e2c783ccc94918849875",
+          "rows": 40490206
+        },
+        "af": {
+          "file": "languages\\af.sqlite3",
+          "bytes": 468160512,
+          "sha256": "1eba1ea709b7a97084ae4acfaf8a746fb8a3bec63c724f6d03de175fbb2fb380",
+          "rows": 9751352
+        },
+        "pt": {
+          "file": "languages\\pt.sqlite3",
+          "bytes": 3268390912,
+          "sha256": "69efb34526397e46ba409b54832bc7d39a89d64168abc1d6abae281b5687c1b3",
+          "rows": 53454336
+        },
+        "nb": {
+          "file": "languages\\nb.sqlite3",
+          "bytes": 2345308160,
+          "sha256": "3273db14a8e41f05331546e4d55155890cb7b415ef557f12762028e8e015a881",
+          "rows": 45955319
+        },
+        "uk": {
+          "file": "languages\\uk.sqlite3",
+          "bytes": 8078577664,
+          "sha256": "5c4a369a6b05ffa9258bc534e99ce7438f10d0d62981a342220f89bca4978880",
+          "rows": 84229300
+        },
+        "bn": {
+          "file": "languages\\bn.sqlite3",
+          "bytes": 6795198464,
+          "sha256": "b559c5e2193cff16a8c9ea873dd8bbc49c20837246e266515a9c211cad8d21f7",
+          "rows": 60540493
+        },
+        "ar": {
+          "file": "languages\\ar.sqlite3",
+          "bytes": 4557647872,
+          "sha256": "8002b423022f8e6108ed50a803d05baac886a8c09e9c133377edf8a6c55dc29a",
+          "rows": 62606582
+        },
+        "sq": {
+          "file": "languages\\sq.sqlite3",
+          "bytes": 3000594432,
+          "sha256": "0fc4c7a1cb2708bb8cadb4aa68ca110d0f4cec07ee09ccbdf9d2b964026abc13",
+          "rows": 51926801
+        },
+        "ru": {
+          "file": "languages\\ru.sqlite3",
+          "bytes": 4257865728,
+          "sha256": "4adcb86bcd82c3e006572579ee2e6597aeb4cf5ad70b9551705466fb41964330",
+          "rows": 54631561
+        },
+        "zh": {
+          "file": "languages\\zh.sqlite3",
+          "bytes": 2757169152,
+          "sha256": "9a671f9a5037baef7d5510e7938b2a13a81bcf3adc99fbf67ee72591689a2844",
+          "rows": 52675606
+        },
+        "pl": {
+          "file": "languages\\pl.sqlite3",
+          "bytes": 2713382912,
+          "sha256": "27f14e3d972e544ced2456367ff6c44fb99e67cfb8df1a705b92edde763120d9",
+          "rows": 48999534
+        },
+        "ca": {
+          "file": "languages\\ca.sqlite3",
+          "bytes": 2686042112,
+          "sha256": "39d8cfe008312acc788070e379f148f3029d2049c85eea5adb4ee0ae44824f3a",
+          "rows": 52933713
+        },
+        "cs": {
+          "file": "languages\\cs.sqlite3",
+          "bytes": 2766680064,
+          "sha256": "3c0cf2bd5b384848e4da45264839916733b4dabc4c22d791bf1b50a3367f6309",
+          "rows": 46625637
+        },
+        "ja": {
+          "file": "languages\\ja.sqlite3",
+          "bytes": 2480193536,
+          "sha256": "27745becabe60c42d19c168dfd208bc155dfb2b2ee1f4f1f49f163715c3d48b6",
+          "rows": 46114082
+        },
+        "ro": {
+          "file": "languages\\ro.sqlite3",
+          "bytes": 2659098624,
+          "sha256": "86286b5d921eb686ee5694111088a09b78842b0042d63c5701712978ff39e49e",
+          "rows": 48809572
+        },
+        "vi": {
+          "file": "languages\\vi.sqlite3",
+          "bytes": 2636681216,
+          "sha256": "7a2031ee7db5c7c67d0e26224e8afa7bd347dc02a20122baa978bb2088547905",
+          "rows": 45466393
+        },
+        "gl": {
+          "file": "languages\\gl.sqlite3",
+          "bytes": 2474209280,
+          "sha256": "6704954effdb31bfea6239f89e67c60d1399f925d88b544cd5a4999396cce6bb",
+          "rows": 49689645
+        },
+        "bg": {
+          "file": "languages\\bg.sqlite3",
+          "bytes": 3085959168,
+          "sha256": "42f293a632c7e61b9dbd5d68bb24eea031d5bdf593abdb7c9dbf606a90f16aad",
+          "rows": 44479304
+        },
+        "tr": {
+          "file": "languages\\tr.sqlite3",
+          "bytes": 2432086016,
+          "sha256": "51fc1e0deba9a9fd29690dff05fcc376fca9f6ea8b225363262c47466f8b5a65",
+          "rows": 45679410
+        },
+        "eo": {
+          "file": "languages\\eo.sqlite3",
+          "bytes": 2291154944,
+          "sha256": "4978bfb65bd833eb818691318963759810f1764c7bc2f2146a3c79ce90c7373c",
+          "rows": 48515608
+        },
+        "ko": {
+          "file": "languages\\ko.sqlite3",
+          "bytes": 2025758720,
+          "sha256": "fa5281d1cf783c048ade6318233233e320704504dc9b587b10f219c4ae10e181",
+          "rows": 43430702
+        },
+        "hy": {
+          "file": "languages\\hy.sqlite3",
+          "bytes": 3174326272,
+          "sha256": "2235b68cfa4a0d766f6e72afe3715b5873a2d091833b6f1800c01dadbc2b9cfa",
+          "rows": 35233920
+        },
+        "sr": {
+          "file": "languages\\sr.sqlite3",
+          "bytes": 2843234304,
+          "sha256": "0b139cbbb7b4c99e29d0767cc69fa287482b0a0eb42e0ca27356f67e76f2e6a3",
+          "rows": 41299159
+        },
+        "sk": {
+          "file": "languages\\sk.sqlite3",
+          "bytes": 2332635136,
+          "sha256": "bd6ee7d82e66fa80c7f68f748191257096a3f7e01ae4c213ba23ad126111bcdb",
+          "rows": 42253935
+        },
+        "ga": {
+          "file": "languages\\ga.sqlite3",
+          "bytes": 1261101056,
+          "sha256": "3cd89eaea2d2a2b4c921001d328eca5661469de87381a1adff24da8328dabedb",
+          "rows": 22662852
+        },
+        "he": {
+          "file": "languages\\he.sqlite3",
+          "bytes": 2362023936,
+          "sha256": "3d85799676c7cfb5ad28b5c97fa812505a0a3da3d1aaf9bfb3771fb0218b5731",
+          "rows": 46068057
+        },
+        "id": {
+          "file": "languages\\id.sqlite3",
+          "bytes": 1907441664,
+          "sha256": "79b5fbe3605779323cfd5cfc0a7c117c67dd6e74b289f6e010d0209c36fc3730",
+          "rows": 41157864
+        },
+        "hu": {
+          "file": "languages\\hu.sqlite3",
+          "bytes": 1878319104,
+          "sha256": "43204ac50211fc9115204d85f08754b1458df6b33c5d326d97308ccd3dc9cb1b",
+          "rows": 39371320
+        },
+        "el": {
+          "file": "languages\\el.sqlite3",
+          "bytes": 2952433664,
+          "sha256": "cc8e912d961a48914407069a62e4b1d7a3251821759be41c3212906157f9ab06",
+          "rows": 40458513
+        },
+        "sl": {
+          "file": "languages\\sl.sqlite3",
+          "bytes": 1373913088,
+          "sha256": "7533bcc90f7c53148f6b72e90b101c0944d7b98303682db750e797e188d549e5",
+          "rows": 23813293
+        },
+        "th": {
+          "file": "languages\\th.sqlite3",
+          "bytes": 3376607232,
+          "sha256": "fc201ec68af1b226da4bee74d1ce6a41311140cedd117e793b5b2097ebe573a2",
+          "rows": 35207088
+        },
+        "ka": {
+          "file": "languages\\ka.sqlite3",
+          "bytes": 3099951104,
+          "sha256": "3177f942f92a918dc2ac64471a78464f0a7d6e6ab27e4dd99a2eef82b4df979b",
+          "rows": 36056054
+        },
+        "eu": {
+          "file": "languages\\eu.sqlite3",
+          "bytes": 917118976,
+          "sha256": "239754380b5ebc5641d9cc9536f48312ea86081a864a024057269d6c2608f5be",
+          "rows": 17934467
+        },
+        "fa": {
+          "file": "languages\\fa.sqlite3",
+          "bytes": 1261010944,
+          "sha256": "60e3a1dea7ecedb9b600cabd50ed7b88cc92ddf4b2fe538fa02e61568172b2fb",
+          "rows": 20072683
+        },
+        "tl": {
+          "file": "languages\\tl.sqlite3",
+          "bytes": 1747099648,
+          "sha256": "3ce7a21806f99baa1303d5e4069748770d66f7c3245c118cbb2cd1ab584fc9e3",
+          "rows": 34182369
+        },
+        "lt": {
+          "file": "languages\\lt.sqlite3",
+          "bytes": 1141641216,
+          "sha256": "2f37c1040fc6d5f36866556739c6a71a9e5f1cbc2afd3a046845abfc94d71276",
+          "rows": 17521833
+        },
+        "la": {
+          "file": "languages\\la.sqlite3",
+          "bytes": 674258944,
+          "sha256": "a26774dccae5f6224b130dd3c2f86f4e67b85e19d0ebe5d10efdd8042e079e9b",
+          "rows": 13154126
+        },
+        "ml": {
+          "file": "languages\\ml.sqlite3",
+          "bytes": 993955840,
+          "sha256": "7c8d113fa3ab7ed8cc2e9289b1b424045038b305358e062c0fc5309c6068df35",
+          "rows": 11367889
+        },
+        "ur": {
+          "file": "languages\\ur.sqlite3",
+          "bytes": 879128576,
+          "sha256": "75a0dc1496a7466c51893bffe972c60dd0d49d02a6bc97573d404a72704acc20",
+          "rows": 15394541
+        },
+        "cy": {
+          "file": "languages\\cy.sqlite3",
+          "bytes": 606375936,
+          "sha256": "d0d66cb4e1f3abb13617483362d59fed4d49dc09ce941f31ebbb765aee6856bf",
+          "rows": 11309435
+        },
+        "hr": {
+          "file": "languages\\hr.sqlite3",
+          "bytes": 592404480,
+          "sha256": "8f53ac7455af7feb956e75840aca461653b245712c9edb2bd32a3ec55720c519",
+          "rows": 10972535
+        },
+        "hi": {
+          "file": "languages\\hi.sqlite3",
+          "bytes": 882966528,
+          "sha256": "425d6d6cfcc7cc9ecb6abf543fc2b54a724b2750a1c66a4cd547710246c22dea",
+          "rows": 11072901
+        },
+        "mk": {
+          "file": "languages\\mk.sqlite3",
+          "bytes": 827146240,
+          "sha256": "068c6058c74f3f500a2b218a87c251fa4a8ce9fe096314e6a3c380bfd9a8f93c",
+          "rows": 11004009
+        },
+        "lv": {
+          "file": "languages\\lv.sqlite3",
+          "bytes": 661749760,
+          "sha256": "a4cfd6cd50e6a1789656df74dcecd53c660e065b71435fd89397687fcc79f925",
+          "rows": 11063498
+        },
+        "ms": {
+          "file": "languages\\ms.sqlite3",
+          "bytes": 473837568,
+          "sha256": "bbd3c9d6863adbcc8f12e90fc9e2f640d8db2d73db59d10fbc2a00a73d51fcc9",
+          "rows": 9707466
+        },
+        "ta": {
+          "file": "languages\\ta.sqlite3",
+          "bytes": 858943488,
+          "sha256": "dfa2c6341ef007c5c5ea8b240e6963677467e7021ea119878e9786511e0b8fce",
+          "rows": 9186430
+        },
+        "bs": {
+          "file": "languages\\bs.sqlite3",
+          "bytes": 552419328,
+          "sha256": "7e70aef463c7d0d4a4b70a9b313d85e57fc972698205cea66ab6cc0f7c5e4a38",
+          "rows": 10086513
+        },
+        "sw": {
+          "file": "languages\\sw.sqlite3",
+          "bytes": 428982272,
+          "sha256": "2cd2bee64ce462cb39b3ee0c6782214ff31944694dc76f72026da38684778cf8",
+          "rows": 8793933
+        },
+        "gu": {
+          "file": "languages\\gu.sqlite3",
+          "bytes": 758439936,
+          "sha256": "c24e4ee0658504793b1482fb1a38388a1821e9e6f3f54828d4f3597d8f98c5dc",
+          "rows": 9813206
+        },
+        "yo": {
+          "file": "languages\\yo.sqlite3",
+          "bytes": 467623936,
+          "sha256": "368e40badb5a2deec7989ec7a0d4fb788300deb612dd0d3ec61da21ed69390c1",
+          "rows": 9170150
+        },
+        "mr": {
+          "file": "languages\\mr.sqlite3",
+          "bytes": 599265280,
+          "sha256": "59705249b8a3ab65b008e9cb640facca52eb5003bd18cf9a08f77b03a384c3b7",
+          "rows": 8070555
+        },
+        "ne": {
+          "file": "languages\\ne.sqlite3",
+          "bytes": 569372672,
+          "sha256": "c5a4009f1df59338083a50d1470f0bd5a22bffa0ea288ae3a9d1095f4f5aeee8",
+          "rows": 7565163
+        },
+        "mn": {
+          "file": "languages\\mn.sqlite3",
+          "bytes": 406048768,
+          "sha256": "41a5aa7d2177bd70962cc0a76b7ffb75742f55f390826821c0c6744545352a70",
+          "rows": 6541174
+        },
+        "az": {
+          "file": "languages\\az.sqlite3",
+          "bytes": 216588288,
+          "sha256": "2974f208b27701cce33f0475d395a94d34dbb15356fe72a028c95ea177909421",
+          "rows": 3692608
+        },
+        "ig": {
+          "file": "languages\\ig.sqlite3",
+          "bytes": 156377088,
+          "sha256": "1e6a1948ea11fb1f52fd9c77426d66a1ff4463f341f24d7c638d7707e4584d73",
+          "rows": 2533120
+        },
+        "te": {
+          "file": "languages\\te.sqlite3",
+          "bytes": 334438400,
+          "sha256": "27c4f66e12dc10dd06457def32f661a237451a5c23d67e76d800a7b772e11e08",
+          "rows": 4003848
+        },
+        "my": {
+          "file": "languages\\my.sqlite3",
+          "bytes": 445124608,
+          "sha256": "f596daa078323d50d276bcab16b6e5601c46c0a931e62a88fc35caff021d1f29",
+          "rows": 5764124
+        },
+        "is": {
+          "file": "languages\\is.sqlite3",
+          "bytes": 166649856,
+          "sha256": "f85f6025b3ca59087986d46be013c3c8a324dc37f8c2e4f688a59f0695b555e3",
+          "rows": 3003757
+        },
+        "uz": {
+          "file": "languages\\uz.sqlite3",
+          "bytes": 92311552,
+          "sha256": "3414627086eb64eef9dcc7a05b43bc995a9b0e1e5728750cb76f94062ec671e6",
+          "rows": 1857785
+        },
+        "zu": {
+          "file": "languages\\zu.sqlite3",
+          "bytes": 78262272,
+          "sha256": "3b650d4f47813bbfcd4d0abe21354452ffeabaa8390382fda30cd68d94854669",
+          "rows": 1785886
+        },
+        "kk": {
+          "file": "languages\\kk.sqlite3",
+          "bytes": 106442752,
+          "sha256": "862f21dc5b3236a193a52e800ba9a2deea4ef45e3851d82ead0aadb27c664367",
+          "rows": 1546314
+        },
+        "kn": {
+          "file": "languages\\kn.sqlite3",
+          "bytes": 185081856,
+          "sha256": "01bb0488a8cb0291071ac89177f99b3afe6263dc76febdc1d573241dbd1a786a",
+          "rows": 2538320
+        },
+        "pa": {
+          "file": "languages\\pa.sqlite3",
+          "bytes": 167915520,
+          "sha256": "579b4d7e6425f2c7f4e6d649110961c2c705dd2e3398a89b198af53b17fd411f",
+          "rows": 2155048
+        },
+        "ha": {
+          "file": "languages\\ha.sqlite3",
+          "bytes": 39374848,
+          "sha256": "2f7f0f6fd9183bfc62a0d91a50a7c9f2118d9e058f50c769a6120281e0ddda2d",
+          "rows": 856296
+        },
+        "xh": {
+          "file": "languages\\xh.sqlite3",
+          "bytes": 39878656,
+          "sha256": "5f0a505eef81b2dfd21c3d679d9d7db3ab6451a879c54e51cfbbe1c86cf5425a",
+          "rows": 896950
+        },
+        "sa": {
+          "file": "languages\\sa.sqlite3",
+          "bytes": 63483904,
+          "sha256": "428cdbc495be0237a9c5b93912cec667b82f3c32f155e6fa27181d0df671faf7",
+          "rows": 1077164
+        },
+        "am": {
+          "file": "languages\\am.sqlite3",
+          "bytes": 46063616,
+          "sha256": "630f7ae6b81f045f09119cd32939b9bf4c38ce61857ed012a76b0e12d0fc1357",
+          "rows": 851617
+        },
+        "km": {
+          "file": "languages\\km.sqlite3",
+          "bytes": 55209984,
+          "sha256": "632b6f8f11f9e760fe35683ffe233415b3474c77b57c14b2a07cf19f3a06ed3b",
+          "rows": 907186
+        },
+        "so": {
+          "file": "languages\\so.sqlite3",
+          "bytes": 27348992,
+          "sha256": "174915ee40a9d39153735cfb3b91559c043862de6ef442afdae9fc05b71247c9",
+          "rows": 672743
+        },
+        "grc": {
+          "file": "languages\\grc.sqlite3",
+          "bytes": 17743872,
+          "sha256": "4edf9a259a9d549ccf0d61e6c47b2b2746c0b50a2f201c9c550bf8ed323bfd74",
+          "rows": 447885
+        }
+      }
+    },
+    {
+      "id": "dik.v6.reserve",
+      "owner": "diK",
+      "observed_paths": [
+        "W:\\diK\\wikidata-base-v6-alpha7\\sha1-c5bfd59f16c6cdf906ead1190d99729108e961be\\reserve",
+        "W:\\diK\\wikidata-base-v6-alpha7\\sha1-c5bfd59f16c6cdf906ead1190d99729108e961be\\reserve-catalog.sqlite3",
+        "W:\\diK\\wikidata-base-v6-alpha7\\sha1-c5bfd59f16c6cdf906ead1190d99729108e961be\\reserve-manifest.json",
+        "%LOCALAPPDATA%\\Kristal\\diK\\v600-alpha7",
+        "C:\\mycode\\diK\\Compilateur_Wikidata_V6"
+      ],
+      "status": "REPORT_AND_PRESENCE",
+      "existing_access": [
+        "reserve_dik.py",
+        "langclone.py (owner materialization; do not run for lookup)"
+      ],
+      "limits": "637 language streams + registry; not all compiled. No implicit build. Do not delete alpha5 mirror or older bases.",
+      "reserve_rows": 3810423655
+    },
+    {
+      "id": "dik.v6.legacy_monolith",
+      "owner": "diK",
+      "observed_paths": [
+        "D:\\diK\\wikidata-base-v6\\sha1-c5bfd59f16c6cdf906ead1190d99729108e961be\\lexical.sqlite3"
+      ],
+      "status": "REPORTED_LEGACY_DO_NOT_SELECT",
+      "existing_access": [
+        "compiler clone.py describes q/p/meta; current V6 API expects alpha7 collection directory"
+      ],
+      "limits": "32.659 GB historically reported; previous alpha3 corruption documented. No qualification of current file, no selection or deletion."
+    },
+    {
+      "id": "dik.v5.operational",
+      "owner": "diK",
+      "observed_paths": [
+        "%LOCALAPPDATA%\\Kristal\\diK\\v5244\\DIK_V5244_20261128_203955_a9617ce0\\dictionary.sqlite",
+        "%LOCALAPPDATA%\\Kristal\\diK\\v5243\\DIK_V5243_20261128_184905_28a68496\\dictionary.sqlite"
+      ],
+      "status": "SCHEMA_OBSERVED_GENERATION_SELECTION_REQUIRED",
+      "existing_access": [
+        "dik.operational_v5.OperationalDictionary (forward)",
+        "preferred_fold",
+        "preferred_search",
+        "alias_search",
+        "local_alias_search",
+        "lexical_label",
+        "external_label"
+      ],
+      "limits": "Physical V5.24.4 found, not proven active or content-qualified. Select exact pinned approved generation; reverse SQL adapter not a delivered contract.",
+      "bytes_5244": 765235200
+    },
+    {
+      "id": "dik.project.reverse",
+      "owner": "diK",
+      "observed_paths": [
+        "<explicit-project-index-path>"
+      ],
+      "status": "CODE_PRESENT_DB_NOT_LOCATED",
+      "existing_access": [
+        "dik.index.reverse_lookup",
+        "dik index lookup --project <project> --index <db> --term <text> --locale <code> --kind KQ|KP"
+      ],
+      "limits": "NFC exact, namespace and kind mandatory; catalog/crosswalk hashes checked; result candidate only. No terms DB found in surveyed locations; do not build by default."
+    },
+    {
+      "id": "dik.v57",
+      "owner": "diK",
+      "observed_paths": [
+        "D:\\diK\\lexical\\collection-v57"
+      ],
+      "status": "SCHEMA_OBSERVED",
+      "existing_access": [
+        "dik.local_lexical_library.lookup",
+        "dik world local-lookup --collection-dir <root> --language <code> --term <text>",
+        "lexemes_by_lemma",
+        "observations_by_form",
+        "observations_by_uid"
+      ],
+      "limits": "Exact lemma/form; native lookup falls back to forms only when no lemma. UID is not concept. Counts of senses are not senses; use V5.8 for proof.",
+      "codes": [
+        "af",
+        "da",
+        "de",
+        "en",
+        "es",
+        "et",
+        "fi",
+        "fr",
+        "it",
+        "nl",
+        "nn",
+        "no",
+        "pt",
+        "sv"
+      ],
+      "reported_observations": 27419766
+    },
+    {
+      "id": "dik.v58",
+      "owner": "diK",
+      "observed_paths": [
+        "D:\\diK\\lexical\\collection-v57\\semantic-v58",
+        "D:\\EncyKlopedia\\30_working\\lexical\\harvester\\dik-reconciliation-v1\\reconciliation.sqlite3",
+        "D:\\EncyKlopedia\\30_working\\lexical\\harvester\\dik-enrichment-v1\\enrichment.sqlite3"
+      ],
+      "status": "BRIDGE_CODE_PRESENT_SOURCE_WAL_DEFERRED",
+      "existing_access": [
+        "dik.semantic_evidence_bridge",
+        "dik world local-semantic-lookup --encyk-root <root> --collection-dir <root> --language <code> --term <text>"
+      ],
+      "limits": "Read-only bridge; only after generation/source status check; never bind/rebuild or checkpoint automatically."
+    },
+    {
+      "id": "dik.r4",
+      "owner": "diK",
+      "observed_paths": [
+        "%LOCALAPPDATA%\\Kristal\\diK\\federation-r4\\r4-0048475cefca73d0-90f7a3653fdbc78f\\linguistic.sqlite",
+        "%LOCALAPPDATA%\\Kristal\\diK\\federation-r4\\r4-0048475cefca73d0-90f7a3653fdbc78f\\report.json",
+        "%LOCALAPPDATA%\\Kristal\\diK\\federation-r4\\r4-0048475cefca73d0-90f7a3653fdbc78f\\manifest.json"
+      ],
+      "status": "REPORT_AND_SCHEMA",
+      "existing_access": [
+        "dik.capitalisation_r4.query(dest, term=..., lang=..., limit=...)",
+        "scripts/capitaliser_dik_r4.py --index <dir> --term <text> --lang <code>",
+        "text_search",
+        "sense_lid",
+        "sense_q"
+      ],
+      "limits": "NFKC.strip.casefold; exact locale. possible_sense_links joins by lexeme, not proof of form-specific sense; keep truncation, ranks, original/canonical links and provenance.",
+      "index_sha256": "d1334fa30486429299d5375b63c0039ce5363a0e784353af9856d9b1bc994c81",
+      "bytes": 7536922624,
+      "counts": {
+        "lexemes": 1675319,
+        "lemma_texts": 1718678,
+        "forms": 17671353,
+        "form_texts": 17854856,
+        "senses": 895210,
+        "gloss_texts": 1072089,
+        "P5137_statements": 328632,
+        "P5137_EXPLICIT_CANONICAL_CANDIDATE": 328445,
+        "projection_issues": 45311,
+        "P5137_TARGET_NOT_IN_V6": 133,
+        "P5137_NON_VALUE_OR_INVALID_SNAK": 11,
+        "P5137_EXPLICIT_R2_CORRECTED_CANDIDATE": 10,
+        "P5137_DEPRECATED": 33
+      },
+      "lemma_locale_codes": 1791,
+      "form_locale_codes": 1253,
+      "gloss_locale_codes": 493,
+      "cygnet_forms": 261943
+    },
+    {
+      "id": "dik.r5",
+      "owner": "diK",
+      "observed_paths": [
+        "%LOCALAPPDATA%\\Kristal\\diK\\federation-r5\\r5-d1334fa30486429299d5375b\\qualification.sqlite",
+        "%LOCALAPPDATA%\\Kristal\\diK\\federation-r5\\r5-d1334fa30486429299d5375b\\report.json",
+        "%LOCALAPPDATA%\\Kristal\\diK\\federation-r5\\r5-d1334fa30486429299d5375b\\manifest.json"
+      ],
+      "status": "REPORT_AND_SCHEMA",
+      "existing_access": [
+        "dik.qualification_r5.query(dest, source, qid, lang, limit)",
+        "identity_reviews"
+      ],
+      "limits": "Qualifies observations; no approved equivalence. Read existing R4/R5 receipts.",
+      "bytes": 98275328,
+      "index_sha256": "d1ec1c50383dbfbdbb72c726e753b196478e49fbaeaebf50d558d55504833fdc",
+      "supply_pairs": 452727,
+      "native_distinct_senses": 320484
+    },
+    {
+      "id": "dik.r6",
+      "owner": "diK",
+      "observed_paths": [
+        "%LOCALAPPDATA%\\Kristal\\diK\\federation-r6\\r6-d1ec1c50383dbfbdbb72c726\\consolidation.sqlite",
+        "%LOCALAPPDATA%\\Kristal\\diK\\federation-r6\\r6-d1ec1c50383dbfbdbb72c726\\report.json",
+        "%LOCALAPPDATA%\\Kristal\\diK\\federation-r6\\r6-d1ec1c50383dbfbdbb72c726\\manifest.json"
+      ],
+      "status": "REPORT_AND_SCHEMA",
+      "existing_access": [
+        "dik.consolidation_r6.consult(dest, src4, src5, paths, qid, locale, ...)",
+        "open_index; surfaces keyed qid/locale/value"
+      ],
+      "limits": "QID-first consolidation; no reverse surface index. No global lacuna measurement. Do not rebuild.",
+      "bytes": 69070848,
+      "index_sha256": "3ea0461a6b02f98e1f05b449503120d5c674f9d946f361c08a6bde9b3f42a7ff",
+      "surface_rows": 631861,
+      "pairs": 452727,
+      "evidence_rows": 651120
+    },
+    {
+      "id": "dik.r7.1",
+      "owner": "diK",
+      "observed_paths": [
+        "%LOCALAPPDATA%\\Kristal\\diK\\federation-r7\\r7-3ea0461a6b02f98e1f05b449\\dictionary.sqlite"
+      ],
+      "status": "REPORT_AND_SCHEMA",
+      "existing_access": [
+        "dik.admission_r7.open_book(path,generation,write=False)",
+        "lookup(db,q,l)",
+        "resolve(db,collection,q,l)",
+        "dik.private_lexical.resolve_reference (ML6)"
+      ],
+      "limits": "Read only; CLI developper_dik_r7.py may insert decisions even in consultation. Admission only for exact dossier scope; not global semantic approval or publication. Do not export private decision journal.",
+      "native_terms": 364855,
+      "native_proofs": 367587,
+      "native_pairs": 313726,
+      "decision_events": 4342,
+      "current_explicit_decisions": {
+        "APPROVE": 2037,
+        "DEFER": 1881,
+        "REJECT": 418
+      }
+    },
+    {
+      "id": "cygnet.20260512",
+      "owner": "diK / EncyKlopedia",
+      "observed_paths": [
+        "%LOCALAPPDATA%\\Kristal\\diK\\cygnet-cache\\2026.05.12\\cygnet.db",
+        "%LOCALAPPDATA%\\Kristal\\diK\\cygnet-cache\\2026.05.12\\provenance.db",
+        "D:\\EncyKlopedia\\10_sources\\lexical\\cygnet\\2026.05.12"
+      ],
+      "status": "REPORT_AND_SCHEMA",
+      "existing_access": [
+        "idx_forms_normalized",
+        "idx_forms_lower",
+        "forms → entries → senses → synsets → ILI",
+        "dik.cygnet_bridge (existing cache)"
+      ],
+      "limits": "Keep source, POS, locale, synset/ILI; join reviewed CILI candidates only. Do not regenerate cache or merge sources; licenses per resource."
+    },
+    {
+      "id": "wikidata.lexemes.fr-en-sq",
+      "owner": "EncyKlopedia",
+      "observed_paths": [
+        "D:\\EncyKlopedia\\30_working\\lexical\\wikidata\\wikidata.lexemes.fr-en-sq.sqlite"
+      ],
+      "status": "SCHEMA_OBSERVED",
+      "existing_access": [
+        "idx_lexeme_lang_lemma",
+        "idx_form_representation",
+        "idx_sense_lexeme",
+        "sense_item(sense_id,item_qid)"
+      ],
+      "limits": "Verify producer normalization before using normalized columns; form→lexeme→possible senses→Q candidates; exact language parent."
+    },
+    {
+      "id": "skope.compact",
+      "owner": "EncyKlopedia / Skope",
+      "observed_paths": [
+        "D:\\EncyKlopedia\\30_working\\wikidata\\wikidata.compact.sqlite"
+      ],
+      "status": "SCHEMA_OBSERVED_EXECUTION_NOT_REQUALIFIED",
+      "existing_access": [
+        "skope.db.connect",
+        "skope.db.find",
+        "dik.consultation_pivot.find_local",
+        "idx_name_norm",
+        "idx_edge_target_property"
+      ],
+      "limits": "Snapshot documented fr/en/mul; existing find lacks requested-locale witness and truncation contract. Extend owner reader before strict consumption. No scan entity. Aggregated edges not statement evidence.",
+      "bytes": 134155157504,
+      "source_sha1": "c5bfd59f16c6cdf906ead1190d99729108e961be"
+    },
+    {
+      "id": "skope.qid.locator",
+      "owner": "EncyKlopedia / Skope",
+      "observed_paths": [
+        "D:\\EncyKlopedia\\30_working\\wikidata-fast\\sha1-c5bfd59f16c6cdf906ead1190d99729108e961be\\qid-locator.bin"
+      ],
+      "status": "PRESENCE_OBSERVED",
+      "existing_access": [
+        "owner fast access / source extraction"
+      ],
+      "limits": "QID→offset locator, not names→QID, not independent statement evidence; raw Windows reader qualification separate."
+    },
+    {
+      "id": "encyk.harvester.index-v1",
+      "owner": "EncyKlopedia",
+      "observed_paths": [
+        "D:\\EncyKlopedia\\30_working\\lexical\\harvester\\index-v1\\lexical.sqlite3"
+      ],
+      "status": "WAL_DEFERRED",
+      "existing_access": [
+        "dik.linguistic_federation_r3.harvester (index)",
+        "dik.semantic_evidence_bridge (reconciliation/enrichment)",
+        "archived dictionary-harvester producer"
+      ],
+      "limits": "No opening immutable if WAL exists; no checkpoint; get owner coherent read snapshot/API, validate manifest and specific indexes; no rebuilding."
+    },
+    {
+      "id": "encyk.harvester.dik-enrichment-v1",
+      "owner": "EncyKlopedia",
+      "observed_paths": [
+        "D:\\EncyKlopedia\\30_working\\lexical\\harvester\\dik-enrichment-v1\\enrichment.sqlite3"
+      ],
+      "status": "WAL_DEFERRED",
+      "existing_access": [
+        "dik.linguistic_federation_r3.harvester (index)",
+        "dik.semantic_evidence_bridge (reconciliation/enrichment)",
+        "archived dictionary-harvester producer"
+      ],
+      "limits": "No opening immutable if WAL exists; no checkpoint; get owner coherent read snapshot/API, validate manifest and specific indexes; no rebuilding."
+    },
+    {
+      "id": "encyk.harvester.dik-reconciliation-v1",
+      "owner": "EncyKlopedia",
+      "observed_paths": [
+        "D:\\EncyKlopedia\\30_working\\lexical\\harvester\\dik-reconciliation-v1\\reconciliation.sqlite3"
+      ],
+      "status": "WAL_DEFERRED",
+      "existing_access": [
+        "dik.linguistic_federation_r3.harvester (index)",
+        "dik.semantic_evidence_bridge (reconciliation/enrichment)",
+        "archived dictionary-harvester producer"
+      ],
+      "limits": "No opening immutable if WAL exists; no checkpoint; get owner coherent read snapshot/API, validate manifest and specific indexes; no rebuilding."
+    },
+    {
+      "id": "encyk.documents",
+      "owner": "EncyKlopedia / Mediatheque",
+      "observed_paths": [
+        "D:\\EncyKlopedia\\80_search_indexes\\mediatheque-references\\wikipedia_en.sqlite",
+        "D:\\EncyKlopedia\\80_search_indexes\\mediatheque-references\\wikipedia_en_direct_pages_v21.sqlite",
+        "D:\\EncyKlopedia\\80_search_indexes\\mediatheque-references\\wikipedia_en_multistream_offsets_v20.sqlite",
+        "D:\\EncyKlopedia\\80_search_indexes\\EncyKlopedia\\inventaire_categories_wikipedia_v26.sqlite",
+        "D:\\EncyKlopedia\\80_search_indexes\\EncyKlopedia\\catalogue_global_unesco_wikipedia_v25.sqlite"
+      ],
+      "status": "REPORTED_BY_SENTIENT_DEFERRED",
+      "existing_access": [
+        "owner documentary access; retrieve exact source/revision/hash/offsets"
+      ],
+      "limits": "Not lexical authority or canonical identities; no SQL scan."
+    },
+    {
+      "id": "gf.resources",
+      "owner": "GF / GF_Wordbench",
+      "observed_paths": [
+        "C:\\mycode\\Grammatical-Framework\\gf-3.12-windows\\gf.exe",
+        "C:\\mycode\\Grammatical-Framework\\GF_Wordbench",
+        "C:\\mycode\\SenTient-Research\\UPSTREAM_MANIFEST.json",
+        "C:\\mycode\\_references\\diK"
+      ],
+      "status": "REPORTED_NATIVE_EXPERIMENTS",
+      "existing_access": [
+        "GF/RGL/WordNet parse/linearize with exact PGF and pins",
+        "existing Wordbench contracts"
+      ],
+      "limits": "External read-only refs; no new clone or compile by default. PGF/PACK receipt scope matters; language, sense and function distinct."
+    },
+    {
+      "id": "sentient.legacy.solr",
+      "owner": "SenTient",
+      "observed_paths": [
+        "<docker volume solr_data resolved from actual local compose project>"
+      ],
+      "status": "CODE_PRESENT_POPULATED_VOLUME_NOT_LOCATED",
+      "existing_access": [
+        "OpenTapioca core configuration, TaggerRequestHandler / FST"
+      ],
+      "limits": "Historical RC3; no loaded index demonstrated; do not start/populate or use learned ranking for strict runtime. No second ingestion."
+    },
+    {
+      "id": "encyk.raw.lexical",
+      "owner": "EncyKlopedia",
+      "observed_paths": [
+        "D:\\EncyKlopedia\\10_sources\\lexical\\wikidata\\lexemes\\dumps\\current\\latest-lexemes.json.bz2",
+        "D:\\EncyKlopedia\\10_sources\\lexical\\wiktionary\\kaikki\\raw-editions",
+        "D:\\EncyKlopedia\\10_sources\\lexical\\unimorph\\repos"
+      ],
+      "status": "REPORTED_SOURCES",
+      "existing_access": [
+        "existing owner adapters and archived handoffs"
+      ],
+      "limits": "Keep source archives and version/license; no raw extraction/download by default."
+    },
+    {
+      "id": "dik.federation.registry",
+      "owner": "diK",
+      "observed_paths": [
+        "C:\\mycode\\diK\\diK\\reports\\federation-v511-20261124T153743190Z\\registry.sqlite3"
+      ],
+      "status": "SCHEMA_OBSERVED",
+      "existing_access": [
+        "dik.federated_registry.query",
+        "ix_crosswalk_q",
+        "ix_crosswalk_local",
+        "ix_identity_ns"
+      ],
+      "limits": "Historical derived registry; use explicit approved current scope and revision, not automatically this file. No mapping by digits."
+    }
+  ],
+  "code_baselines": {
+    "Rejean-McCormick/EncyKlopedia": "Rejean-McCormick-EncyKlopedia-b7a21c2",
+    "Rejean-McCormick/Kristal-Authoring-Kit": "Rejean-McCormick-Kristal-Authoring-Kit-a6e6fb9",
+    "Rejean-McCormick/Kristalizer": "Rejean-McCormick-Kristalizer-0df955d",
+    "Rejean-McCormick/SemantiK-Architect": "Rejean-McCormick-SemantiK-Architect-bbfcdc9",
+    "Rejean-McCormick/SenTient": "Rejean-McCormick-SenTient-1bb3e89",
+    "Rejean-McCormick/Skope": "Rejean-McCormick-Skope-e51cb79",
+    "Rejean-McCormick/diK": "Rejean-McCormick-diK-e61cada",
+    "Rejean-McCormick/kOA-Digital-Ecosystem": "Rejean-McCormick-kOA-Digital-Ecosystem-830fb1a"
+  }
+}

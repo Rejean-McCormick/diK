@@ -1,3 +1,7 @@
+<!-- koa-lexical-patrimony-20261223:begin -->
+> **Actualisation linguistique — 23 décembre 2026.** Les bases R4–R7, V5.24.4 et V6 Alpha7 sont physiquement retrouvées; ne pas les recompiler. Le rapport R6/R7 apporte les compteurs réels; seule la couverture inverse V6 exhaustive reste à compléter sous conditions. Lire [l’actualisation et les instructions de reprise](ai/RESSOURCES_LEXICALES_LOCALISATION_ET_USAGE.md) avant ce chantier. Les contrats propriétaires, verrous, pins et décisions explicites restent prioritaires. Aucun build, test terrain, admission, activation ou publication n’est déclenché par cette note.
+<!-- koa-lexical-patrimony-20261223:end -->
+
 # diK V6 — État opérationnel du 2 décembre 2026
 
 Le nouveau snapshot `znapshot_diK_12021747.zip` contient les modules, scripts et guides R1–R5. Ce bilan remplace le **point d'état courant** du 1er décembre, dont les chiffres alpha7 et preuves restent valides. Il ne modifie ni le canon ni la distribution `1.0.0a16`.
